@@ -1,0 +1,14 @@
+[
+  {
+    "hero_id": 11,
+    "games_played": 301,
+    "wins": 156,
+    "advantage": 47
+  },
+  {
+    "hero_id": 86,
+    "games_played": 268,
+    "wins": 126,
+    "advantage": 42
+  }
+]

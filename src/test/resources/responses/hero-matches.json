@@ -1,0 +1,30 @@
+[
+  {
+    "match_id": 9155349765,
+    "start_time": 1797706147,
+    "duration": 2116,
+    "radiant_win": false,
+    "leagueid": 18390,
+    "league_name": " Кибер СтЫчКа ",
+    "radiant": true,
+    "player_slot": 128,
+    "account_id": 1001,
+    "kills": 3,
+    "deaths": 5,
+    "assists": 8
+  },
+  {
+    "match_id": 9154864863,
+    "start_time": 1797694628,
+    "duration": 1688,
+    "radiant_win": true,
+    "leagueid": 18390,
+    "league_name": " Кибер СтЫчКа ",
+    "radiant": true,
+    "player_slot": 1,
+    "account_id": 1002,
+    "kills": 4,
+    "deaths": 8,
+    "assists": 14
+  }
+]

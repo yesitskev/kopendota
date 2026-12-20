@@ -1,0 +1,32 @@
+[
+  {
+    "match_id": 7406531302,
+    "radiant_win": false,
+    "start_time": 1698621223,
+    "duration": 2525,
+    "leagueid": 15728,
+    "radiant_score": 32,
+    "dire_score": 36,
+    "radiant_team_id": 8599101,
+    "radiant_team_name": null,
+    "dire_team_id": 7119388,
+    "dire_team_name": null,
+    "series_id": 820565,
+    "series_type": 2
+  },
+  {
+    "match_id": 7406482053,
+    "radiant_win": true,
+    "start_time": 1698616646,
+    "duration": 2579,
+    "leagueid": 15728,
+    "radiant_score": 33,
+    "dire_score": 22,
+    "radiant_team_id": 7119388,
+    "radiant_team_name": null,
+    "dire_team_id": 8599101,
+    "dire_team_name": null,
+    "series_id": 820565,
+    "series_type": 2
+  }
+]

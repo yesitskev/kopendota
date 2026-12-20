@@ -851,7 +851,7 @@ interface OpenDota {
      * @return Players who have played this hero.
      */
     @GET("heroes/{hero_id}/players")
-    suspend fun getHeroPlayers(@Path("hero_id") heroId: Long): List<List<PlayerObjectResponse>>
+    suspend fun getHeroPlayers(@Path("hero_id") heroId: Long): List<HeroPlayersResponse>
 
     /**
      * Get item popularity of hero categoried by start, early, mid and late game, analyzed from professional games.
@@ -883,7 +883,7 @@ interface OpenDota {
      * @return Data for a league.
      */
     @GET("leagues/{league_id}")
-    suspend fun getLeague(@Path("league_id") leagueId: Long): List<LeagueObjectResponse>
+    suspend fun getLeague(@Path("league_id") leagueId: Long): LeagueObjectResponse
 
     /**
      * Get matches for a league (excluding amateur leagues).
@@ -894,7 +894,7 @@ interface OpenDota {
      * @return Matches for a league (excluding amateur leagues).
      */
     @GET("leagues/{league_id}/matches")
-    suspend fun getLeagueMatches(@Path("league_id") leagueId: Long): MatchObjectResponse
+    suspend fun getLeagueMatches(@Path("league_id") leagueId: Long): List<MatchObjectResponse>
 
     /**
      * Get match IDs for a league (including amateur leagues).
@@ -905,7 +905,7 @@ interface OpenDota {
      * @return Match IDs for a league (including amateur leagues).
      */
     @GET("leagues/{league_id}/matchIds")
-    suspend fun getLeagueMatchIds(@Path("league_id") leagueId: Long): List<String>
+    suspend fun getLeagueMatchIds(@Path("league_id") leagueId: Long): List<Long>
 
     /**
      * Get teams for a league.
@@ -916,7 +916,7 @@ interface OpenDota {
      * @return Teams for a league.
      */
     @GET("leagues/{league_id}/teams")
-    suspend fun getLeagueTeams(@Path("league_id") leagueId: Long): TeamObjectResponse
+    suspend fun getLeagueTeams(@Path("league_id") leagueId: Long): List<TeamObjectResponse>
 
     /**
      * Get team data.
@@ -949,7 +949,7 @@ interface OpenDota {
      * @return Matches for a team.
      */
     @GET("teams/{team_id}/matches")
-    suspend fun getTeamMatches(@Path("team_id") teamId: Long): TeamMatchObjectResponse
+    suspend fun getTeamMatches(@Path("team_id") teamId: Long): List<TeamMatchObjectResponse>
 
     /**
      * Get players who have played for a team.
@@ -960,7 +960,7 @@ interface OpenDota {
      * @return Players who have played for a team.
      */
     @GET("teams/{team_id}/players")
-    suspend fun getTeamPlayers(@Path("team_id") teamId: Long): TeamPlayersResponse
+    suspend fun getTeamPlayers(@Path("team_id") teamId: Long): List<TeamPlayersResponse>
 
     /**
      * Get heroes for a team.
@@ -971,7 +971,7 @@ interface OpenDota {
      * @return Heroes for a team.
      */
     @GET("teams/{team_id}/heroes")
-    suspend fun getTeamHeroes(@Path("team_id") teamId: Long): TeamHeroesResponse
+    suspend fun getTeamHeroes(@Path("team_id") teamId: Long): List<TeamHeroesResponse>
 
     /**
      * Get top performances in a stat.

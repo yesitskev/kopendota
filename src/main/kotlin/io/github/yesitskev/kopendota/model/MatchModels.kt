@@ -347,6 +347,8 @@ data class MatchResponsePlayers(
     @SerialName("kills") val kills: Long? = null,
     /** Array containing information on which hero the player killed at what time. */
     @SerialName("kills_log") val killsLog: List<MatchResponsePlayersKillsLog>? = null,
+    /** Array containing information on which enemy hero's death the player assisted in at what time. */
+    @SerialName("assists_log") val assistsLog: List<MatchResponsePlayersAssistsLog>? = null,
     /** Object containing information on lane position. */
     @SerialName("lane_pos") val lanePos: Map<String, Map<String, Long>>? = null,
     /** Number of last hits. */
@@ -626,6 +628,19 @@ data class MatchResponsePlayersKillsLog(
     @SerialName("key") val key: String? = null,
     /** Whether the kill was made from smoke. */
     @SerialName("smoke") val smoke: Boolean? = null,
+)
+
+/**
+ * An enemy hero death the player assisted in.
+ *
+ * Nested payload of [MatchResponsePlayers].
+ */
+@Serializable
+data class MatchResponsePlayersAssistsLog(
+    /** Time in seconds the player assisted in killing the hero. */
+    @SerialName("time") val time: Long? = null,
+    /** Hero killed. */
+    @SerialName("key") val key: String? = null,
 )
 
 /**

@@ -127,7 +127,7 @@ data class PlayerObjectResponse(
     /** When the roster lock will end. */
     @SerialName("locked_until") val lockedUntil: Long? = null,
     /** Rating estimate based on ranked matches. */
-    @SerialName("computed_mmr") val computedMmr: Long? = null,
+    @SerialName("computed_mmr") val computedMmr: Double? = null,
 )
 
 /**
@@ -179,6 +179,24 @@ data class PlayerMatchesResponse(
     @SerialName("party_size") val partySize: Long? = null,
     /** 1-indexed facet, see https://github.com/odota/dotaconstants/blob/master/build/hero_abilities.json. */
     @SerialName("hero_variant") val heroVariant: Long? = null,
+    /** Experience Per Minute obtained by the player. Only returned when projected. */
+    @SerialName("xp_per_min") val xpPerMin: Long? = null,
+    /** Average gold per minute of the player. Only returned when projected. */
+    @SerialName("gold_per_min") val goldPerMin: Long? = null,
+    /** Total hero damage to enemy heroes. Only returned when projected. */
+    @SerialName("hero_damage") val heroDamage: Long? = null,
+    /** Total healing of ally heroes. Only returned when projected. */
+    @SerialName("hero_healing") val heroHealing: Long? = null,
+    /** Total last hits the player had at the end of the match. Only returned when projected. */
+    @SerialName("last_hits") val lastHits: Long? = null,
+    /** Integer corresponding to which lane the player laned in for the match. Only returned when projected. */
+    @SerialName("lane") val lane: Long? = null,
+    /** Lane role ID. Only returned when projected. */
+    @SerialName("lane_role") val laneRole: Long? = null,
+    /** Boolean describing whether or not the player roamed. Only returned when projected. */
+    @SerialName("is_roaming") val isRoaming: Boolean? = null,
+    /** Server cluster the match was played on. Only returned when projected. */
+    @SerialName("cluster") val cluster: Long? = null,
 )
 
 /**

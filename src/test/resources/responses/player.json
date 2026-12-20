@@ -1,0 +1,34 @@
+{
+  "profile": {
+    "account_id": 70388657,
+    "personaname": "LamaL",
+    "name": "Dendi",
+    "plus": true,
+    "cheese": 0,
+    "steamid": "76561198030654385",
+    "avatar": "https://avatars.steamstatic.com/5e9861d15d88d248c540e8878dee8164b822f642.jpg",
+    "profileurl": "https://steamcommunity.com/id/DendiQ/",
+    "last_login": null,
+    "loccountrycode": "UA",
+    "status": null,
+    "fh_unavailable": true,
+    "avatarmedium": "https://avatars.steamstatic.com/5e9861d15d88d248c540e8878dee8164b822f642_medium.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/5e9861d15d88d248c540e8878dee8164b822f642_full.jpg",
+    "is_contributor": false,
+    "is_subscriber": false
+  },
+  "rank_tier": 80,
+  "leaderboard_rank": 2946,
+  "computed_mmr": 4574.654,
+  "computed_mmr_turbo": null,
+  "aliases": [
+    {
+      "personaname": "-  - -",
+      "name_since": "2026-10-15T21:47:23.000Z"
+    },
+    {
+      "personaname": "- -",
+      "name_since": "2025-12-17T23:18:29.000Z"
+    }
+  ]
+}

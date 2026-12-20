@@ -48,7 +48,7 @@ class GetMatchTest {
     inner class GetMatchFieldCoverage {
 
         @ParameterizedTest
-        @ValueSource(longs = [9028263007L, 9060239199L])
+        @ValueSource(longs = [9028263007L, 9060239199L, 9154377493L, 9156129925L, 9156109925L])
         fun `maps every field of a recorded match response`(matchId: Long) = runTest {
             val strictJson = Json { ignoreUnknownKeys = false }
 
@@ -485,6 +485,138 @@ class GetMatchTest {
             assertEquals(24, picksBans.size)
             assertEquals(false, picksBans.first().isPick)
             assertEquals(91L, picksBans.first().heroId)
+        }
+    }
+
+    @Nested
+    inner class GetMatchLatestParsedMatch {
+
+        private suspend fun match(): MatchResponse = getMatch(matchId = 9154377493L)
+
+        private suspend fun firstPlayer(): MatchResponsePlayers = checkNotNull(match().players).first()
+
+        @Test
+        fun `maps the summary of a comeback`() = runTest {
+            val match = match()
+
+            assertEquals(9154377493L, match.matchId)
+            assertEquals(22L, match.version)
+            assertEquals(true, match.odData?.hasParsed)
+            assertEquals(false, match.radiantWin)
+            assertEquals(1873L, match.duration)
+            assertEquals(26L, match.radiantScore)
+            assertEquals(39L, match.direScore)
+            assertEquals(61L, match.patch)
+            assertEquals(9676L, match.comeback)
+            assertEquals(54434L, match.stomp)
+        }
+
+        @Test
+        fun `maps the replay derived logs`() = runTest {
+            val match = match()
+
+            assertEquals(12, match.teamfights?.size)
+            assertEquals(24, match.objectives?.size)
+            assertEquals(23, match.chat?.size)
+            assertEquals(32, match.radiantGoldAdv?.size)
+        }
+
+        @Test
+        fun `maps the assists of a player`() = runTest {
+            val player = firstPlayer()
+
+            assertEquals(6L, player.assists)
+            assertEquals(6, player.assistsLog?.size)
+            val assist = checkNotNull(player.assistsLog).first()
+            assertEquals(5L, assist.time)
+            assertEquals("npc_dota_hero_necrolyte", assist.key)
+        }
+    }
+
+    @Nested
+    inner class GetMatchAbandonedMatch {
+
+        private suspend fun match(): MatchResponse = getMatch(matchId = 9156129925L)
+
+        @Test
+        fun `maps a parsed match that ended within minutes`() = runTest {
+            val match = match()
+
+            assertEquals(9156129925L, match.matchId)
+            assertEquals(22L, match.version)
+            assertEquals(true, match.odData?.hasParsed)
+            assertEquals(210L, match.duration)
+            assertEquals(0L, match.`throw`)
+            assertEquals(1344L, match.loss)
+            assertEquals(4, match.radiantGoldAdv?.size)
+            assertEquals(1, match.teamfights?.size)
+        }
+
+        @Test
+        fun `maps the assists of a player without any to an empty list`() = runTest {
+            val player = checkNotNull(match().players).first()
+
+            assertEquals(0L, player.assists)
+            assertEquals(emptyList<Nothing>(), player.assistsLog)
+        }
+    }
+
+    @Nested
+    inner class GetMatchUnparsedMatch {
+
+        private suspend fun match(): MatchResponse = getMatch(matchId = 9156109925L)
+
+        @Test
+        fun `maps the summary of a match whose replay is not parsed`() = runTest {
+            val match = match()
+
+            assertEquals(9156109925L, match.matchId)
+            assertEquals(true, match.radiantWin)
+            assertEquals(1785L, match.duration)
+            assertEquals(47L, match.radiantScore)
+            assertEquals(26L, match.direScore)
+            assertEquals(15, match.picksBans?.size)
+            assertEquals(true, match.odData?.hasApi)
+            assertEquals(false, match.odData?.hasParsed)
+        }
+
+        @Test
+        fun `leaves the replay derived fields of the match null`() = runTest {
+            val match = match()
+
+            assertNull(match.version)
+            assertNull(match.teamfights)
+            assertNull(match.objectives)
+            assertNull(match.chat)
+            assertNull(match.radiantGoldAdv)
+            assertNull(match.radiantXpAdv)
+            assertNull(match.draftTimings)
+        }
+
+        @Test
+        fun `maps the scoreboard of a player`() = runTest {
+            val match = match()
+
+            assertEquals(10, match.players?.size)
+            val player = checkNotNull(match.players).first()
+            assertEquals(29L, player.heroId)
+            assertEquals(4L, player.kills)
+            assertEquals(4L, player.deaths)
+            assertEquals(15L, player.assists)
+            assertEquals(14625L, player.netWorth)
+            assertEquals(504.0, player.benchmarks?.get("gold_per_min")?.raw)
+        }
+
+        @Test
+        fun `leaves the replay derived fields of a player null`() = runTest {
+            val player = checkNotNull(match().players).first()
+
+            assertNull(player.stuns)
+            assertNull(player.lhT)
+            assertNull(player.killsLog)
+            assertNull(player.assistsLog)
+            assertNull(player.purchaseLog)
+            assertNull(player.obsLog)
         }
     }
 

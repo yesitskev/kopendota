@@ -1,0 +1,42 @@
+{
+  "command": "SELECT",
+  "rowCount": 3,
+  "oid": null,
+  "rows": [
+    {
+      "hero_id": 91,
+      "is_pick": false
+    },
+    {
+      "hero_id": 33,
+      "is_pick": false
+    },
+    {
+      "hero_id": 62,
+      "is_pick": false
+    }
+  ],
+  "fields": [
+    {
+      "name": "hero_id",
+      "tableID": 16571,
+      "columnID": 3,
+      "dataTypeID": 23,
+      "dataTypeSize": 4,
+      "dataTypeModifier": -1,
+      "format": "text"
+    },
+    {
+      "name": "is_pick",
+      "tableID": 16571,
+      "columnID": 2,
+      "dataTypeID": 16,
+      "dataTypeSize": 1,
+      "dataTypeModifier": -1,
+      "format": "text"
+    }
+  ],
+  "RowCtor": null,
+  "rowAsArray": false,
+  "err": null
+}

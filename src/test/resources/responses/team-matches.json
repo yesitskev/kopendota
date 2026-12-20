@@ -1,0 +1,32 @@
+[
+  {
+    "match_id": 9141880784,
+    "radiant_win": false,
+    "radiant_score": 21,
+    "dire_score": 37,
+    "radiant": false,
+    "duration": 2823,
+    "start_time": 1797196339,
+    "leagueid": 20635,
+    "league_name": "DreamLeague Season 30",
+    "cluster": 271,
+    "opposing_team_id": 9823272,
+    "opposing_team_name": "Team Yandex",
+    "opposing_team_logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/"
+  },
+  {
+    "match_id": 9141732924,
+    "radiant_win": false,
+    "radiant_score": 19,
+    "dire_score": 29,
+    "radiant": false,
+    "duration": 2369,
+    "start_time": 1797192000,
+    "leagueid": 20635,
+    "league_name": "DreamLeague Season 30",
+    "cluster": 442,
+    "opposing_team_id": 9823272,
+    "opposing_team_name": "Team Yandex",
+    "opposing_team_logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/"
+  }
+]

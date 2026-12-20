@@ -1,0 +1,16 @@
+[
+  {
+    "scenario": "first_blood",
+    "is_radiant": true,
+    "region": 8,
+    "games": "1597",
+    "wins": "897"
+  },
+  {
+    "scenario": "first_blood",
+    "is_radiant": true,
+    "region": 31,
+    "games": "23",
+    "wins": "13"
+  }
+]

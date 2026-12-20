@@ -91,10 +91,12 @@ data class TeamPlayersResponse(
 data class TeamHeroesResponse(
     /** The ID value of the hero played. */
     @SerialName("hero_id") val heroId: Long? = null,
-    /** Hero name. */
+    /** Hero name. Documented by OpenDota, which sends [localizedName] in its place. */
     @SerialName("name") val name: String? = null,
     /** Number of games played. */
     @SerialName("games_played") val gamesPlayed: Long? = null,
     /** Number of wins. */
     @SerialName("wins") val wins: Long? = null,
+    /** Display name of the hero, for example `Rubick`. */
+    @SerialName("localized_name") val localizedName: String? = null,
 )
