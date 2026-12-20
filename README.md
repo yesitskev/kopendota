@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.yesitskev:kopendota:1.0.0")
+    implementation("io.github.yesitskev:kopendota:2.0.0")
 }
 ```
 
@@ -56,7 +56,7 @@ To work against an unreleased change, build the jar locally:
 git clone https://github.com/yesitskev/kopendota.git
 cd kopendota
 ./gradlew build
-# -> build/libs/kopendota-1.0-SNAPSHOT.jar
+# -> build/libs/kopendota-2.0.0-SNAPSHOT.jar
 ```
 
 ### Use it from a neighbouring project
@@ -85,7 +85,7 @@ Declare one of them yourself only to pin a different version:
 
 ```kotlin
 dependencies {
-    implementation("io.github.yesitskev:kopendota:1.0.0")
+    implementation("io.github.yesitskev:kopendota:2.0.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 }
 ```
@@ -310,7 +310,7 @@ val items = openDota.getConstants(resource = "items")
 `getConstants` returns `JsonElement` rather than a model, because its payload differs per resource, so you decode it to
 whatever shape you need. The rows of `queryExplorer` are raw for the same reason: their columns are those of your query.
 
-### Upgrading from 1.0.0
+### Upgrading from 1.0.0 to 2.0.0
 
 The methods that returned raw JSON still work, but are deprecated in favour of a typed one:
 
