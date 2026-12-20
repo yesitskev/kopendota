@@ -73,6 +73,10 @@ data class PlayersResponseProfile(
     @SerialName("is_contributor") val isContributor: Boolean? = null,
     /** Boolean indicating if the user subscribed to OpenDota. */
     @SerialName("is_subscriber") val isSubscriber: Boolean? = null,
+    /** Status of the player. Only ever seen as `null`, so its type is not known. */
+    @SerialName("status") val status: JsonElement? = null,
+    /** Whether the player's full match history could not be fetched from Steam. */
+    @SerialName("fh_unavailable") val fhUnavailable: Boolean? = null,
 )
 
 /**
@@ -128,6 +132,26 @@ data class PlayerObjectResponse(
     @SerialName("locked_until") val lockedUntil: Long? = null,
     /** Rating estimate based on ranked matches. */
     @SerialName("computed_mmr") val computedMmr: Double? = null,
+    /** Time of the last match the player played. */
+    @SerialName("last_match_time") val lastMatchTime: String? = null,
+    /** Whether the player subscribes to Dota Plus. */
+    @SerialName("plus") val plus: Boolean? = null,
+    /** Time the player's Steam profile was last fetched. */
+    @SerialName("profile_time") val profileTime: String? = null,
+    /** Time the player's medal was last fetched. */
+    @SerialName("rank_tier_time") val rankTierTime: String? = null,
+    /** The player's Dota medal and rank. Only returned for top players. */
+    @SerialName("rank_tier") val rankTier: Long? = null,
+    /** The player's medal as recorded with the rating. Only returned for top players. */
+    @SerialName("rating") val rating: Long? = null,
+    /** Change the player's last rated match made to the rating estimate. Only returned for top players. */
+    @SerialName("delta") val delta: Double? = null,
+    /** ID of the player's last rated match. Only returned for top players. */
+    @SerialName("match_id") val matchId: Long? = null,
+    /** Rating deviation, how uncertain the rating estimate is. Only returned for top players. */
+    @SerialName("rd") val rd: Double? = null,
+    /** Time the rating estimate last changed. Only returned for top players. */
+    @SerialName("last_rated_at") val lastRatedAt: String? = null,
 )
 
 /**
@@ -266,6 +290,8 @@ data class PlayerRecentMatchesResponse(
     @SerialName("party_size") val partySize: Long? = null,
     /** 1-indexed facet, see https://github.com/odota/dotaconstants/blob/master/build/hero_abilities.json. */
     @SerialName("hero_variant") val heroVariant: Long? = null,
+    /** Total tower damage done by the player. */
+    @SerialName("tower_damage") val towerDamage: Long? = null,
 )
 
 /**
@@ -403,6 +429,16 @@ data class PlayerProsResponse(
     @SerialName("with_gpm_sum") val withGpmSum: Long? = null,
     /** Sum of the queried player's experience per minute across shared team matches. */
     @SerialName("with_xpm_sum") val withXpmSum: Long? = null,
+    /** Player's Steam name. */
+    @SerialName("personaname") val personaname: String? = null,
+    /** Time of the last match the player played. */
+    @SerialName("last_match_time") val lastMatchTime: String? = null,
+    /** Whether the player subscribes to Dota Plus. */
+    @SerialName("plus") val plus: Boolean? = null,
+    /** Time the player's Steam profile was last fetched. */
+    @SerialName("profile_time") val profileTime: String? = null,
+    /** Time the player's medal was last fetched. */
+    @SerialName("rank_tier_time") val rankTierTime: String? = null,
 )
 
 /**
@@ -445,7 +481,34 @@ data class PlayerCountsResponse(
     @SerialName("region") val region: JsonElement? = null,
     /** Patch ID, from dotaconstants. */
     @SerialName("patch") val patch: JsonElement? = null,
-)
+    /** Record on each side, keyed by `1` for Radiant and `0` for Dire. */
+    @SerialName("is_radiant") val isRadiant: Map<String, PlayerCountsResponseCount>? = null,
+) {
+
+    /** [leaverStatus] decoded to the record of each leaver status, keyed by its ID. */
+    val leaverStatusCounts: Map<String, PlayerCountsResponseCount>?
+        get() = leaverStatus.decodeOrNull()
+
+    /** [gameMode] decoded to the record of each game mode, keyed by its ID. */
+    val gameModeCounts: Map<String, PlayerCountsResponseCount>?
+        get() = gameMode.decodeOrNull()
+
+    /** [lobbyType] decoded to the record of each lobby type, keyed by its ID. */
+    val lobbyTypeCounts: Map<String, PlayerCountsResponseCount>?
+        get() = lobbyType.decodeOrNull()
+
+    /** [laneRole] decoded to the record of each lane role, keyed by its ID. */
+    val laneRoleCounts: Map<String, PlayerCountsResponseCount>?
+        get() = laneRole.decodeOrNull()
+
+    /** [region] decoded to the record of each region, keyed by its ID. */
+    val regionCounts: Map<String, PlayerCountsResponseCount>?
+        get() = region.decodeOrNull()
+
+    /** [patch] decoded to the record of each patch, keyed by its ID. */
+    val patchCounts: Map<String, PlayerCountsResponseCount>?
+        get() = patch.decodeOrNull()
+}
 
 /**
  * Returned by the `GET /players/{account_id}/wl` endpoint.
@@ -471,7 +534,16 @@ data class PlayerWardMapResponse(
     @SerialName("obs") val obs: JsonElement? = null,
     /** Sentry ward placements, keyed by map coordinate. */
     @SerialName("sen") val sen: JsonElement? = null,
-)
+) {
+
+    /** [obs] decoded to the number of wards placed, keyed by x and then y coordinate. */
+    val obsCounts: Map<String, Map<String, Long>>?
+        get() = obs.decodeOrNull()
+
+    /** [sen] decoded to the number of wards placed, keyed by x and then y coordinate. */
+    val senCounts: Map<String, Map<String, Long>>?
+        get() = sen.decodeOrNull()
+}
 
 /**
  * Returned by the `GET /players/{account_id}/wordcloud` endpoint.
@@ -484,7 +556,16 @@ data class PlayerWordCloudResponse(
     @SerialName("my_word_counts") val myWordCounts: JsonElement? = null,
     /** Counts of words said by everyone in the player's matches, keyed by word. */
     @SerialName("all_word_counts") val allWordCounts: JsonElement? = null,
-)
+) {
+
+    /** [myWordCounts] decoded to the number of times each word was said. */
+    val myWords: Map<String, Long>?
+        get() = myWordCounts.decodeOrNull()
+
+    /** [allWordCounts] decoded to the number of times each word was said. */
+    val allWords: Map<String, Long>?
+        get() = allWordCounts.decodeOrNull()
+}
 
 /**
  * Returned by the `GET /players/{account_id}/ratings` endpoint.
@@ -518,4 +599,34 @@ data class PlayerRankingsResponse(
     @SerialName("percent_rank") val percentRank: Double? = null,
     /** Numeric_rank. */
     @SerialName("card") val card: Long? = null,
+)
+
+/**
+ * A player's record in one category of match.
+ *
+ * Nested payload of [PlayerCountsResponse].
+ */
+@Serializable
+data class PlayerCountsResponseCount(
+    /** Number of matches played. */
+    @SerialName("games") val games: Long? = null,
+    /** Number of those matches the player won. */
+    @SerialName("win") val win: Long? = null,
+)
+
+/**
+ * A player's record in the matches that fall into one bucket of a histogram.
+ *
+ * Returned by the `GET /players/{account_id}/histograms/{field}` endpoint.
+ *
+ * @see io.github.yesitskev.kopendota.OpenDota.getPlayerHistogramBuckets
+ */
+@Serializable
+data class PlayerHistogramsResponse(
+    /** Lower bound of the bucket, in the unit of the requested field. */
+    @SerialName("x") val x: Double? = null,
+    /** Number of matches in the bucket. */
+    @SerialName("games") val games: Long? = null,
+    /** Number of those matches the player won. */
+    @SerialName("win") val win: Long? = null,
 )

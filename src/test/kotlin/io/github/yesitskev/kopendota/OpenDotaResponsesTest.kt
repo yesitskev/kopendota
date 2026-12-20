@@ -1,6 +1,10 @@
 package io.github.yesitskev.kopendota
 
+import io.github.yesitskev.kopendota.model.PlayerCountsResponse
+import io.github.yesitskev.kopendota.model.PlayerCountsResponseCount
 import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
@@ -20,18 +24,14 @@ class OpenDotaResponsesTest {
 
     private lateinit var server: MockWebServer
 
-    private lateinit var client: OpenDotaClient
-
     @BeforeEach
     fun startServer() {
         server = MockWebServer()
         server.start()
-        client = OpenDotaClient(baseUrl = server.url("/").toString())
     }
 
     @AfterEach
     fun stopServer() {
-        client.close()
         server.close()
     }
 
@@ -44,16 +44,23 @@ class OpenDotaResponsesTest {
         name: String,
         path: String,
         method: String = "GET",
+        json: Json = STRICT_JSON,
         call: suspend OpenDota.() -> T,
     ): T {
         server.enqueue(MockResponse.Builder().code(200).body(fixture(name)).build())
 
-        val response = client.openDota.call()
+        val response = OpenDotaClient(json = json, baseUrl = server.url("/").toString()).use { it.openDota.call() }
 
         val request = checkNotNull(server.takeRequest(5, TimeUnit.SECONDS)) { "No request was made" }
         assertEquals(path, request.url.encodedPath)
         assertEquals(method, request.method)
         return response
+    }
+
+    private companion object {
+
+        /** Fails on a field the models do not map, so a fixture cannot hold one unnoticed. */
+        val STRICT_JSON: Json = Json { ignoreUnknownKeys = false }
     }
 
     @Nested
@@ -73,6 +80,7 @@ class OpenDotaResponsesTest {
             assertEquals(accountId, player.profile?.accountId)
             assertEquals("Dendi", player.profile?.name)
             assertEquals(true, player.profile?.plus)
+            assertEquals(true, player.profile?.fhUnavailable)
         }
 
         @Test
@@ -91,6 +99,7 @@ class OpenDotaResponsesTest {
 
             assertEquals(listOf(9155017689L, 9154868622L), matches.map { it.matchId })
             assertEquals(394L, matches.first().xpPerMin)
+            assertEquals(20L, matches.first().towerDamage)
             assertEquals(true, matches.first().isRoaming)
         }
 
@@ -152,6 +161,8 @@ class OpenDotaResponsesTest {
             assertEquals("Puppey", pro.name)
             assertEquals("Team Secret", pro.teamName)
             assertEquals(751L, pro.games)
+            assertEquals("Puppey", pro.personaname)
+            assertEquals("2025-12-06T15:28:58.000Z", pro.lastMatchTime)
             assertEquals(true, pro.isPro)
         }
 
@@ -171,9 +182,29 @@ class OpenDotaResponsesTest {
             val stayed = checkNotNull(counts.leaverStatus).jsonObject.getValue("0").jsonObject
             assertEquals(21640, stayed.getValue("games").jsonPrimitive.int)
             assertEquals(setOf("2", "3"), counts.patch?.jsonObject?.keys)
+            assertEquals(6240L, counts.isRadiant?.get("1")?.win)
         }
 
         @Test
+        fun `getPlayerCounts decodes the record of each category`() = runTest {
+            val counts = respond("player-counts", "/players/70388657/counts") { getPlayerCounts(accountId) }
+
+            assertEquals(PlayerCountsResponseCount(games = 21640, win = 11472), counts.leaverStatusCounts?.get("0"))
+            assertEquals(867L, counts.gameModeCounts?.get("0")?.win)
+            assertEquals(2761L, counts.lobbyTypeCounts?.get("1")?.games)
+            assertEquals(452L, counts.laneRoleCounts?.get("1")?.win)
+            assertEquals(227L, counts.regionCounts?.get("0")?.games)
+            assertEquals(313L, counts.patchCounts?.get("2")?.games)
+        }
+
+        @Test
+        fun `decodes an absent or null category to null`() {
+            assertNull(PlayerCountsResponse().patchCounts)
+            assertNull(PlayerCountsResponse(patch = JsonNull).patchCounts)
+        }
+
+        @Test
+        @Suppress("DEPRECATION")
         fun `getPlayerHistograms returns the buckets of the field`() = runTest {
             val buckets = respond("player-histograms", "/players/70388657/histograms/kills") {
                 getPlayerHistograms(accountId, field = "kills")
@@ -183,11 +214,24 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        fun `getPlayerHistogramBuckets maps the buckets of the field`() = runTest {
+            val buckets = respond("player-histograms", "/players/70388657/histograms/kills") {
+                getPlayerHistogramBuckets(accountId, field = "kills")
+            }
+
+            assertEquals(listOf(0.0, 2.0), buckets.map { it.x })
+            assertEquals(1440L, buckets.first().games)
+            assertEquals(203L, buckets.first().win)
+        }
+
+        @Test
         fun `getPlayerWardMap maps the wards by coordinate`() = runTest {
             val wardMap = respond("player-ward-map", "/players/70388657/wardmap") { getPlayerWardMap(accountId) }
 
             assertEquals(setOf("73", "74", "87"), wardMap.obs?.jsonObject?.keys)
             assertEquals(setOf("79", "80", "81"), wardMap.sen?.jsonObject?.keys)
+            assertEquals(1L, wardMap.obsCounts?.get("73")?.get("154"))
+            assertEquals(1L, wardMap.senCounts?.get("79")?.get("103"))
         }
 
         @Test
@@ -196,6 +240,8 @@ class OpenDotaResponsesTest {
 
             assertEquals(1, words.myWordCounts?.jsonObject?.getValue("gold")?.jsonPrimitive?.int)
             assertEquals(1, words.allWordCounts?.jsonObject?.getValue("alch")?.jsonPrimitive?.int)
+            assertEquals(mapOf("gold" to 1L, "is" to 1L, "mars" to 1L), words.myWords)
+            assertEquals(2L, words.allWords?.get("-"))
         }
 
         @Test
@@ -230,6 +276,10 @@ class OpenDotaResponsesTest {
             val players = respond("top-players", "/topPlayers") { getTopPlayers() }
 
             assertEquals(listOf(6210.36, 5699.1216), players.map { it.computedMmr })
+            assertEquals(4.367923, players.first().delta)
+            assertEquals(100.0, players.first().rd)
+            assertEquals(42L, players.first().rankTier)
+            assertEquals("2026-12-09T20:59:24.407Z", players.first().lastRatedAt)
         }
 
         @Test
@@ -239,6 +289,8 @@ class OpenDotaResponsesTest {
             assertEquals(1111506L, player.accountId)
             assertEquals("LINE", player.name)
             assertEquals(10260822L, player.teamId)
+            assertEquals("2026-12-19T17:52:33.000Z", player.lastMatchTime)
+            assertEquals(true, player.plus)
             assertNull(player.computedMmr)
         }
 
@@ -248,6 +300,7 @@ class OpenDotaResponsesTest {
 
             assertEquals(2, players.size)
             assertEquals("2026-12-20T01:50:16.000Z", players.first().lastMatchTime)
+            assertEquals(1.0, players.first().sml)
         }
     }
 
@@ -262,6 +315,7 @@ class OpenDotaResponsesTest {
             assertEquals("Team Lynx", match.radiantName)
             assertEquals("CyberHero", match.direName)
             assertEquals(1180556L, match.seriesId)
+            assertEquals(22L, match.version)
             assertEquals(true, match.radiantWin)
         }
 
@@ -282,6 +336,7 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        @Suppress("DEPRECATION")
         fun `findMatches returns the matches of the line ups`() = runTest {
             val matches = respond("find-matches", "/findMatches") {
                 findMatches(teamA = listOf(14L), teamB = listOf(86L))
@@ -294,12 +349,78 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        @Suppress("DEPRECATION")
         fun `getLive returns the ongoing games`() = runTest {
             val games = respond("live", "/live") { getLive() }
 
             assertEquals(2, games.size)
             assertEquals(6259, games.first().jsonObject.getValue("average_mmr").jsonPrimitive.int)
             assertEquals(2, games.first().jsonObject.getValue("players").jsonArray.size)
+        }
+
+        @Test
+        fun `getLiveGames maps the ongoing games`() = runTest {
+            val games = respond("live", "/live") { getLiveGames() }
+
+            val game = games.first()
+            assertEquals(9155980533L, game.matchId)
+            assertEquals(30159396208818862L, game.lobbyId)
+            assertEquals(6259L, game.averageMmr)
+            assertEquals(108779L, game.radiantLead)
+            assertEquals(145L, game.players?.first()?.heroId)
+            assertNull(game.players?.first()?.name)
+        }
+
+        @Test
+        fun `getLiveGames maps the registration of a pro`() = runTest {
+            val games = respond("live", "/live") { getLiveGames() }
+
+            val pro = checkNotNull(games.last().players).last()
+            assertEquals("JACKBOYS", pro.name)
+            assertEquals("Team Nemesis", pro.teamName)
+        }
+
+        @Test
+        fun `findMatchesByHeroes maps the matches of the line ups`() = runTest {
+            val match = respond("find-matches", "/findMatches") {
+                findMatchesByHeroes(teamA = listOf(14L), teamB = listOf(86L))
+            }.first()
+
+            assertEquals(9156125597L, match.matchId)
+            assertEquals(listOf(61L, 35L, 94L, 14L, 4L), match.teamA)
+            assertEquals(listOf(6L, 11L, 86L, 63L, 32L), match.teamB)
+            assertEquals(false, match.teamAWin)
+        }
+
+        @Test
+        fun `requestParse maps the queued job`() = runTest {
+            val request = respond("submit-request", "/request/9156147487", method = "POST") {
+                requestParse(9156147487L)
+            }
+
+            assertEquals(784919652L, request.job?.jobId)
+        }
+
+        @Test
+        fun `getParseJob maps a job that is still queued`() = runTest {
+            val job = respond("request-status", "/request/784919652") { getParseJob(784919652L) }
+
+            assertEquals(784919652L, job?.jobId)
+            assertEquals(784919652L, job?.id)
+            assertEquals("parse", job?.type)
+            assertEquals("2026-12-20T04:27:49.996Z", job?.timestamp)
+            assertEquals("2026-12-20T04:27:49.996Z", job?.nextAttemptTime)
+            assertEquals(1L, job?.attempts)
+            assertEquals(-1L, job?.priority)
+            assertEquals("parse:9156147487", job?.jobKey)
+            assertEquals(9156147487L, job?.data?.matchId)
+        }
+
+        @Test
+        fun `getParseJob returns null for a job that left the queue`() = runTest {
+            val job = respond("request-status-finished", "/request/784919652") { getParseJob(784919652L) }
+
+            assertNull(job)
         }
 
         @Test
@@ -312,20 +433,22 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        @Suppress("DEPRECATION")
         fun `submitRequest returns the queued job`() = runTest {
-            val request = respond("submit-request", "/request/9156109925", method = "POST") {
-                submitRequest(9156109925L)
+            val request = respond("submit-request", "/request/9156147487", method = "POST") {
+                submitRequest(9156147487L)
             }
 
             val job = request.jsonObject.getValue("job").jsonObject
-            assertEquals(271828182L, job.getValue("jobId").jsonPrimitive.long)
+            assertEquals(784919652L, job.getValue("jobId").jsonPrimitive.long)
         }
 
         @Test
+        @Suppress("DEPRECATION")
         fun `getRequestStatus returns the state of the job`() = runTest {
-            val status = respond("request-status", "/request/271828182") { getRequestStatus("271828182") }
+            val status = respond("request-status", "/request/784919652") { getRequestStatus("784919652") }
 
-            assertEquals(271828182L, status.jsonObject.getValue("jobId").jsonPrimitive.long)
+            assertEquals(784919652L, status.jsonObject.getValue("jobId").jsonPrimitive.long)
         }
     }
 
@@ -340,6 +463,7 @@ class OpenDotaResponsesTest {
 
             assertEquals(listOf("Anti-Mage", "Axe"), heroes.map { it.localizedName })
             assertEquals(listOf("Carry", "Escape", "Nuker"), heroes.first().roles)
+            assertEquals(2L, heroes.first().legs)
         }
 
         @Test
@@ -349,6 +473,10 @@ class OpenDotaResponsesTest {
             assertEquals(listOf("Anti-Mage", "Earthshaker"), heroes.map { it.localizedName })
             assertEquals(listOf(0.0, 0.25), heroes.map { it.baseManaRegen })
             assertEquals(147751L, heroes.first().turboPicks)
+            assertEquals(listOf("am", "wei"), heroes.first().aliases)
+            assertEquals(345964L, heroes.first().pubPick)
+            assertEquals(166269L, heroes.first().pubWin)
+            assertEquals(7, heroes.first().pubPickTrend?.size)
         }
 
         @Test
@@ -358,6 +486,10 @@ class OpenDotaResponsesTest {
             assertEquals(9155349765L, match.matchId)
             assertEquals(18390L, match.leagueid)
             assertEquals(true, match.radiant)
+            assertEquals(128L, match.playerSlot)
+            assertEquals(3L, match.kills)
+            assertEquals(5L, match.deaths)
+            assertEquals(8L, match.assists)
         }
 
         @Test
@@ -367,6 +499,7 @@ class OpenDotaResponsesTest {
             assertEquals(11L, matchup.heroId)
             assertEquals(301L, matchup.gamesPlayed)
             assertEquals(156L, matchup.wins)
+            assertEquals(47L, matchup.advantage)
         }
 
         @Test
@@ -478,6 +611,9 @@ class OpenDotaResponsesTest {
             assertEquals(teamId, team.teamId)
             assertEquals("Liquid", team.tag)
             assertEquals(1556.7753, team.rating)
+            assertEquals(19.952961, team.delta)
+            assertEquals(9141880784L, team.matchId)
+            assertEquals("https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png", team.logoUrl)
         }
 
         @Test
@@ -543,6 +679,7 @@ class OpenDotaResponsesTest {
     inner class OpenDotaResponsesService {
 
         @Test
+        @Suppress("DEPRECATION")
         fun `getExplorer returns the rows of the query`() = runTest {
             val result = respond("explorer", "/explorer") { getExplorer("select 1") }.jsonObject
 
@@ -551,10 +688,35 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        fun `queryExplorer maps the rows and the columns of the query`() = runTest {
+            val result = respond("explorer", "/explorer", json = OpenDotaClient.DEFAULT_JSON) {
+                queryExplorer("select 1")
+            }
+
+            assertEquals("SELECT", result.command)
+            assertEquals(3L, result.rowCount)
+            assertEquals(listOf(91, 33, 62), result.rows?.map { it.getValue("hero_id").jsonPrimitive.int })
+            assertEquals(listOf("hero_id", "is_pick"), result.fields?.map { it.name })
+            assertNull(result.err)
+        }
+
+        @Test
         fun `getMetadata leaves an absent banner null`() = runTest {
             val metadata = respond("metadata", "/metadata") { getMetadata() }
 
             assertNull(metadata.banner)
+        }
+
+        @Test
+        fun `getMetadata maps the limits and the scenario parameters`() = runTest {
+            val metadata = respond("metadata", "/metadata") { getMetadata() }
+
+            assertEquals(3000L, metadata.freeCallLimit)
+            assertEquals(60L, metadata.freeRateLimit)
+            assertEquals(3000L, metadata.premRateLimit)
+            assertEquals(false, metadata.isSubscriber)
+            assertEquals(1400L, metadata.scenarios?.itemCost)
+            assertEquals(listOf(900L, 1800L, 2700L, 3600L, 5400L), metadata.scenarios?.gameDurationBucket)
         }
 
         @Test
@@ -566,10 +728,20 @@ class OpenDotaResponsesTest {
         }
 
         @Test
+        @Suppress("DEPRECATION")
         fun `getHealth returns the usage of each service`() = runTest {
             val health = respond("health", "/health") { getHealth() }
 
             assertEquals(setOf("postgresUsage", "redisUsage"), health.jsonObject.keys)
+        }
+
+        @Test
+        fun `getServiceHealth maps the usage of each service`() = runTest {
+            val postgres = respond("health", "/health") { getServiceHealth() }.getValue("postgresUsage")
+
+            assertEquals(166023649823L, postgres.metric)
+            assertEquals(350000000000L, postgres.limit)
+            assertEquals(1797739464L, postgres.timestamp)
         }
 
         @Test

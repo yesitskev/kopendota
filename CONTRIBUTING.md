@@ -127,7 +127,7 @@ the reference.
 
 The API is [subject to OpenDota's own terms and limits](https://www.opendota.com/api-keys). When you gather evidence
 for a change, request what you need and no more. Do not script a sweep of thousands of matches to find a field;
-a handful of responses makes the point. `submitRequest`, which queues a replay for parsing, counts as ten calls.
+a handful of responses makes the point. `requestParse`, which queues a replay for parsing, counts as ten calls.
 
 The tests must never call the live API. Record a fixture and serve it from `MockWebServer`.
 

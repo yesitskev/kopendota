@@ -26,6 +26,12 @@ data class TeamObjectResponse(
     @SerialName("name") val name: String? = null,
     /** The team tag/abbreviation. */
     @SerialName("tag") val tag: String? = null,
+    /** Change the team's last match made to its rating. */
+    @SerialName("delta") val delta: Double? = null,
+    /** ID of the match the team's rating last changed in. */
+    @SerialName("match_id") val matchId: Long? = null,
+    /** URL of the team's logo. */
+    @SerialName("logo_url") val logoUrl: String? = null,
 )
 
 /**

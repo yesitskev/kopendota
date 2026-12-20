@@ -1,0 +1,13 @@
+{
+  "id": 784929190,
+  "type": "parse",
+  "timestamp": "2026-12-20T04:31:17.695Z",
+  "attempts": 1,
+  "data": {
+    "match_id": 9156109925
+  },
+  "next_attempt_time": "2026-12-20T04:31:17.695Z",
+  "priority": -1,
+  "job_key": "parse:9156109925",
+  "jobId": 784929190
+}

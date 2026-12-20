@@ -22,6 +22,8 @@ data class HeroObjectResponse(
     @SerialName("attack_type") val attackType: String? = null,
     /** Roles the hero fills, for example `Carry`, `Support` or `Nuker`. */
     @SerialName("roles") val roles: List<String>? = null,
+    /** Number of legs the hero has. */
+    @SerialName("legs") val legs: Long? = null,
 )
 
 /**
@@ -141,6 +143,20 @@ data class HeroStatsResponse(
     @SerialName("8_pick") val pick8: Long? = null,
     /** Immortal wins. */
     @SerialName("8_win") val win8: Long? = null,
+    /** Short names the hero is also known by, for example `am`. */
+    @SerialName("aliases") val aliases: List<String>? = null,
+    /** Turbo picks over the recent period, oldest first. */
+    @SerialName("turbo_picks_trend") val turboPicksTrend: List<Long>? = null,
+    /** Turbo wins over the recent period, oldest first. */
+    @SerialName("turbo_wins_trend") val turboWinsTrend: List<Long>? = null,
+    /** Picks in public matches across every rank. */
+    @SerialName("pub_pick") val pubPick: Long? = null,
+    /** Public match picks over the recent period, oldest first. */
+    @SerialName("pub_pick_trend") val pubPickTrend: List<Long>? = null,
+    /** Wins in public matches across every rank. */
+    @SerialName("pub_win") val pubWin: Long? = null,
+    /** Public match wins over the recent period, oldest first. */
+    @SerialName("pub_win_trend") val pubWinTrend: List<Long>? = null,
 )
 
 /**
@@ -156,6 +172,8 @@ data class HeroMatchupsResponse(
     @SerialName("games_played") val gamesPlayed: Long? = null,
     /** Number of games won. */
     @SerialName("wins") val wins: Long? = null,
+    /** Advantage of the hero in the matchup, as OpenDota scores it. */
+    @SerialName("advantage") val advantage: Long? = null,
 )
 
 /**

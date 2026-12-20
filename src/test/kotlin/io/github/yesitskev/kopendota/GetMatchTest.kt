@@ -32,27 +32,47 @@ class GetMatchTest {
         server.close()
     }
 
-    private fun fixture(matchId: Long): String =
-        checkNotNull(javaClass.getResourceAsStream("/matches/match-$matchId.json")) {
-            "No recorded response for match $matchId"
-        }
+    private fun fixture(resource: String): String =
+        checkNotNull(javaClass.getResourceAsStream(resource)) { "No recorded response at $resource" }
             .use { it.readBytes().decodeToString() }
 
-    private suspend fun getMatch(matchId: Long, json: Json = OpenDotaClient.DEFAULT_JSON): MatchResponse {
-        server.enqueue(MockResponse.Builder().code(200).body(fixture(matchId)).build())
+    private suspend fun <T> respond(
+        resource: String,
+        json: Json = OpenDotaClient.DEFAULT_JSON,
+        call: suspend OpenDota.() -> T,
+    ): T {
+        server.enqueue(MockResponse.Builder().code(200).body(fixture(resource)).build())
 
-        return OpenDotaClient(json = json, baseUrl = server.url("/").toString()).openDota.getMatch(matchId)
+        return OpenDotaClient(json = json, baseUrl = server.url("/").toString()).use { it.openDota.call() }
     }
+
+    private suspend fun getMatch(matchId: Long, json: Json = OpenDotaClient.DEFAULT_JSON): MatchResponse =
+        respond("/matches/match-$matchId.json", json) { getMatch(matchId) }
+
+    private suspend fun getMatchBeforeRequest(
+        matchId: Long,
+        json: Json = OpenDotaClient.DEFAULT_JSON,
+    ): MatchResponse = respond("/matches/match-$matchId-before-request.json", json) { getMatch(matchId) }
 
     @Nested
     inner class GetMatchFieldCoverage {
 
         @ParameterizedTest
-        @ValueSource(longs = [9028263007L, 9060239199L, 9154377493L, 9156129925L, 9156109925L])
+        @ValueSource(longs = [9028263007L, 9060239199L, 9154377493L, 9156129925L, 9156109925L, 9156147487L])
         fun `maps every field of a recorded match response`(matchId: Long) = runTest {
             val strictJson = Json { ignoreUnknownKeys = false }
 
             val match = getMatch(matchId = matchId, json = strictJson)
+
+            assertEquals(matchId, match.matchId)
+        }
+
+        @ParameterizedTest
+        @ValueSource(longs = [9156109925L, 9156147487L])
+        fun `maps every field of a match recorded before its parse request`(matchId: Long) = runTest {
+            val strictJson = Json { ignoreUnknownKeys = false }
+
+            val match = getMatchBeforeRequest(matchId = matchId, json = strictJson)
 
             assertEquals(matchId, match.matchId)
         }
@@ -564,7 +584,7 @@ class GetMatchTest {
     @Nested
     inner class GetMatchUnparsedMatch {
 
-        private suspend fun match(): MatchResponse = getMatch(matchId = 9156109925L)
+        private suspend fun match(): MatchResponse = getMatchBeforeRequest(matchId = 9156109925L)
 
         @Test
         fun `maps the summary of a match whose replay is not parsed`() = runTest {
@@ -617,6 +637,100 @@ class GetMatchTest {
             assertNull(player.assistsLog)
             assertNull(player.purchaseLog)
             assertNull(player.obsLog)
+        }
+    }
+
+    @Nested
+    inner class GetMatchParseRequest {
+
+        @Test
+        fun `maps a match from unparsed to parsed once its job parsed the replay`() = runTest {
+            val matchId = 9156109925L
+
+            val before = getMatchBeforeRequest(matchId)
+            val request = respond("/responses/submit-request-$matchId.json") { requestParse(matchId) }
+            val jobId = checkNotNull(request.job?.jobId)
+            val queued = respond("/responses/request-status-$matchId.json") { getParseJob(jobId) }
+            val finished = respond("/responses/request-status-finished.json") { getParseJob(jobId) }
+            val after = getMatch(matchId)
+
+            assertEquals(false, before.odData?.hasParsed)
+            assertNull(before.version)
+            assertEquals(784929190L, jobId)
+            assertEquals(jobId, queued?.jobId)
+            assertEquals(matchId, queued?.data?.matchId)
+            assertNull(finished)
+            assertEquals(true, after.odData?.hasParsed)
+            assertEquals(22L, after.version)
+        }
+
+        @Test
+        fun `leaves the match unparsed when its job left the queue without parsing the replay`() = runTest {
+            val matchId = 9156147487L
+
+            val before = getMatchBeforeRequest(matchId)
+            val request = respond("/responses/submit-request.json") { requestParse(matchId) }
+            val jobId = checkNotNull(request.job?.jobId)
+            val queued = respond("/responses/request-status.json") { getParseJob(jobId) }
+            val finished = respond("/responses/request-status-finished.json") { getParseJob(jobId) }
+            val after = getMatch(matchId)
+
+            assertEquals(false, before.odData?.hasParsed)
+            assertEquals(matchId, queued?.data?.matchId)
+            assertNull(finished)
+            assertEquals(false, after.odData?.hasParsed)
+            assertNull(after.version)
+            assertNull(after.teamfights)
+        }
+
+        @Test
+        fun `maps the replay derived fields parsing added`() = runTest {
+            val match = getMatch(matchId = 9156109925L)
+
+            assertEquals(11, match.teamfights?.size)
+            assertEquals(19, match.objectives?.size)
+            assertEquals(46, match.chat?.size)
+            assertEquals(2, match.pauses?.size)
+            assertEquals(30, match.radiantGoldAdv?.size)
+            assertEquals(157L, match.`throw`)
+            assertEquals(23359L, match.loss)
+            val player = checkNotNull(match.players).first()
+            assertEquals(18.06687, player.stuns)
+            assertEquals(3L, player.laneRole)
+            assertEquals(30, player.lhT?.size)
+            assertEquals(4, player.killsLog?.size)
+            assertEquals(29, player.purchaseLog?.size)
+            assertEquals(15, player.assistsLog?.size)
+            assertEquals(66L, player.assistsLog?.first()?.time)
+        }
+
+        @Test
+        fun `keeps the scoreboard the match had before it was parsed`() = runTest {
+            val before = getMatchBeforeRequest(matchId = 9156109925L)
+            val after = getMatch(matchId = 9156109925L)
+
+            assertEquals(before.radiantScore, after.radiantScore)
+            assertEquals(before.direScore, after.direScore)
+            assertEquals(before.picksBans, after.picksBans)
+            assertEquals(
+                before.players?.map { listOf(it.heroId, it.kills, it.deaths, it.assists, it.netWorth) },
+                after.players?.map { listOf(it.heroId, it.kills, it.deaths, it.assists, it.netWorth) },
+            )
+        }
+
+        @Test
+        fun `maps the details the request fetched from valve`() = runTest {
+            val before = getMatchBeforeRequest(matchId = 9156147487L)
+            val after = getMatch(matchId = 9156147487L)
+
+            assertEquals(false, before.odData?.hasGcdata)
+            assertNull(before.replayUrl)
+            assertNull(before.players?.first()?.partySize)
+            assertEquals(true, after.odData?.hasGcdata)
+            assertEquals(718339255L, after.replaySalt)
+            assertEquals("http://replay413.dota2.com.cn/570/9156147487_718339255.dem.bz2", after.replayUrl)
+            assertEquals(1L, after.players?.first()?.partySize)
+            assertEquals(25L, after.players?.first()?.permanentBuffs?.single()?.permanentBuff)
         }
     }
 

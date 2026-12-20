@@ -93,6 +93,21 @@
         "hero_id": 23,
         "team_slot": 2,
         "team": 0
+      },
+      {
+        "account_id": 392565237,
+        "hero_id": 40,
+        "team_slot": 1,
+        "team": 0,
+        "name": "JACKBOYS",
+        "country_code": "la",
+        "fantasy_role": 1,
+        "team_id": 9691969,
+        "team_name": "Team Nemesis",
+        "team_tag": "NMSS",
+        "is_locked": true,
+        "is_pro": true,
+        "locked_until": null
       }
     ],
     "building_state": 19138340,
