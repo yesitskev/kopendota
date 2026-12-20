@@ -49,8 +49,8 @@ service built that way is not rate limited, since nothing holds a call back or c
 | Heroes | [getHeroes][io.github.yesitskev.kopendota.OpenDota.getHeroes], [getHeroStats][io.github.yesitskev.kopendota.OpenDota.getHeroStats], [getHeroMatchups][io.github.yesitskev.kopendota.OpenDota.getHeroMatchups], [getBenchmarks][io.github.yesitskev.kopendota.OpenDota.getBenchmarks] |
 | Teams and leagues | [getTeams][io.github.yesitskev.kopendota.OpenDota.getTeams], [getTeamMatches][io.github.yesitskev.kopendota.OpenDota.getTeamMatches], [getLeagues][io.github.yesitskev.kopendota.OpenDota.getLeagues], [getLeagueMatches][io.github.yesitskev.kopendota.OpenDota.getLeagueMatches] |
 | Aggregates | [getDistributions][io.github.yesitskev.kopendota.OpenDota.getDistributions], [getRankings][io.github.yesitskev.kopendota.OpenDota.getRankings], [getRecords][io.github.yesitskev.kopendota.OpenDota.getRecords], [getItemTimings][io.github.yesitskev.kopendota.OpenDota.getItemTimings] |
-| Replay parsing | [submitRequest][io.github.yesitskev.kopendota.OpenDota.submitRequest], [getRequestStatus][io.github.yesitskev.kopendota.OpenDota.getRequestStatus] |
-| Raw access | [getExplorer][io.github.yesitskev.kopendota.OpenDota.getExplorer], [getSchema][io.github.yesitskev.kopendota.OpenDota.getSchema], [getConstants][io.github.yesitskev.kopendota.OpenDota.getConstants] |
+| Replay parsing | [requestParse][io.github.yesitskev.kopendota.OpenDota.requestParse], [getParseJob][io.github.yesitskev.kopendota.getParseJob] |
+| Raw access | [queryExplorer][io.github.yesitskev.kopendota.OpenDota.queryExplorer], [getSchema][io.github.yesitskev.kopendota.OpenDota.getSchema], [getConstants][io.github.yesitskev.kopendota.OpenDota.getConstants] |
 
 ## Things to know
 
@@ -66,12 +66,12 @@ service built that way is not rate limited, since nothing holds a call back or c
   where neither allowance has room, and
   [statistics][io.github.yesitskev.kopendota.OpenDotaClient.statistics] reports what is queued, what is in flight,
   and what each allowance has spent of its ceiling.
-  [submitRequest][io.github.yesitskev.kopendota.OpenDota.submitRequest] counts as ten calls against it.
+  [requestParse][io.github.yesitskev.kopendota.OpenDota.requestParse] counts as ten calls against it.
 - **IDs.** Hero, item, ability, patch, region, game mode and lobby type IDs are resolved through the
   [dotaconstants](https://github.com/odota/dotaconstants) repository, mirrored by
   [getConstants][io.github.yesitskev.kopendota.OpenDota.getConstants].
-- **Untyped payloads.** A few endpoints return shapes that are keyed dynamically or vary by request, so they are
-  exposed as `JsonElement` rather than a model.
+- **Untyped payloads.** [getConstants][io.github.yesitskev.kopendota.OpenDota.getConstants] returns a shape that
+  differs per resource, so it is exposed as `JsonElement` rather than a model.
 
 # Package io.github.yesitskev.kopendota
 

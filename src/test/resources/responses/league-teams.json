@@ -1,0 +1,26 @@
+[
+  {
+    "team_id": 15,
+    "rating": 1302.7839,
+    "wins": 1855,
+    "losses": 1152,
+    "last_match_time": 1797008639,
+    "delta": -11.200097,
+    "match_id": 9135527782,
+    "name": "LGD Gaming",
+    "tag": "LGD",
+    "logo_url": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png"
+  },
+  {
+    "team_id": 39,
+    "rating": 1218.1127,
+    "wins": 1627,
+    "losses": 1047,
+    "last_match_time": 1752329400,
+    "delta": null,
+    "match_id": null,
+    "name": "Shopify Rebellion",
+    "tag": "SR",
+    "logo_url": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/39.png"
+  }
+]

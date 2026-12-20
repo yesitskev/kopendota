@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "account_id": 1016,
+    "personaname": "player-16",
+    "name": null,
+    "plus": true,
+    "cheese": 0,
+    "steamid": "76561197960266744",
+    "avatar": "https://avatars.steamstatic.com/example.jpg",
+    "profileurl": "https://steamcommunity.com/profiles/76561197960266744/",
+    "last_login": "2026-05-01T00:00:00.000Z",
+    "loccountrycode": "US",
+    "status": null,
+    "fh_unavailable": false,
+    "avatarmedium": "https://avatars.steamstatic.com/example_medium.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/example_full.jpg",
+    "is_contributor": false,
+    "is_subscriber": false
+  },
+  "rank_tier": 42,
+  "leaderboard_rank": null,
+  "computed_mmr": 3000.125,
+  "computed_mmr_turbo": 2500.375,
+  "aliases": [
+    {
+      "personaname": "player-16-first",
+      "name_since": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "personaname": "player-16-renamed",
+      "name_since": "2026-02-01T00:00:00.000Z"
+    },
+    {
+      "personaname": "player-16-third",
+      "name_since": "2026-03-01T00:00:00.000Z"
+    },
+    {
+      "personaname": "player-16",
+      "name_since": "2026-04-01T00:00:00.000Z"
+    }
+  ]
+}

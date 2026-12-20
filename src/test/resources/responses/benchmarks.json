@@ -1,0 +1,105 @@
+{
+  "hero_id": 14,
+  "result": {
+    "gold_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 259
+      },
+      {
+        "percentile": 0.2,
+        "value": 296
+      }
+    ],
+    "xp_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 431
+      },
+      {
+        "percentile": 0.2,
+        "value": 510
+      }
+    ],
+    "kills_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 0.060851926977687626
+      },
+      {
+        "percentile": 0.2,
+        "value": 0.0923432089265102
+      }
+    ],
+    "deaths_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 0.13351134846461948
+      },
+      {
+        "percentile": 0.2,
+        "value": 0.1769041769041769
+      }
+    ],
+    "assists_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 0.20565552699228792
+      },
+      {
+        "percentile": 0.2,
+        "value": 0.2650957290132548
+      }
+    ],
+    "last_hits_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 1.044689495066744
+      },
+      {
+        "percentile": 0.2,
+        "value": 1.3868003341687551
+      }
+    ],
+    "denies_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 0
+      },
+      {
+        "percentile": 0.2,
+        "value": 0.021156558533145273
+      }
+    ],
+    "hero_damage_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 286.7321016166282
+      },
+      {
+        "percentile": 0.2,
+        "value": 343.81315538608203
+      }
+    ],
+    "hero_healing_per_min": [
+      {
+        "percentile": 0.1,
+        "value": 0
+      },
+      {
+        "percentile": 0.2,
+        "value": 0
+      }
+    ],
+    "tower_damage": [
+      {
+        "percentile": 0.1,
+        "value": 0
+      },
+      {
+        "percentile": 0.2,
+        "value": 0
+      }
+    ]
+  }
+}

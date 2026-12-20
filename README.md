@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.yesitskev:kopendota:1.0.0")
+    implementation("io.github.yesitskev:kopendota:2.0.0")
 }
 ```
 
@@ -56,7 +56,7 @@ To work against an unreleased change, build the jar locally:
 git clone https://github.com/yesitskev/kopendota.git
 cd kopendota
 ./gradlew build
-# -> build/libs/kopendota-1.0-SNAPSHOT.jar
+# -> build/libs/kopendota-2.0.0-SNAPSHOT.jar
 ```
 
 ### Use it from a neighbouring project
@@ -85,7 +85,7 @@ Declare one of them yourself only to pin a different version:
 
 ```kotlin
 dependencies {
-    implementation("io.github.yesitskev:kopendota:1.0.0")
+    implementation("io.github.yesitskev:kopendota:2.0.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 }
 ```
@@ -234,7 +234,7 @@ raises `OpenDotaQueueLimitExceeded`; a limit of `0` or less queues without bound
 
 The key is kept out of the HTTP log — the `api_key` parameter is redacted at every log level — and a key that is
 blank or `null` leaves the client on the free allowance alone. Note that
-[`submitRequest`](src/main/kotlin/io/github/yesitskev/kopendota/OpenDota.kt), which queues a replay for parsing, counts
+[`requestParse`](src/main/kotlin/io/github/yesitskev/kopendota/OpenDota.kt), which queues a replay for parsing, counts
 as ten calls against the rate limit.
 
 #### Sharing one allowance across processes
@@ -307,9 +307,35 @@ val heroes = openDota.getConstants(resource = "heroes")
 val items = openDota.getConstants(resource = "items")
 ```
 
-A few endpoints — `getExplorer`, `getHealth`, `getLive`, `getConstants` and others whose payloads are keyed
-dynamically or vary per request — return `JsonElement` rather than a model, so you decode them to whatever shape you
-need.
+`getConstants` returns `JsonElement` rather than a model, because its payload differs per resource, so you decode it to
+whatever shape you need. The rows of `queryExplorer` are raw for the same reason: their columns are those of your query.
+
+### Upgrading from 1.0.0 to 2.0.0
+
+The methods that returned raw JSON still work, but are deprecated in favour of a typed one:
+
+| Deprecated | Use |
+| --- | --- |
+| `getLive` | `getLiveGames` |
+| `getExplorer` | `queryExplorer` |
+| `getHealth` | `getServiceHealth` |
+| `getPlayerHistograms` | `getPlayerHistogramBuckets` |
+| `findMatches` | `findMatchesByHeroes` |
+| `submitRequest` | `requestParse` |
+| `getRequestStatus` | `getParseJob`, an extension that returns `null` once the job has left the queue, whether or not the match was parsed |
+
+Some types had to change, because 1.0.0 could not read what the API sends. None of them ever held a value:
+
+| Changed | From | To |
+| --- | --- | --- |
+| `getLeague` | `List<LeagueObjectResponse>` | `LeagueObjectResponse` |
+| `getLeagueMatches`, `getLeagueTeams`, `getTeamMatches`, `getTeamPlayers`, `getTeamHeroes` | a single model | a `List` of it |
+| `getLeagueMatchIds` | `List<String>` | `List<Long>` |
+| `getHeroPlayers` | `List<List<PlayerObjectResponse>>` | `List<HeroPlayersResponse>` |
+| `HeroItemPopularityResponse` fields | a class each, now removed | `Map<String, Long>`, keyed by item ID |
+| `HeroDurationsResponse.durationBin` | `String` | `Long` |
+| `HeroStatsResponse.baseManaRegen` | `Long` | `Double` |
+| `PlayerObjectResponse.computedMmr`, `PlayersResponse.computedMmrTurbo` | `Long` | `Double` |
 
 ## API documentation
 

@@ -22,6 +22,8 @@ data class HeroObjectResponse(
     @SerialName("attack_type") val attackType: String? = null,
     /** Roles the hero fills, for example `Carry`, `Support` or `Nuker`. */
     @SerialName("roles") val roles: List<String>? = null,
+    /** Number of legs the hero has. */
+    @SerialName("legs") val legs: Long? = null,
 )
 
 /**
@@ -54,7 +56,7 @@ data class HeroStatsResponse(
     /** Base mana before attribute bonuses. */
     @SerialName("base_mana") val baseMana: Long? = null,
     /** Base mana regeneration per second. */
-    @SerialName("base_mana_regen") val baseManaRegen: Long? = null,
+    @SerialName("base_mana_regen") val baseManaRegen: Double? = null,
     /** Base armour before attribute bonuses. */
     @SerialName("base_armor") val baseArmor: Long? = null,
     /** Base magic resistance, as a percentage. */
@@ -141,6 +143,20 @@ data class HeroStatsResponse(
     @SerialName("8_pick") val pick8: Long? = null,
     /** Immortal wins. */
     @SerialName("8_win") val win8: Long? = null,
+    /** Short names the hero is also known by, for example `am`. */
+    @SerialName("aliases") val aliases: List<String>? = null,
+    /** Turbo picks over the recent period, oldest first. */
+    @SerialName("turbo_picks_trend") val turboPicksTrend: List<Long>? = null,
+    /** Turbo wins over the recent period, oldest first. */
+    @SerialName("turbo_wins_trend") val turboWinsTrend: List<Long>? = null,
+    /** Picks in public matches across every rank. */
+    @SerialName("pub_pick") val pubPick: Long? = null,
+    /** Public match picks over the recent period, oldest first. */
+    @SerialName("pub_pick_trend") val pubPickTrend: List<Long>? = null,
+    /** Wins in public matches across every rank. */
+    @SerialName("pub_win") val pubWin: Long? = null,
+    /** Public match wins over the recent period, oldest first. */
+    @SerialName("pub_win_trend") val pubWinTrend: List<Long>? = null,
 )
 
 /**
@@ -156,6 +172,8 @@ data class HeroMatchupsResponse(
     @SerialName("games_played") val gamesPlayed: Long? = null,
     /** Number of games won. */
     @SerialName("wins") val wins: Long? = null,
+    /** Advantage of the hero in the matchup, as OpenDota scores it. */
+    @SerialName("advantage") val advantage: Long? = null,
 )
 
 /**
@@ -166,7 +184,7 @@ data class HeroMatchupsResponse(
 @Serializable
 data class HeroDurationsResponse(
     /** Lower bound of number of seconds the match lasted. */
-    @SerialName("duration_bin") val durationBin: String? = null,
+    @SerialName("duration_bin") val durationBin: Long? = null,
     /** Number of games played. */
     @SerialName("games_played") val gamesPlayed: Long? = null,
     /** Number of wins. */
@@ -180,56 +198,37 @@ data class HeroDurationsResponse(
  */
 @Serializable
 data class HeroItemPopularityResponse(
-    /** Items bought before game started. */
-    @SerialName("start_game_items") val startGameItems: HeroItemPopularityResponseStartGameItems? = null,
-    /** Items bought in the first 10 min of the game, with cost at least 700. */
-    @SerialName("early_game_items") val earlyGameItems: HeroItemPopularityResponseEarlyGameItems? = null,
-    /** Items bought between 10 and 25 min of the game, with cost at least 2000. */
-    @SerialName("mid_game_items") val midGameItems: HeroItemPopularityResponseMidGameItems? = null,
-    /** Items bought at least 25 min after game started, with cost at least 4000. */
-    @SerialName("late_game_items") val lateGameItems: HeroItemPopularityResponseLateGameItems? = null,
+    /** Purchases of each item before game started, keyed by item ID. */
+    @SerialName("start_game_items") val startGameItems: Map<String, Long>? = null,
+    /** Purchases of each item in the first 10 min of the game, with cost at least 700, keyed by item ID. */
+    @SerialName("early_game_items") val earlyGameItems: Map<String, Long>? = null,
+    /** Purchases of each item between 10 and 25 min of the game, with cost at least 2000, keyed by item ID. */
+    @SerialName("mid_game_items") val midGameItems: Map<String, Long>? = null,
+    /** Purchases of each item at least 25 min after game started, with cost at least 4000, keyed by item ID. */
+    @SerialName("late_game_items") val lateGameItems: Map<String, Long>? = null,
 )
 
 /**
- * Items bought before game started.
+ * A player's record on a hero.
  *
- * Nested payload of [HeroItemPopularityResponse].
+ * Returned by the `GET /heroes/{hero_id}/players` endpoint.
+ *
+ * @see io.github.yesitskev.kopendota.OpenDota.getHeroPlayers
  */
 @Serializable
-data class HeroItemPopularityResponseStartGameItems(
-    /** Number of item bought. */
-    @SerialName("item") val item: Long? = null,
-)
-
-/**
- * Items bought in the first 10 min of the game, with cost at least 700.
- *
- * Nested payload of [HeroItemPopularityResponse].
- */
-@Serializable
-data class HeroItemPopularityResponseEarlyGameItems(
-    /** Number of item bought. */
-    @SerialName("item") val item: Long? = null,
-)
-
-/**
- * Items bought between 10 and 25 min of the game, with cost at least 2000.
- *
- * Nested payload of [HeroItemPopularityResponse].
- */
-@Serializable
-data class HeroItemPopularityResponseMidGameItems(
-    /** Number of item bought. */
-    @SerialName("item") val item: Long? = null,
-)
-
-/**
- * Items bought at least 25 min after game started, with cost at least 4000.
- *
- * Nested payload of [HeroItemPopularityResponse].
- */
-@Serializable
-data class HeroItemPopularityResponseLateGameItems(
-    /** Number of item bought. */
-    @SerialName("item") val item: Long? = null,
+data class HeroPlayersResponse(
+    /** The player account ID. */
+    @SerialName("account_id") val accountId: Long? = null,
+    /** Verified player name, e.g. 'Miracle-', or `null` when the player is not a registered pro. */
+    @SerialName("name") val name: String? = null,
+    /** Team ID of the team the player is registered to. */
+    @SerialName("team_id") val teamId: Long? = null,
+    /** Name of the team the player is registered to. */
+    @SerialName("team_name") val teamName: String? = null,
+    /** Tag of the team the player is registered to. */
+    @SerialName("team_tag") val teamTag: String? = null,
+    /** Number of games the player has played on the hero. */
+    @SerialName("games_played") val gamesPlayed: Long? = null,
+    /** Number of those games the player won. */
+    @SerialName("wins") val wins: Long? = null,
 )

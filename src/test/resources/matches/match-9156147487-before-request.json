@@ -1,0 +1,1011 @@
+{
+  "players": [
+    {
+      "player_slot": 128,
+      "team_number": 1,
+      "team_slot": 0,
+      "hero_id": 119,
+      "hero_variant": 0,
+      "item_0": 185,
+      "item_1": 34,
+      "item_2": 214,
+      "item_3": 223,
+      "item_4": 0,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 1868,
+      "item_neutral2": 1577,
+      "kills": 7,
+      "deaths": 1,
+      "assists": 10,
+      "leaver_status": 0,
+      "last_hits": 37,
+      "denies": 1,
+      "gold_per_min": 381,
+      "xp_per_min": 442,
+      "level": 10,
+      "net_worth": 6872,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 12909,
+      "tower_damage": 4809,
+      "hero_healing": 0,
+      "gold": 1397,
+      "gold_spent": 5875,
+      "ability_upgrades_arr": [
+        6339,
+        6341,
+        6339,
+        6341,
+        6341,
+        8340,
+        6341,
+        6339,
+        6339,
+        515,
+        6342
+      ],
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": false,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 6680,
+      "total_xp": 7749,
+      "kills_per_min": 0.3992395437262357,
+      "kda": 8.5,
+      "abandons": 0,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 381,
+          "pct": 0.761455525606469
+        },
+        "xp_per_min": {
+          "raw": 442,
+          "pct": 0.18194070080862534
+        },
+        "kills_per_min": {
+          "raw": 0.3992395437262357,
+          "pct": 0.9730458221024259
+        },
+        "deaths_per_min": {
+          "raw": 0.057034220532319393,
+          "pct": 0.9703504043126685
+        },
+        "assists_per_min": {
+          "raw": 0.5703422053231939,
+          "pct": 0.7735849056603774
+        },
+        "last_hits_per_min": {
+          "raw": 2.1102661596958177,
+          "pct": 0.7695417789757413
+        },
+        "denies_per_min": {
+          "raw": 0.057034220532319393,
+          "pct": 0.3908355795148248
+        },
+        "hero_damage_per_min": {
+          "raw": 736.254752851711,
+          "pct": 0.9177897574123989
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.6185983827493261
+        },
+        "tower_damage": {
+          "raw": 4809,
+          "pct": 0.9690026954177897
+        }
+      }
+    },
+    {
+      "account_id": 487942025,
+      "player_slot": 130,
+      "team_number": 1,
+      "team_slot": 2,
+      "hero_id": 48,
+      "hero_variant": 0,
+      "item_0": 172,
+      "item_1": 147,
+      "item_2": 63,
+      "item_3": 75,
+      "item_4": 236,
+      "item_5": 149,
+      "backpack_0": 244,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 840,
+      "item_neutral2": 1584,
+      "kills": 19,
+      "deaths": 4,
+      "assists": 9,
+      "leaver_status": 0,
+      "last_hits": 128,
+      "denies": 3,
+      "gold_per_min": 740,
+      "xp_per_min": 723,
+      "level": 13,
+      "net_worth": 12607,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 29463,
+      "tower_damage": 5955,
+      "hero_healing": 0,
+      "gold": 127,
+      "gold_spent": 15660,
+      "ability_upgrades_arr": [
+        5222,
+        5223,
+        5222,
+        5223,
+        5222,
+        5225,
+        5222,
+        5223,
+        5223,
+        847,
+        1462,
+        1462,
+        5225,
+        1462
+      ],
+      "personaname": "*",
+      "name": null,
+      "last_login": null,
+      "rank_tier": 80,
+      "computed_mmr": null,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": false,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 12974,
+      "total_xp": 12676,
+      "kills_per_min": 1.0836501901140683,
+      "kda": 5.6,
+      "abandons": 0,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 740,
+          "pct": 0.8150442477876106
+        },
+        "xp_per_min": {
+          "raw": 723,
+          "pct": 0.2814159292035398
+        },
+        "kills_per_min": {
+          "raw": 1.0836501901140683,
+          "pct": 0.9991150442477876
+        },
+        "deaths_per_min": {
+          "raw": 0.22813688212927757,
+          "pct": 0.2920353982300885
+        },
+        "assists_per_min": {
+          "raw": 0.5133079847908746,
+          "pct": 0.9725663716814159
+        },
+        "last_hits_per_min": {
+          "raw": 7.300380228136882,
+          "pct": 0.25309734513274335
+        },
+        "denies_per_min": {
+          "raw": 0.1711026615969582,
+          "pct": 0.6
+        },
+        "hero_damage_per_min": {
+          "raw": 1680.3992395437263,
+          "pct": 0.995575221238938
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.9752212389380531
+        },
+        "tower_damage": {
+          "raw": 5955,
+          "pct": 0.5345132743362832
+        }
+      }
+    },
+    {
+      "player_slot": 131,
+      "team_number": 1,
+      "team_slot": 3,
+      "hero_id": 61,
+      "hero_variant": 0,
+      "item_0": 75,
+      "item_1": 170,
+      "item_2": 0,
+      "item_3": 0,
+      "item_4": 178,
+      "item_5": 63,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 1716,
+      "item_neutral2": 1865,
+      "kills": 5,
+      "deaths": 5,
+      "assists": 4,
+      "leaver_status": 0,
+      "last_hits": 19,
+      "denies": 0,
+      "gold_per_min": 291,
+      "xp_per_min": 374,
+      "level": 9,
+      "net_worth": 5025,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 3935,
+      "tower_damage": 632,
+      "hero_healing": 0,
+      "gold": 215,
+      "gold_spent": 5160,
+      "ability_upgrades_arr": [
+        5280,
+        5282,
+        5281,
+        5282,
+        5280,
+        5279,
+        5280,
+        5281
+      ],
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": false,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 5102,
+      "total_xp": 6557,
+      "kills_per_min": 0.28517110266159695,
+      "kda": 1.5,
+      "abandons": 0,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 291,
+          "pct": 0.12759643916913946
+        },
+        "xp_per_min": {
+          "raw": 374,
+          "pct": 0.10089020771513353
+        },
+        "kills_per_min": {
+          "raw": 0.28517110266159695,
+          "pct": 0.5786350148367952
+        },
+        "deaths_per_min": {
+          "raw": 0.28517110266159695,
+          "pct": 0.2225519287833828
+        },
+        "assists_per_min": {
+          "raw": 0.22813688212927757,
+          "pct": 0.6735905044510386
+        },
+        "last_hits_per_min": {
+          "raw": 1.0836501901140683,
+          "pct": 0.05341246290801187
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.05637982195845697
+        },
+        "hero_damage_per_min": {
+          "raw": 224.42965779467679,
+          "pct": 0.14540059347181009
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.9792284866468842
+        },
+        "tower_damage": {
+          "raw": 632,
+          "pct": 0.1394658753709199
+        }
+      }
+    },
+    {
+      "player_slot": 132,
+      "team_number": 1,
+      "team_slot": 4,
+      "hero_id": 58,
+      "hero_variant": 0,
+      "item_0": 223,
+      "item_1": 216,
+      "item_2": 42,
+      "item_3": 63,
+      "item_4": 236,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 945,
+      "item_neutral2": 1586,
+      "kills": 5,
+      "deaths": 3,
+      "assists": 12,
+      "leaver_status": 0,
+      "last_hits": 49,
+      "denies": 2,
+      "gold_per_min": 398,
+      "xp_per_min": 550,
+      "level": 11,
+      "net_worth": 7121,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 11383,
+      "tower_damage": 6020,
+      "hero_healing": 478,
+      "gold": 906,
+      "gold_spent": 6415,
+      "ability_upgrades_arr": [
+        5270,
+        5268,
+        5268,
+        5269,
+        5268,
+        5267,
+        5270,
+        5270,
+        5270,
+        5269,
+        8432,
+        5269
+      ],
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": false,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 6978,
+      "total_xp": 9643,
+      "kills_per_min": 0.28517110266159695,
+      "kda": 4.25,
+      "abandons": 0,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 398,
+          "pct": 0.6761658031088082
+        },
+        "xp_per_min": {
+          "raw": 550,
+          "pct": 0.3756476683937824
+        },
+        "kills_per_min": {
+          "raw": 0.28517110266159695,
+          "pct": 0.805699481865285
+        },
+        "deaths_per_min": {
+          "raw": 0.1711026615969582,
+          "pct": 0.4740932642487047
+        },
+        "assists_per_min": {
+          "raw": 0.6844106463878328,
+          "pct": 0.9818652849740933
+        },
+        "last_hits_per_min": {
+          "raw": 2.7946768060836504,
+          "pct": 0.6580310880829016
+        },
+        "denies_per_min": {
+          "raw": 0.11406844106463879,
+          "pct": 0.6450777202072538
+        },
+        "hero_damage_per_min": {
+          "raw": 649.2205323193916,
+          "pct": 0.8186528497409327
+        },
+        "hero_healing_per_min": {
+          "raw": 27.26235741444867,
+          "pct": 0.24611398963730569
+        },
+        "tower_damage": {
+          "raw": 6020,
+          "pct": 0.8730569948186528
+        }
+      }
+    },
+    {
+      "player_slot": 0,
+      "team_number": 0,
+      "team_slot": 0,
+      "hero_id": 47,
+      "hero_variant": 0,
+      "item_0": 77,
+      "item_1": 48,
+      "item_2": 73,
+      "item_3": 23,
+      "item_4": 21,
+      "item_5": 22,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 7,
+      "deaths": 4,
+      "assists": 6,
+      "hero_damage": 11050,
+      "tower_damage": 57,
+      "hero_healing": 0,
+      "gold": 310,
+      "last_hits": 38,
+      "denies": 19,
+      "gold_per_min": 396,
+      "xp_per_min": 538,
+      "gold_spent": 6800,
+      "level": 11,
+      "net_worth": 6820,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": true,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 6943,
+      "total_xp": 9432,
+      "kills_per_min": 0.3992395437262357,
+      "kda": 2.6,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 396,
+          "pct": 0.279319606087735
+        },
+        "xp_per_min": {
+          "raw": 538,
+          "pct": 0.1656222023276634
+        },
+        "kills_per_min": {
+          "raw": 0.3992395437262357,
+          "pct": 0.8675022381378693
+        },
+        "deaths_per_min": {
+          "raw": 0.22813688212927757,
+          "pct": 0.4297224709042077
+        },
+        "assists_per_min": {
+          "raw": 0.3422053231939164,
+          "pct": 0.6257833482542524
+        },
+        "last_hits_per_min": {
+          "raw": 2.1673003802281365,
+          "pct": 0.09937332139659803
+        },
+        "denies_per_min": {
+          "raw": 1.0836501901140683,
+          "pct": 0.9946284691136974
+        },
+        "hero_damage_per_min": {
+          "raw": 630.2281368821293,
+          "pct": 0.40734109221128023
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.8970456580125336
+        },
+        "tower_damage": {
+          "raw": 57,
+          "pct": 0.09668755595344673
+        }
+      }
+    },
+    {
+      "player_slot": 1,
+      "team_number": 0,
+      "team_slot": 1,
+      "hero_id": 8,
+      "hero_variant": 0,
+      "item_0": 3,
+      "item_1": 11,
+      "item_2": 3,
+      "item_3": 56,
+      "item_4": 0,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 1606,
+      "item_neutral2": 1585,
+      "kills": 1,
+      "deaths": 7,
+      "assists": 6,
+      "hero_damage": 1580,
+      "tower_damage": 0,
+      "hero_healing": 3471,
+      "gold": 388,
+      "last_hits": 20,
+      "denies": 0,
+      "gold_per_min": 177,
+      "xp_per_min": 211,
+      "gold_spent": 3090,
+      "level": 6,
+      "net_worth": 3288,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": true,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 3103,
+      "total_xp": 3699,
+      "kills_per_min": 0.05703422053231939,
+      "kda": 0.88,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 177,
+          "pct": 0.0028011204481792717
+        },
+        "xp_per_min": {
+          "raw": 211,
+          "pct": 0.00392156862745098
+        },
+        "kills_per_min": {
+          "raw": 0.057034220532319393,
+          "pct": 0.05546218487394958
+        },
+        "deaths_per_min": {
+          "raw": 0.3992395437262357,
+          "pct": 0.02352941176470591
+        },
+        "assists_per_min": {
+          "raw": 0.3422053231939164,
+          "pct": 0.8128851540616246
+        },
+        "last_hits_per_min": {
+          "raw": 1.1406844106463878,
+          "pct": 0.00392156862745098
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.040336134453781515
+        },
+        "hero_damage_per_min": {
+          "raw": 90.11406844106465,
+          "pct": 0.0061624649859943975
+        },
+        "hero_healing_per_min": {
+          "raw": 197.96577946768062,
+          "pct": 0.6952380952380952
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.11932773109243698
+        }
+      }
+    },
+    {
+      "player_slot": 2,
+      "team_number": 0,
+      "team_slot": 2,
+      "hero_id": 64,
+      "hero_variant": 0,
+      "item_0": 214,
+      "item_1": 77,
+      "item_2": 43,
+      "item_3": 23,
+      "item_4": 188,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 2,
+      "deaths": 11,
+      "assists": 2,
+      "hero_damage": 1463,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 708,
+      "last_hits": 5,
+      "denies": 0,
+      "gold_per_min": 179,
+      "xp_per_min": 240,
+      "gold_spent": 2810,
+      "level": 7,
+      "net_worth": 3263,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": true,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 3138,
+      "total_xp": 4208,
+      "kills_per_min": 0.11406844106463877,
+      "kda": 0.33,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 179,
+          "pct": 0.029354207436399216
+        },
+        "xp_per_min": {
+          "raw": 240,
+          "pct": 0.02837573385518591
+        },
+        "kills_per_min": {
+          "raw": 0.11406844106463879,
+          "pct": 0.5283757338551859
+        },
+        "deaths_per_min": {
+          "raw": 0.6273764258555132,
+          "pct": 0.00195694716242667
+        },
+        "assists_per_min": {
+          "raw": 0.11406844106463879,
+          "pct": 0.05675146771037182
+        },
+        "last_hits_per_min": {
+          "raw": 0.28517110266159695,
+          "pct": 0.0029354207436399216
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.2172211350293542
+        },
+        "hero_damage_per_min": {
+          "raw": 83.44106463878327,
+          "pct": 0.010763209393346379
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.6712328767123288
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.09295499021526418
+        }
+      }
+    },
+    {
+      "player_slot": 3,
+      "team_number": 0,
+      "team_slot": 3,
+      "hero_id": 19,
+      "hero_variant": 0,
+      "item_0": 236,
+      "item_1": 63,
+      "item_2": 57,
+      "item_3": 0,
+      "item_4": 0,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 6,
+      "assists": 7,
+      "hero_damage": 2133,
+      "tower_damage": 68,
+      "hero_healing": 0,
+      "gold": 86,
+      "last_hits": 14,
+      "denies": 0,
+      "gold_per_min": 226,
+      "xp_per_min": 416,
+      "gold_spent": 4290,
+      "level": 10,
+      "net_worth": 4286,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": true,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 3962,
+      "total_xp": 7293,
+      "kills_per_min": 0,
+      "kda": 1,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 226,
+          "pct": 0.041530054644808745
+        },
+        "xp_per_min": {
+          "raw": 416,
+          "pct": 0.07431693989071038
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.030601092896174863
+        },
+        "deaths_per_min": {
+          "raw": 0.3422053231939164,
+          "pct": 0.07103825136612019
+        },
+        "assists_per_min": {
+          "raw": 0.3992395437262357,
+          "pct": 0.6721311475409836
+        },
+        "last_hits_per_min": {
+          "raw": 0.7984790874524714,
+          "pct": 0.0273224043715847
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.10819672131147541
+        },
+        "hero_damage_per_min": {
+          "raw": 121.65399239543726,
+          "pct": 0.024043715846994537
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.8765027322404372
+        },
+        "tower_damage": {
+          "raw": 68,
+          "pct": 0.1431693989071038
+        }
+      }
+    },
+    {
+      "player_slot": 4,
+      "team_number": 0,
+      "team_slot": 4,
+      "hero_id": 20,
+      "hero_variant": 0,
+      "item_0": 181,
+      "item_1": 75,
+      "item_2": 63,
+      "item_3": 218,
+      "item_4": 17,
+      "item_5": 22,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 1,
+      "deaths": 9,
+      "assists": 7,
+      "hero_damage": 6266,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 175,
+      "last_hits": 18,
+      "denies": 8,
+      "gold_per_min": 239,
+      "xp_per_min": 311,
+      "gold_spent": 4210,
+      "level": 8,
+      "net_worth": 3980,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": true,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 4190,
+      "total_xp": 5452,
+      "kills_per_min": 0.05703422053231939,
+      "kda": 0.8,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 239,
+          "pct": 0.09959349593495935
+        },
+        "xp_per_min": {
+          "raw": 311,
+          "pct": 0.037601626016260166
+        },
+        "kills_per_min": {
+          "raw": 0.057034220532319393,
+          "pct": 0.17378048780487804
+        },
+        "deaths_per_min": {
+          "raw": 0.5133079847908746,
+          "pct": 0.008130081300813052
+        },
+        "assists_per_min": {
+          "raw": 0.3992395437262357,
+          "pct": 0.4959349593495935
+        },
+        "last_hits_per_min": {
+          "raw": 1.0266159695817492,
+          "pct": 0.1676829268292683
+        },
+        "denies_per_min": {
+          "raw": 0.45627376425855515,
+          "pct": 0.9420731707317073
+        },
+        "hero_damage_per_min": {
+          "raw": 357.37642585551333,
+          "pct": 0.40853658536585363
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.7632113821138211
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.15752032520325204
+        }
+      }
+    },
+    {
+      "player_slot": 129,
+      "team_number": 1,
+      "team_slot": 1,
+      "hero_id": 91,
+      "hero_variant": 0,
+      "item_0": 4205,
+      "item_1": 4204,
+      "item_2": 0,
+      "item_3": 0,
+      "item_4": 0,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 1717,
+      "item_neutral2": 1865,
+      "kills": 0,
+      "deaths": 0,
+      "assists": 5,
+      "hero_damage": 1645,
+      "tower_damage": 183,
+      "hero_healing": 0,
+      "gold": 4601,
+      "last_hits": 10,
+      "denies": 6,
+      "gold_per_min": 227,
+      "xp_per_min": 268,
+      "gold_spent": 0,
+      "level": 7,
+      "net_worth": 4601,
+      "is_subscriber": false,
+      "radiant_win": false,
+      "start_time": 1797739460,
+      "duration": 1052,
+      "cluster": 413,
+      "lobby_type": 4,
+      "game_mode": 1,
+      "is_contributor": false,
+      "patch": 61,
+      "isRadiant": false,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 3980,
+      "total_xp": 4698,
+      "kills_per_min": 0,
+      "kda": 5,
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 227,
+          "pct": 0.19242902208201892
+        },
+        "xp_per_min": {
+          "raw": 268,
+          "pct": 0.0473186119873817
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.13249211356466878
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9873817034700315
+        },
+        "assists_per_min": {
+          "raw": 0.28517110266159695,
+          "pct": 0.3028391167192429
+        },
+        "last_hits_per_min": {
+          "raw": 0.5703422053231939,
+          "pct": 0.2082018927444795
+        },
+        "denies_per_min": {
+          "raw": 0.3422053231939164,
+          "pct": 0.9589905362776026
+        },
+        "hero_damage_per_min": {
+          "raw": 93.8212927756654,
+          "pct": 0.11987381703470032
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.10725552050473186
+        },
+        "tower_damage": {
+          "raw": 183,
+          "pct": 0.334384858044164
+        }
+      }
+    }
+  ],
+  "radiant_win": false,
+  "duration": 1052,
+  "pre_game_duration": 90,
+  "start_time": 1797739460,
+  "match_id": 9156147487,
+  "match_seq_num": 7688756887,
+  "tower_status_radiant": 390,
+  "tower_status_dire": 2047,
+  "barracks_status_radiant": 51,
+  "barracks_status_dire": 63,
+  "cluster": 413,
+  "first_blood_time": 0,
+  "lobby_type": 4,
+  "human_players": 4,
+  "leagueid": 0,
+  "game_mode": 1,
+  "flags": 1,
+  "engine": 1,
+  "radiant_score": 13,
+  "dire_score": 37,
+  "od_data": {
+    "has_api": true,
+    "has_gcdata": false,
+    "has_parsed": false,
+    "has_archive": false
+  },
+  "metadata": null,
+  "patch": 61
+}

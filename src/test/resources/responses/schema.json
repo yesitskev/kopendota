@@ -1,0 +1,12 @@
+[
+  {
+    "table_name": "rank_tier",
+    "column_name": "account_id",
+    "data_type": "bigint"
+  },
+  {
+    "table_name": "rank_tier",
+    "column_name": "rating",
+    "data_type": "integer"
+  }
+]

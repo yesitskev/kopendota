@@ -1,0 +1,23 @@
+{
+  "hero_id": 14,
+  "rankings": [
+    {
+      "account_id": 1010,
+      "score": 4632.0386,
+      "personaname": "player-10",
+      "name": null,
+      "avatar": "https://avatars.steamstatic.com/example.jpg",
+      "last_login": null,
+      "rank_tier": 80
+    },
+    {
+      "account_id": 1011,
+      "score": 4614.639,
+      "personaname": "player-11",
+      "name": null,
+      "avatar": "https://avatars.steamstatic.com/example.jpg",
+      "last_login": null,
+      "rank_tier": 80
+    }
+  ]
+}

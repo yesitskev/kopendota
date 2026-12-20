@@ -1,0 +1,7777 @@
+{
+  "version": 22,
+  "match_id": 9156129925,
+  "teamfights": [
+    {
+      "start": 40,
+      "end": 85,
+      "last_death": 70,
+      "deaths": 3,
+      "players": [
+        {
+          "deaths_pos": {},
+          "ability_uses": {
+            "rubick_telekinesis": 1,
+            "rubick_fade_bolt": 2,
+            "rubick_telekinesis_land": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 2
+          },
+          "killed": {
+            "npc_dota_hero_dazzle": 1
+          },
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 839,
+          "healing": 229,
+          "gold_delta": 155,
+          "xp_delta": 197,
+          "xp_start": 60,
+          "xp_end": 294
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {
+            "windrunner_powershot": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "blood_grenade": 1,
+            "faerie_fire": 1
+          },
+          "killed": {},
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 436,
+          "healing": 259,
+          "gold_delta": 99,
+          "xp_delta": 152,
+          "xp_start": 32,
+          "xp_end": 221
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {
+            "sven_storm_bolt": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 1
+          },
+          "killed": {
+            "npc_dota_hero_abaddon": 1
+          },
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 451,
+          "healing": 267,
+          "gold_delta": 366,
+          "xp_delta": 209,
+          "xp_start": 102,
+          "xp_end": 348
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {
+            "batrider_sticky_napalm": 5
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 1,
+            "blood_grenade": 1,
+            "branches": 1
+          },
+          "killed": {
+            "npc_dota_hero_mirana": 1
+          },
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 696,
+          "healing": 292,
+          "gold_delta": 282,
+          "xp_delta": 507,
+          "xp_start": 89,
+          "xp_end": 633
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {
+            "dawnbreaker_converge": 1,
+            "dawnbreaker_celestial_hammer": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 1,
+            "quelling_blade": 1
+          },
+          "killed": {},
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 146,
+          "healing": 305,
+          "gold_delta": 80,
+          "xp_delta": 185,
+          "xp_start": 60,
+          "xp_end": 282
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {},
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 1
+          },
+          "killed": {},
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 206,
+          "gold_delta": 147,
+          "xp_delta": 94,
+          "xp_start": 55,
+          "xp_end": 186
+        },
+        {
+          "deaths_pos": {},
+          "ability_uses": {},
+          "ability_targets": {},
+          "item_uses": {
+            "tango": 1,
+            "ward_dispenser": 1
+          },
+          "killed": {},
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 107,
+          "healing": 199,
+          "gold_delta": 0,
+          "xp_delta": 94,
+          "xp_start": 55,
+          "xp_end": 186
+        },
+        {
+          "deaths_pos": {
+            "81": {
+              "162": 1
+            }
+          },
+          "ability_uses": {
+            "dazzle_poison_touch": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tpscroll": 1
+          },
+          "killed": {},
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 709,
+          "healing": 85,
+          "gold_delta": -16,
+          "xp_delta": 38,
+          "xp_start": 55,
+          "xp_end": 130
+        },
+        {
+          "deaths_pos": {
+            "174": {
+              "102": 1
+            }
+          },
+          "ability_uses": {
+            "abaddon_aphotic_shield": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_stick": 1
+          },
+          "killed": {},
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 239,
+          "healing": 81,
+          "gold_delta": 27,
+          "xp_delta": 239,
+          "xp_start": 60,
+          "xp_end": 336
+        },
+        {
+          "deaths_pos": {
+            "128": {
+              "130": 1
+            }
+          },
+          "ability_uses": {
+            "mirana_leap": 2,
+            "mirana_starfall": 1
+          },
+          "ability_targets": {},
+          "item_uses": {
+            "magic_stick": 1
+          },
+          "killed": {},
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 403,
+          "healing": 368,
+          "gold_delta": 100,
+          "xp_delta": 268,
+          "xp_start": 117,
+          "xp_end": 422
+        }
+      ]
+    }
+  ],
+  "pauses": [],
+  "objectives": [
+    {
+      "time": 54,
+      "type": "CHAT_MESSAGE_FIRSTBLOOD",
+      "key": "8",
+      "slot": 2,
+      "player_slot": 2,
+      "victim_player_slot": 131
+    },
+    {
+      "time": 211,
+      "type": "building_kill",
+      "unit": "dota_unknown",
+      "key": "npc_dota_badguys_fort"
+    }
+  ],
+  "chat": [
+    {
+      "time": -23,
+      "type": "chatwheel",
+      "key": "71",
+      "slot": 3,
+      "player_slot": 3
+    },
+    {
+      "time": -23,
+      "type": "chatwheel",
+      "key": "71",
+      "slot": 3,
+      "player_slot": 3
+    },
+    {
+      "time": 15,
+      "type": "chatwheel",
+      "key": "3",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 16,
+      "type": "chatwheel",
+      "key": "401918",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 18,
+      "type": "chatwheel",
+      "key": "50001",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 19,
+      "type": "chatwheel",
+      "key": "50002",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 39,
+      "type": "chatwheel",
+      "key": "135001",
+      "slot": 4,
+      "player_slot": 4
+    },
+    {
+      "time": 44,
+      "type": "chatwheel",
+      "key": "135003",
+      "slot": 4,
+      "player_slot": 4
+    },
+    {
+      "time": 58,
+      "type": "chat",
+      "key": "gg",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 97,
+      "type": "chatwheel",
+      "key": "75",
+      "slot": 2,
+      "player_slot": 2
+    },
+    {
+      "time": 99,
+      "type": "chatwheel",
+      "key": "7",
+      "slot": 8,
+      "player_slot": 131
+    },
+    {
+      "time": 199,
+      "type": "chatwheel",
+      "key": "135001",
+      "slot": 4,
+      "player_slot": 4
+    },
+    {
+      "time": 217,
+      "type": "chatwheel",
+      "key": "7",
+      "slot": 2,
+      "player_slot": 2
+    },
+    {
+      "time": 218,
+      "type": "chatwheel",
+      "key": "62",
+      "slot": 2,
+      "player_slot": 2
+    },
+    {
+      "time": 219,
+      "type": "chatwheel",
+      "key": "135004",
+      "slot": 4,
+      "player_slot": 4
+    }
+  ],
+  "radiant_gold_adv": [
+    0,
+    856,
+    1099,
+    1344
+  ],
+  "radiant_xp_adv": [
+    0,
+    120,
+    947,
+    1499
+  ],
+  "cosmetics": {},
+  "draft_timings": [],
+  "players": [
+    {
+      "player_slot": 0,
+      "obs_placed": 0,
+      "sen_placed": 1,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 0,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0.25,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0.966649,
+      "max_hero_hit": {
+        "time": 174,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_rubick",
+        "key": "npc_dota_hero_techies",
+        "value": 118,
+        "slot": 0,
+        "player_slot": 0,
+        "inflictor": "rubick_fade_bolt",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        362,
+        499,
+        586
+      ],
+      "lh_t": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "dn_t": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "xp_t": [
+        0,
+        214,
+        441,
+        744
+      ],
+      "networth_t": [
+        550,
+        882,
+        959,
+        1046
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        47,
+        725,
+        1445,
+        1880
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [
+        {
+          "time": -21,
+          "type": "sen_log",
+          "key": "[99,164]",
+          "slot": 0,
+          "player_slot": 0,
+          "x": 98.8,
+          "y": 163.8,
+          "z": 129,
+          "entityleft": false,
+          "ehandle": 1557233
+        }
+      ],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "sobi_mask",
+          "time": -79
+        },
+        {
+          "key": "mantle",
+          "time": -79
+        },
+        {
+          "key": "mantle",
+          "time": -79
+        },
+        {
+          "key": "ward_sentry",
+          "time": -74
+        },
+        {
+          "key": "tango",
+          "time": -70
+        },
+        {
+          "key": "blood_grenade",
+          "time": 82
+        },
+        {
+          "key": "magic_stick",
+          "time": 85
+        }
+      ],
+      "kills_log": [
+        {
+          "time": 57,
+          "key": "npc_dota_hero_dazzle"
+        }
+      ],
+      "deaths_log": [],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [],
+      "connection_log": [],
+      "lane_pos": {
+        "68": {
+          "158": 1
+        },
+        "69": {
+          "160": 1
+        },
+        "70": {
+          "157": 1
+        },
+        "71": {
+          "161": 1
+        },
+        "72": {
+          "156": 1,
+          "161": 1,
+          "163": 2
+        },
+        "73": {
+          "80": 4,
+          "81": 11,
+          "160": 1,
+          "162": 5,
+          "163": 2,
+          "164": 2,
+          "165": 2
+        },
+        "74": {
+          "80": 1,
+          "81": 5,
+          "157": 1,
+          "161": 5,
+          "162": 1,
+          "165": 5
+        },
+        "75": {
+          "83": 1,
+          "159": 1,
+          "160": 2,
+          "161": 6,
+          "165": 1,
+          "166": 1,
+          "167": 1
+        },
+        "76": {
+          "85": 1,
+          "156": 11,
+          "157": 1,
+          "160": 2,
+          "161": 2,
+          "165": 2,
+          "166": 2,
+          "167": 1
+        },
+        "77": {
+          "87": 1,
+          "89": 1,
+          "91": 1,
+          "98": 1,
+          "100": 1,
+          "158": 4,
+          "160": 5,
+          "161": 5,
+          "163": 1,
+          "165": 2,
+          "166": 3,
+          "167": 1,
+          "168": 3
+        },
+        "78": {
+          "93": 1,
+          "96": 1,
+          "102": 1,
+          "104": 1,
+          "107": 1,
+          "109": 1,
+          "111": 1,
+          "152": 1,
+          "156": 1,
+          "157": 1,
+          "159": 1,
+          "160": 2,
+          "162": 1,
+          "163": 3,
+          "164": 1,
+          "165": 1,
+          "166": 4,
+          "167": 3,
+          "168": 2,
+          "169": 1
+        },
+        "79": {
+          "113": 1,
+          "152": 1,
+          "157": 1,
+          "161": 2,
+          "162": 3,
+          "163": 1,
+          "164": 1,
+          "168": 1,
+          "169": 3,
+          "170": 1,
+          "171": 1
+        },
+        "80": {
+          "152": 1,
+          "154": 2,
+          "159": 2,
+          "160": 4,
+          "162": 1,
+          "164": 2,
+          "169": 1,
+          "171": 1
+        },
+        "81": {
+          "114": 1,
+          "154": 1,
+          "155": 1,
+          "156": 1,
+          "158": 2,
+          "160": 1,
+          "162": 1,
+          "163": 2,
+          "171": 2
+        },
+        "82": {
+          "157": 1,
+          "160": 1,
+          "163": 1,
+          "165": 1,
+          "170": 2
+        },
+        "83": {
+          "115": 1,
+          "156": 1,
+          "161": 2,
+          "162": 1
+        },
+        "84": {
+          "161": 1,
+          "166": 1
+        },
+        "85": {
+          "116": 1,
+          "157": 1,
+          "161": 2,
+          "163": 1,
+          "165": 3
+        },
+        "86": {
+          "118": 1,
+          "148": 1,
+          "149": 1,
+          "151": 1,
+          "153": 1,
+          "161": 12,
+          "163": 1
+        },
+        "87": {
+          "146": 1,
+          "157": 1,
+          "162": 1,
+          "166": 1
+        },
+        "88": {
+          "119": 1,
+          "155": 1,
+          "162": 1
+        },
+        "89": {
+          "121": 1,
+          "146": 1,
+          "156": 1,
+          "166": 1
+        },
+        "90": {
+          "124": 1,
+          "135": 1,
+          "137": 1,
+          "139": 1,
+          "142": 1,
+          "144": 1,
+          "156": 1,
+          "164": 2
+        },
+        "91": {
+          "126": 1,
+          "134": 1,
+          "135": 1,
+          "156": 2
+        },
+        "92": {
+          "128": 1,
+          "133": 1,
+          "156": 2
+        },
+        "93": {
+          "130": 1,
+          "132": 1
+        },
+        "94": {
+          "156": 1,
+          "157": 1,
+          "158": 1,
+          "160": 1
+        },
+        "95": {
+          "156": 1,
+          "158": 2,
+          "159": 1
+        },
+        "96": {
+          "157": 1,
+          "161": 1
+        },
+        "97": {
+          "159": 1
+        },
+        "98": {
+          "158": 1
+        },
+        "100": {
+          "158": 1,
+          "159": 1
+        },
+        "102": {
+          "159": 2
+        },
+        "104": {
+          "160": 2
+        },
+        "106": {
+          "160": 2
+        },
+        "108": {
+          "159": 1,
+          "160": 1
+        },
+        "110": {
+          "158": 1
+        },
+        "111": {
+          "160": 1
+        },
+        "112": {
+          "156": 1
+        },
+        "113": {
+          "155": 1,
+          "159": 1
+        },
+        "114": {
+          "153": 1,
+          "154": 1,
+          "157": 1,
+          "159": 1,
+          "161": 5
+        },
+        "115": {
+          "152": 1,
+          "162": 2
+        },
+        "116": {
+          "162": 1
+        },
+        "118": {
+          "163": 2
+        },
+        "120": {
+          "163": 1
+        }
+      },
+      "obs": {},
+      "sen": {
+        "99": {
+          "164": 1
+        }
+      },
+      "actions": {
+        "1": 482,
+        "3": 1,
+        "4": 88,
+        "5": 3,
+        "6": 9,
+        "7": 4,
+        "8": 2,
+        "10": 19,
+        "11": 3,
+        "16": 3,
+        "19": 2,
+        "33": 19
+      },
+      "pings": 1,
+      "purchase": {
+        "ward_sentry": 1,
+        "sobi_mask": 1,
+        "magic_stick": 1,
+        "tango": 1,
+        "mantle": 2,
+        "blood_grenade": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "12": 155,
+        "13": 86,
+        "17": 120
+      },
+      "xp_reasons": {
+        "1": 55,
+        "2": 719
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 1,
+        "npc_dota_creep_goodguys_melee": 2,
+        "npc_dota_creep_badguys_ranged": 1,
+        "npc_dota_hero_dazzle": 1
+      },
+      "item_uses": {
+        "ward_sentry": 1,
+        "magic_stick": 2,
+        "tango": 3
+      },
+      "ability_uses": {
+        "rubick_telekinesis": 1,
+        "rubick_fade_bolt": 5,
+        "rubick_telekinesis_land": 1
+      },
+      "ability_targets": {
+        "rubick_telekinesis": {
+          "npc_dota_hero_dazzle": 1
+        },
+        "rubick_fade_bolt": {
+          "npc_dota_hero_dazzle": 1,
+          "npc_dota_hero_void_spirit": 2,
+          "npc_dota_hero_techies": 1
+        }
+      },
+      "damage_targets": {
+        "null": {
+          "npc_dota_hero_dazzle": 426,
+          "npc_dota_hero_void_spirit": 752,
+          "npc_dota_hero_techies": 185
+        },
+        "rubick_fade_bolt": {
+          "npc_dota_hero_dazzle": 116,
+          "npc_dota_hero_void_spirit": 232,
+          "npc_dota_hero_techies": 169
+        }
+      },
+      "hero_hits": {
+        "null": 29,
+        "rubick_fade_bolt": 8
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 479,
+        "npc_dota_creep_goodguys_melee": 56,
+        "npc_dota_hero_void_spirit": 984,
+        "npc_dota_hero_techies": 354,
+        "npc_dota_hero_dazzle": 542,
+        "npc_dota_creep_badguys_ranged": 210
+      },
+      "damage_taken": {
+        "npc_dota_creep_badguys_melee": 102,
+        "npc_dota_hero_void_spirit": 317,
+        "npc_dota_creep_badguys_flagbearer": 24,
+        "npc_dota_hero_techies": 407,
+        "npc_dota_hero_dazzle": 367,
+        "npc_dota_creep_badguys_ranged": 73
+      },
+      "damage_inflictor": {
+        "null": 1363,
+        "rubick_fade_bolt": 517
+      },
+      "runes": {},
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_rubick": 1243
+      },
+      "damage_inflictor_received": {
+        "null": 907,
+        "void_spirit_aether_remnant": 64,
+        "void_spirit_resonant_pulse": 43,
+        "dazzle_poison_touch": 77
+      },
+      "randomed": false,
+      "pred_vict": false,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 1704143406,
+      "party_id": 0,
+      "permanent_buffs": [],
+      "party_size": 1,
+      "team_number": 0,
+      "team_slot": 0,
+      "hero_id": 86,
+      "hero_variant": 0,
+      "item_0": 28,
+      "item_1": 15,
+      "item_2": 15,
+      "item_3": 1123,
+      "item_4": 34,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 1,
+      "deaths": 0,
+      "assists": 0,
+      "leaver_status": 0,
+      "last_hits": 2,
+      "denies": 2,
+      "gold_per_min": 190,
+      "xp_per_min": 269,
+      "level": 3,
+      "net_worth": 1128,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 1880,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 423,
+      "gold_spent": 845,
+      "ability_upgrades_arr": [
+        5450,
+        5448,
+        5450
+      ],
+      "personaname": "nn",
+      "name": null,
+      "last_login": null,
+      "rank_tier": 80,
+      "computed_mmr": 4420.5596,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": true,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 665,
+      "total_xp": 941,
+      "kills_per_min": 0.2857142857142857,
+      "kda": 1,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 4,
+      "hero_kills": 1,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 1,
+      "lane": 3,
+      "lane_role": 3,
+      "is_roaming": false,
+      "purchase_time": {
+        "sobi_mask": -79,
+        "mantle": -158,
+        "ward_sentry": -74,
+        "tango": -70,
+        "blood_grenade": 82,
+        "magic_stick": 85
+      },
+      "first_purchase_time": {
+        "sobi_mask": -79,
+        "mantle": -79,
+        "ward_sentry": -74,
+        "tango": -70,
+        "blood_grenade": 82,
+        "magic_stick": 85
+      },
+      "item_win": {
+        "sobi_mask": 1,
+        "mantle": 1,
+        "ward_sentry": 1,
+        "tango": 1,
+        "blood_grenade": 1,
+        "magic_stick": 1
+      },
+      "item_usage": {
+        "sobi_mask": 1,
+        "mantle": 1,
+        "ward_sentry": 1,
+        "tango": 1,
+        "blood_grenade": 1,
+        "magic_stick": 1
+      },
+      "purchase_ward_sentry": 1,
+      "actions_per_min": 127,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 190,
+          "pct": 0.011139240506329114
+        },
+        "xp_per_min": {
+          "raw": 269,
+          "pct": 0.011645569620253165
+        },
+        "kills_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.9139240506329114
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9954430379746836
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.005063291139240506
+        },
+        "last_hits_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.0060759493670886075
+        },
+        "denies_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.9939240506329113
+        },
+        "hero_damage_per_min": {
+          "raw": 537.1428571428571,
+          "pct": 0.6541772151898734
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.49721518987341773
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.17873417721518986
+        }
+      }
+    },
+    {
+      "player_slot": 1,
+      "obs_placed": 1,
+      "sen_placed": 1,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 1,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0.25,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 1,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 49,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_windrunner",
+        "key": "npc_dota_hero_abaddon",
+        "value": 123,
+        "slot": 1,
+        "player_slot": 1,
+        "inflictor": "windrunner_powershot",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        406,
+        506,
+        637
+      ],
+      "lh_t": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "xp_t": [
+        0,
+        172,
+        539,
+        803
+      ],
+      "networth_t": [
+        446,
+        737,
+        837,
+        968
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        50,
+        411,
+        556,
+        1181
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [
+        {
+          "time": 144,
+          "type": "obs_log",
+          "key": "[171,99]",
+          "slot": 1,
+          "player_slot": 1,
+          "x": 170.5,
+          "y": 99.4,
+          "z": 129,
+          "entityleft": false,
+          "ehandle": 4049095
+        }
+      ],
+      "sen_log": [
+        {
+          "time": -17,
+          "type": "sen_log",
+          "key": "[124,131]",
+          "slot": 1,
+          "player_slot": 1,
+          "x": 124.2,
+          "y": 130.8,
+          "z": 128,
+          "entityleft": false,
+          "ehandle": 15631102
+        }
+      ],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "circlet",
+          "time": -89
+        },
+        {
+          "key": "blood_grenade",
+          "time": -89
+        },
+        {
+          "key": "smoke_of_deceit",
+          "time": -89
+        },
+        {
+          "key": "tango",
+          "time": -60
+        },
+        {
+          "key": "branches",
+          "time": -57
+        },
+        {
+          "key": "faerie_fire",
+          "time": -54
+        },
+        {
+          "key": "flask",
+          "time": 9
+        },
+        {
+          "key": "ward_sentry",
+          "time": 11
+        },
+        {
+          "key": "boots",
+          "time": 163
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [],
+      "assists_log": [
+        {
+          "key": "npc_dota_hero_abaddon",
+          "time": 55
+        }
+      ],
+      "buyback_log": [],
+      "runes_log": [
+        {
+          "key": "5",
+          "time": 26
+        }
+      ],
+      "connection_log": [],
+      "lane_pos": {
+        "74": {
+          "80": 2
+        },
+        "75": {
+          "79": 1
+        },
+        "76": {
+          "78": 1,
+          "79": 16,
+          "80": 3
+        },
+        "77": {
+          "79": 8,
+          "80": 2
+        },
+        "78": {
+          "79": 2,
+          "80": 1
+        },
+        "79": {
+          "80": 1
+        },
+        "80": {
+          "81": 1,
+          "149": 1,
+          "164": 6
+        },
+        "81": {
+          "82": 1,
+          "151": 1,
+          "153": 1,
+          "164": 2,
+          "165": 2
+        },
+        "82": {
+          "155": 1,
+          "156": 1,
+          "160": 1,
+          "162": 2,
+          "164": 2,
+          "165": 2
+        },
+        "83": {
+          "84": 1,
+          "157": 1
+        },
+        "85": {
+          "85": 1
+        },
+        "86": {
+          "86": 1
+        },
+        "88": {
+          "88": 1
+        },
+        "89": {
+          "90": 1
+        },
+        "90": {
+          "92": 1
+        },
+        "91": {
+          "94": 1
+        },
+        "93": {
+          "95": 1
+        },
+        "94": {
+          "96": 1
+        },
+        "96": {
+          "97": 1
+        },
+        "98": {
+          "99": 1
+        },
+        "99": {
+          "101": 1
+        },
+        "101": {
+          "102": 1
+        },
+        "102": {
+          "104": 1
+        },
+        "103": {
+          "106": 1
+        },
+        "104": {
+          "108": 1
+        },
+        "105": {
+          "109": 1
+        },
+        "107": {
+          "111": 1
+        },
+        "108": {
+          "113": 1
+        },
+        "110": {
+          "114": 1
+        },
+        "112": {
+          "116": 1
+        },
+        "113": {
+          "117": 1
+        },
+        "114": {
+          "129": 1,
+          "130": 2,
+          "132": 2
+        },
+        "115": {
+          "119": 1,
+          "126": 1,
+          "128": 2,
+          "133": 1
+        },
+        "116": {
+          "121": 1,
+          "124": 1,
+          "127": 1,
+          "133": 1,
+          "134": 2
+        },
+        "117": {
+          "125": 1,
+          "126": 1
+        },
+        "118": {
+          "123": 1,
+          "135": 1,
+          "136": 1
+        },
+        "119": {
+          "121": 1,
+          "126": 1,
+          "135": 1,
+          "137": 1
+        },
+        "120": {
+          "136": 2
+        },
+        "121": {
+          "119": 1,
+          "125": 1,
+          "137": 1
+        },
+        "122": {
+          "118": 1
+        },
+        "123": {
+          "126": 1,
+          "137": 1
+        },
+        "124": {
+          "116": 1,
+          "128": 1,
+          "135": 1
+        },
+        "125": {
+          "133": 1
+        },
+        "126": {
+          "115": 1,
+          "129": 1,
+          "133": 1
+        },
+        "127": {
+          "113": 1,
+          "131": 1
+        },
+        "129": {
+          "112": 1
+        },
+        "130": {
+          "110": 1
+        },
+        "132": {
+          "93": 1,
+          "96": 1,
+          "108": 1
+        },
+        "133": {
+          "107": 1
+        },
+        "134": {
+          "92": 1,
+          "96": 1
+        },
+        "135": {
+          "99": 1,
+          "101": 1,
+          "103": 1,
+          "105": 1
+        },
+        "136": {
+          "96": 2
+        },
+        "137": {
+          "92": 1
+        },
+        "139": {
+          "91": 1
+        },
+        "141": {
+          "91": 1
+        },
+        "143": {
+          "91": 1
+        },
+        "146": {
+          "91": 1
+        },
+        "148": {
+          "90": 1
+        },
+        "150": {
+          "90": 1
+        },
+        "152": {
+          "89": 1
+        },
+        "154": {
+          "89": 1
+        },
+        "156": {
+          "87": 1
+        },
+        "158": {
+          "86": 1
+        },
+        "160": {
+          "81": 1,
+          "83": 1,
+          "84": 1,
+          "85": 1,
+          "86": 2,
+          "87": 1
+        },
+        "161": {
+          "80": 1,
+          "86": 4
+        },
+        "162": {
+          "86": 5,
+          "87": 2
+        },
+        "163": {
+          "81": 1,
+          "83": 2,
+          "84": 1,
+          "85": 1,
+          "86": 2,
+          "87": 1
+        },
+        "164": {
+          "81": 1,
+          "82": 1,
+          "87": 1,
+          "88": 1
+        },
+        "165": {
+          "86": 4,
+          "87": 7,
+          "88": 1
+        },
+        "166": {
+          "80": 1,
+          "85": 6,
+          "88": 2
+        },
+        "167": {
+          "89": 1
+        },
+        "168": {
+          "80": 1,
+          "89": 1,
+          "95": 2,
+          "96": 3
+        },
+        "169": {
+          "81": 1,
+          "86": 1,
+          "87": 1,
+          "88": 3,
+          "89": 1,
+          "90": 1,
+          "94": 1,
+          "98": 1
+        },
+        "170": {
+          "80": 1,
+          "82": 2,
+          "83": 1,
+          "84": 1,
+          "89": 3,
+          "90": 1,
+          "92": 1
+        },
+        "171": {
+          "82": 1,
+          "89": 4,
+          "90": 2,
+          "93": 1,
+          "95": 2,
+          "97": 1,
+          "99": 1
+        },
+        "172": {
+          "88": 2,
+          "90": 4,
+          "91": 1,
+          "95": 2,
+          "96": 2,
+          "101": 1
+        },
+        "173": {
+          "87": 1,
+          "90": 2,
+          "93": 1,
+          "94": 1,
+          "96": 1,
+          "97": 1,
+          "98": 1
+        },
+        "174": {
+          "88": 1,
+          "90": 3,
+          "91": 2,
+          "93": 1,
+          "95": 2,
+          "98": 2,
+          "99": 1,
+          "100": 1,
+          "101": 2
+        },
+        "175": {
+          "90": 1,
+          "91": 1,
+          "92": 1,
+          "93": 3,
+          "94": 1,
+          "95": 2,
+          "96": 1,
+          "98": 1,
+          "101": 1,
+          "102": 1,
+          "103": 1
+        },
+        "176": {
+          "99": 1,
+          "102": 1,
+          "103": 2,
+          "104": 1
+        },
+        "177": {
+          "101": 1,
+          "102": 2,
+          "104": 1
+        }
+      },
+      "obs": {
+        "171": {
+          "99": 1
+        }
+      },
+      "sen": {
+        "124": {
+          "131": 1
+        }
+      },
+      "actions": {
+        "1": 1456,
+        "2": 26,
+        "3": 13,
+        "4": 161,
+        "5": 8,
+        "6": 4,
+        "8": 3,
+        "9": 4,
+        "10": 29,
+        "11": 3,
+        "14": 3,
+        "15": 19,
+        "16": 12,
+        "17": 2,
+        "19": 3,
+        "43": 5
+      },
+      "purchase": {
+        "ward_sentry": 1,
+        "smoke_of_deceit": 1,
+        "ward_dispenser": 3,
+        "boots": 1,
+        "tango": 1,
+        "faerie_fire": 1,
+        "blood_grenade": 1,
+        "flask": 1,
+        "branches": 1,
+        "circlet": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "6": 55,
+        "12": 49,
+        "13": 131,
+        "14": 12,
+        "17": 120,
+        "20": 100
+      },
+      "xp_reasons": {
+        "1": 62,
+        "2": 712
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 1,
+        "npc_dota_creep_goodguys_melee": 1,
+        "npc_dota_neutral_kobold_tunneler": 1,
+        "npc_dota_creep_badguys_ranged": 2,
+        "npc_dota_creep_goodguys_ranged": 1
+      },
+      "item_uses": {
+        "tpscroll": 1,
+        "madstone_bundle": 1,
+        "ward_dispenser": 6,
+        "smoke_of_deceit": 1,
+        "blood_grenade": 1,
+        "faerie_fire": 1
+      },
+      "ability_uses": {
+        "windrunner_powershot": 3,
+        "ability_lamp_use": 1,
+        "windrunner_windrun": 1
+      },
+      "ability_targets": {},
+      "damage_targets": {
+        "windrunner_powershot": {
+          "npc_dota_hero_abaddon": 123
+        },
+        "null": {
+          "npc_dota_hero_dazzle": 50,
+          "npc_dota_hero_abaddon": 950
+        },
+        "blood_grenade": {
+          "npc_dota_hero_windrunner": 75,
+          "npc_dota_hero_abaddon": 58
+        }
+      },
+      "hero_hits": {
+        "null": 23,
+        "windrunner_powershot": 1,
+        "blood_grenade": 4
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 419,
+        "npc_dota_creep_goodguys_melee": 155,
+        "npc_dota_neutral_wildkin": 144,
+        "npc_dota_neutral_kobold_tunneler": 12,
+        "npc_dota_neutral_kobold_taskmaster": 108,
+        "npc_dota_neutral_kobold": 118,
+        "npc_dota_creep_badguys_ranged": 376,
+        "npc_dota_hero_dazzle": 50,
+        "npc_dota_hero_windrunner": 75,
+        "npc_dota_creep_goodguys_ranged": 40,
+        "npc_dota_hero_abaddon": 1131,
+        "npc_dota_neutral_enraged_wildkin": 47
+      },
+      "damage_taken": {
+        "npc_dota_creep_badguys_melee": 76,
+        "npc_dota_badguys_tower1_bot": 72,
+        "npc_dota_creep_badguys_flagbearer": 14,
+        "npc_dota_creep_badguys_ranged": 39,
+        "npc_dota_neutral_kobold": 44,
+        "npc_dota_hero_dazzle": 274,
+        "npc_dota_hero_windrunner": 75,
+        "npc_dota_hero_abaddon": 282
+      },
+      "damage_inflictor": {
+        "null": 1000,
+        "windrunner_powershot": 123,
+        "blood_grenade": 58
+      },
+      "runes": {
+        "5": 1
+      },
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_windrunner": 875
+      },
+      "damage_inflictor_received": {
+        "null": 274,
+        "abaddon_aphotic_shield": 282
+      },
+      "randomed": false,
+      "pred_vict": false,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 284153880,
+      "party_id": 1,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 0,
+      "team_slot": 1,
+      "hero_id": 21,
+      "hero_variant": 0,
+      "item_0": 43,
+      "item_1": 39,
+      "item_2": 0,
+      "item_3": 20,
+      "item_4": 44,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "leaver_status": 0,
+      "last_hits": 4,
+      "denies": 2,
+      "gold_per_min": 204,
+      "xp_per_min": 269,
+      "level": 3,
+      "net_worth": 1050,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 1181,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 105,
+      "gold_spent": 1370,
+      "ability_upgrades_arr": [
+        5131,
+        5132,
+        5131
+      ],
+      "personaname": "АЛТЫНХУЯК",
+      "name": null,
+      "last_login": "2024-06-10T10:13:19.400Z",
+      "rank_tier": 80,
+      "computed_mmr": 4178.87,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": true,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 714,
+      "total_xp": 941,
+      "kills_per_min": 0,
+      "kda": 1,
+      "abandons": 0,
+      "neutral_kills": 1,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 5,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 1,
+      "lane_role": 1,
+      "is_roaming": false,
+      "purchase_time": {
+        "circlet": -89,
+        "blood_grenade": -89,
+        "smoke_of_deceit": -89,
+        "tango": -60,
+        "branches": -57,
+        "faerie_fire": -54,
+        "flask": 9,
+        "ward_sentry": 11,
+        "boots": 163
+      },
+      "first_purchase_time": {
+        "circlet": -89,
+        "blood_grenade": -89,
+        "smoke_of_deceit": -89,
+        "tango": -60,
+        "branches": -57,
+        "faerie_fire": -54,
+        "flask": 9,
+        "ward_sentry": 11,
+        "boots": 163
+      },
+      "item_win": {
+        "circlet": 1,
+        "blood_grenade": 1,
+        "smoke_of_deceit": 1,
+        "tango": 1,
+        "branches": 1,
+        "faerie_fire": 1,
+        "flask": 1,
+        "ward_sentry": 1,
+        "boots": 1
+      },
+      "item_usage": {
+        "circlet": 1,
+        "blood_grenade": 1,
+        "smoke_of_deceit": 1,
+        "tango": 1,
+        "branches": 1,
+        "faerie_fire": 1,
+        "flask": 1,
+        "ward_sentry": 1,
+        "boots": 1
+      },
+      "purchase_ward_sentry": 1,
+      "actions_per_min": 350,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 204,
+          "pct": 0.015675426463808206
+        },
+        "xp_per_min": {
+          "raw": 269,
+          "pct": 0.013831258644536652
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.017980636237897647
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9861687413554634
+        },
+        "assists_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.42323651452282157
+        },
+        "last_hits_per_min": {
+          "raw": 1.142857142857143,
+          "pct": 0.04656523743660673
+        },
+        "denies_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.9704933148916551
+        },
+        "hero_damage_per_min": {
+          "raw": 337.4285714285714,
+          "pct": 0.11940986629783311
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.7833102812355924
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.08298755186721991
+        }
+      }
+    },
+    {
+      "player_slot": 2,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 0,
+      "firstblood_claimed": 1,
+      "teamfight_participation": 0.25,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 2,
+      "max_hero_hit": {
+        "time": 161,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_sven",
+        "key": "npc_dota_hero_abaddon",
+        "value": 71,
+        "slot": 2,
+        "player_slot": 2,
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        501,
+        862,
+        1147
+      ],
+      "lh_t": [
+        0,
+        1,
+        8,
+        13
+      ],
+      "dn_t": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "xp_t": [
+        0,
+        242,
+        628,
+        982
+      ],
+      "networth_t": [
+        586,
+        1057,
+        1388,
+        1643
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        383,
+        505,
+        968
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "quelling_blade",
+          "time": -82
+        },
+        {
+          "key": "tango",
+          "time": -82
+        },
+        {
+          "key": "gauntlets",
+          "time": -81
+        },
+        {
+          "key": "gauntlets",
+          "time": -81
+        },
+        {
+          "key": "branches",
+          "time": -78
+        },
+        {
+          "key": "branches",
+          "time": -78
+        },
+        {
+          "key": "circlet",
+          "time": -54
+        },
+        {
+          "key": "branches",
+          "time": -52
+        },
+        {
+          "key": "tango",
+          "time": 9
+        },
+        {
+          "key": "magic_stick",
+          "time": 59
+        },
+        {
+          "key": "bracer",
+          "time": 146
+        }
+      ],
+      "kills_log": [
+        {
+          "time": 55,
+          "key": "npc_dota_hero_abaddon"
+        }
+      ],
+      "deaths_log": [],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [],
+      "connection_log": [],
+      "lane_pos": {
+        "75": {
+          "79": 3
+        },
+        "78": {
+          "78": 1,
+          "79": 3
+        },
+        "79": {
+          "80": 1
+        },
+        "80": {
+          "79": 11,
+          "80": 20
+        },
+        "81": {
+          "80": 1,
+          "81": 1
+        },
+        "83": {
+          "83": 1
+        },
+        "85": {
+          "84": 1
+        },
+        "87": {
+          "86": 1
+        },
+        "89": {
+          "88": 1
+        },
+        "91": {
+          "90": 1
+        },
+        "93": {
+          "91": 1
+        },
+        "94": {
+          "94": 1
+        },
+        "95": {
+          "96": 1
+        },
+        "97": {
+          "98": 1
+        },
+        "99": {
+          "99": 1
+        },
+        "101": {
+          "101": 1
+        },
+        "103": {
+          "103": 1
+        },
+        "104": {
+          "101": 1
+        },
+        "105": {
+          "104": 1
+        },
+        "106": {
+          "106": 1
+        },
+        "108": {
+          "108": 1
+        },
+        "109": {
+          "110": 1,
+          "137": 4,
+          "138": 1
+        },
+        "110": {
+          "135": 2,
+          "136": 1
+        },
+        "111": {
+          "112": 1,
+          "119": 1,
+          "124": 1,
+          "126": 1,
+          "133": 1,
+          "136": 1
+        },
+        "112": {
+          "114": 1,
+          "117": 1,
+          "122": 1,
+          "128": 1,
+          "130": 1,
+          "132": 1,
+          "134": 1
+        },
+        "113": {
+          "116": 1
+        },
+        "114": {
+          "130": 1,
+          "135": 1
+        },
+        "115": {
+          "127": 1,
+          "133": 1
+        },
+        "116": {
+          "124": 1
+        },
+        "117": {
+          "133": 3
+        },
+        "118": {
+          "124": 1
+        },
+        "121": {
+          "125": 1
+        },
+        "124": {
+          "126": 1
+        },
+        "127": {
+          "127": 1
+        },
+        "128": {
+          "125": 1,
+          "127": 1
+        },
+        "129": {
+          "128": 2
+        },
+        "130": {
+          "123": 1,
+          "128": 1
+        },
+        "131": {
+          "121": 1
+        },
+        "133": {
+          "119": 1
+        },
+        "135": {
+          "117": 1
+        },
+        "136": {
+          "115": 1
+        },
+        "138": {
+          "113": 1
+        },
+        "140": {
+          "112": 1
+        },
+        "141": {
+          "110": 1
+        },
+        "143": {
+          "108": 1
+        },
+        "145": {
+          "106": 1
+        },
+        "146": {
+          "104": 1
+        },
+        "148": {
+          "102": 1
+        },
+        "150": {
+          "101": 1
+        },
+        "153": {
+          "100": 1
+        },
+        "155": {
+          "98": 1
+        },
+        "156": {
+          "89": 1,
+          "91": 1,
+          "94": 1,
+          "96": 1
+        },
+        "157": {
+          "86": 1
+        },
+        "159": {
+          "87": 1
+        },
+        "162": {
+          "87": 1
+        },
+        "164": {
+          "79": 1,
+          "88": 1,
+          "98": 1
+        },
+        "165": {
+          "77": 1,
+          "81": 1,
+          "82": 1,
+          "98": 4
+        },
+        "166": {
+          "83": 1,
+          "84": 1,
+          "98": 2,
+          "99": 1
+        },
+        "167": {
+          "77": 1,
+          "82": 1,
+          "83": 2,
+          "84": 1,
+          "85": 1,
+          "88": 1,
+          "98": 1,
+          "99": 1
+        },
+        "168": {
+          "78": 1,
+          "82": 3,
+          "83": 1,
+          "84": 2,
+          "97": 1
+        },
+        "169": {
+          "78": 2,
+          "83": 2,
+          "86": 1,
+          "88": 1,
+          "95": 1,
+          "98": 1
+        },
+        "170": {
+          "79": 1,
+          "93": 1
+        },
+        "171": {
+          "83": 1,
+          "85": 1,
+          "91": 1,
+          "98": 1
+        },
+        "172": {
+          "84": 1
+        },
+        "173": {
+          "79": 1,
+          "84": 1,
+          "86": 1,
+          "87": 1,
+          "88": 2,
+          "89": 1,
+          "90": 1,
+          "98": 1
+        },
+        "174": {
+          "80": 2,
+          "82": 1,
+          "84": 4,
+          "85": 2,
+          "86": 3,
+          "88": 2,
+          "90": 4,
+          "91": 2
+        },
+        "175": {
+          "84": 2,
+          "85": 1,
+          "86": 2,
+          "87": 2,
+          "88": 1,
+          "89": 5,
+          "90": 5,
+          "91": 1,
+          "93": 1,
+          "99": 2
+        },
+        "176": {
+          "86": 2,
+          "87": 1,
+          "88": 2,
+          "89": 8,
+          "90": 4,
+          "91": 4,
+          "92": 4,
+          "93": 2,
+          "94": 2,
+          "95": 3,
+          "96": 4,
+          "98": 4,
+          "99": 2,
+          "100": 2
+        },
+        "177": {
+          "90": 5,
+          "91": 2,
+          "94": 2,
+          "95": 1,
+          "96": 2,
+          "97": 1,
+          "98": 2,
+          "99": 2,
+          "100": 1,
+          "101": 2,
+          "103": 2,
+          "104": 2,
+          "105": 4
+        },
+        "178": {
+          "96": 2,
+          "97": 2,
+          "98": 1,
+          "99": 3,
+          "100": 1,
+          "104": 2,
+          "105": 1
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 815,
+        "2": 7,
+        "3": 1,
+        "4": 285,
+        "6": 6,
+        "7": 3,
+        "8": 2,
+        "10": 117,
+        "11": 4,
+        "16": 8,
+        "17": 3,
+        "19": 2
+      },
+      "purchase": {
+        "bracer": 1,
+        "recipe_bracer": 1,
+        "magic_stick": 1,
+        "gauntlets": 2,
+        "quelling_blade": 1,
+        "tango": 2,
+        "branches": 3,
+        "circlet": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "6": 245,
+        "12": 294,
+        "13": 754,
+        "17": 120
+      },
+      "xp_reasons": {
+        "0": 70,
+        "1": 62,
+        "2": 1031
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 13,
+        "npc_dota_creep_goodguys_melee": 6,
+        "npc_dota_creep_badguys_flagbearer": 1,
+        "npc_dota_creep_badguys_ranged": 4,
+        "npc_dota_observer_wards": 1,
+        "npc_dota_creep_goodguys_ranged": 1,
+        "npc_dota_hero_abaddon": 1
+      },
+      "item_uses": {
+        "madstone_bundle": 1,
+        "tango": 3
+      },
+      "ability_uses": {
+        "sven_warcry": 2,
+        "sven_storm_bolt": 3
+      },
+      "ability_targets": {
+        "sven_storm_bolt": {
+          "npc_dota_hero_abaddon": 2
+        }
+      },
+      "damage_targets": {
+        "sven_great_cleave": {
+          "npc_dota_hero_abaddon": 42
+        },
+        "null": {
+          "npc_dota_hero_abaddon": 810
+        },
+        "sven_storm_bolt": {
+          "npc_dota_hero_abaddon": 116
+        }
+      },
+      "hero_hits": {
+        "null": 15,
+        "sven_great_cleave": 1,
+        "sven_storm_bolt": 2
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 1971,
+        "npc_dota_creep_goodguys_melee": 564,
+        "npc_dota_creep_badguys_flagbearer": 872,
+        "npc_dota_creep_badguys_ranged": 380,
+        "npc_dota_observer_wards": 4,
+        "npc_dota_hero_abaddon": 968,
+        "npc_dota_creep_goodguys_ranged": 159,
+        "npc_dota_neutral_enraged_wildkin": 184
+      },
+      "damage_taken": {
+        "npc_dota_creep_badguys_melee": 453,
+        "npc_dota_creep_badguys_flagbearer": 110,
+        "npc_dota_creep_badguys_ranged": 172,
+        "npc_dota_hero_abaddon": 706
+      },
+      "damage_inflictor": {
+        "null": 810,
+        "sven_great_cleave": 42,
+        "sven_storm_bolt": 116
+      },
+      "runes": {},
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_sven": 1491
+      },
+      "damage_inflictor_received": {
+        "null": 325,
+        "abaddon_aphotic_shield": 196,
+        "abaddon_frostmourne": 185
+      },
+      "randomed": false,
+      "pred_vict": false,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 356972113,
+      "party_id": 1,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 0,
+      "team_slot": 2,
+      "hero_id": 18,
+      "hero_variant": 0,
+      "item_0": 16,
+      "item_1": 16,
+      "item_2": 73,
+      "item_3": 13,
+      "item_4": 34,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 1,
+      "deaths": 0,
+      "assists": 0,
+      "leaver_status": 0,
+      "last_hits": 19,
+      "denies": 7,
+      "gold_per_min": 419,
+      "xp_per_min": 380,
+      "level": 4,
+      "net_worth": 1971,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 968,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1016,
+      "gold_spent": 1290,
+      "ability_upgrades_arr": [
+        5094,
+        5096,
+        5095,
+        5095
+      ],
+      "personaname": "немой",
+      "name": null,
+      "last_login": "2017-02-04T05:29:29.914Z",
+      "rank_tier": 80,
+      "computed_mmr": 4632.487,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": true,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 1466,
+      "total_xp": 1330,
+      "kills_per_min": 0.2857142857142857,
+      "kda": 1,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 25,
+      "hero_kills": 1,
+      "observer_kills": 1,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 1,
+      "lane_role": 1,
+      "is_roaming": false,
+      "purchase_time": {
+        "quelling_blade": -82,
+        "tango": -73,
+        "gauntlets": -162,
+        "branches": -208,
+        "circlet": -54,
+        "magic_stick": 59,
+        "bracer": 146
+      },
+      "first_purchase_time": {
+        "quelling_blade": -82,
+        "tango": -82,
+        "gauntlets": -81,
+        "branches": -78,
+        "circlet": -54,
+        "magic_stick": 59,
+        "bracer": 146
+      },
+      "item_win": {
+        "quelling_blade": 1,
+        "tango": 1,
+        "gauntlets": 1,
+        "branches": 1,
+        "circlet": 1,
+        "magic_stick": 1,
+        "bracer": 1
+      },
+      "item_usage": {
+        "quelling_blade": 1,
+        "tango": 1,
+        "gauntlets": 1,
+        "branches": 1,
+        "circlet": 1,
+        "magic_stick": 1,
+        "bracer": 1
+      },
+      "actions_per_min": 250,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 419,
+          "pct": 0.15821812596006143
+        },
+        "xp_per_min": {
+          "raw": 380,
+          "pct": 0.039938556067588324
+        },
+        "kills_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.6474654377880185
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.978494623655914
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.010752688172043012
+        },
+        "last_hits_per_min": {
+          "raw": 5.428571428571429,
+          "pct": 0.1390168970814132
+        },
+        "denies_per_min": {
+          "raw": 2,
+          "pct": 1
+        },
+        "hero_damage_per_min": {
+          "raw": 276.57142857142856,
+          "pct": 0.09984639016897082
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.9662058371735791
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.15360983102918588
+        }
+      }
+    },
+    {
+      "player_slot": 3,
+      "obs_placed": 1,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 2,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0.5,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 1,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 169,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_batrider",
+        "key": "npc_dota_hero_mirana",
+        "value": 46,
+        "slot": 3,
+        "player_slot": 3,
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        246,
+        661,
+        1032
+      ],
+      "lh_t": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "dn_t": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "xp_t": [
+        0,
+        219,
+        971,
+        1774
+      ],
+      "networth_t": [
+        586,
+        802,
+        1082,
+        1368
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        471,
+        1270,
+        2373
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [
+        {
+          "time": 7,
+          "type": "obs_log",
+          "key": "[123,124]",
+          "slot": 3,
+          "player_slot": 3,
+          "x": 122.7,
+          "y": 123.7,
+          "z": 129,
+          "entityleft": false,
+          "ehandle": 11863767
+        }
+      ],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "circlet",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "ward_observer",
+          "time": -89
+        },
+        {
+          "key": "blood_grenade",
+          "time": -89
+        },
+        {
+          "key": "faerie_fire",
+          "time": -80
+        },
+        {
+          "key": "branches",
+          "time": -78
+        },
+        {
+          "key": "tango",
+          "time": -75
+        },
+        {
+          "key": "branches",
+          "time": -74
+        },
+        {
+          "key": "bottle",
+          "time": 72
+        },
+        {
+          "key": "boots",
+          "time": 178
+        }
+      ],
+      "kills_log": [
+        {
+          "time": 70,
+          "key": "npc_dota_hero_mirana"
+        },
+        {
+          "time": 174,
+          "key": "npc_dota_hero_mirana"
+        }
+      ],
+      "deaths_log": [],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [
+        {
+          "key": "5",
+          "time": 0
+        },
+        {
+          "key": "7",
+          "time": 158
+        }
+      ],
+      "connection_log": [],
+      "lane_pos": {
+        "76": {
+          "78": 2
+        },
+        "77": {
+          "79": 9,
+          "80": 3
+        },
+        "78": {
+          "80": 1,
+          "81": 1
+        },
+        "80": {
+          "82": 3
+        },
+        "81": {
+          "83": 1
+        },
+        "83": {
+          "84": 1
+        },
+        "85": {
+          "85": 1
+        },
+        "87": {
+          "87": 1
+        },
+        "89": {
+          "88": 1
+        },
+        "91": {
+          "90": 1
+        },
+        "93": {
+          "91": 1
+        },
+        "94": {
+          "93": 1
+        },
+        "95": {
+          "96": 1
+        },
+        "96": {
+          "98": 1
+        },
+        "98": {
+          "100": 1
+        },
+        "99": {
+          "101": 1
+        },
+        "100": {
+          "104": 1
+        },
+        "102": {
+          "105": 1
+        },
+        "103": {
+          "107": 1
+        },
+        "105": {
+          "109": 1
+        },
+        "107": {
+          "111": 1
+        },
+        "109": {
+          "112": 1
+        },
+        "111": {
+          "114": 1,
+          "128": 1,
+          "130": 1,
+          "133": 1
+        },
+        "112": {
+          "116": 1,
+          "127": 1,
+          "129": 2,
+          "131": 1,
+          "132": 1
+        },
+        "113": {
+          "130": 1,
+          "131": 1,
+          "132": 1,
+          "135": 1
+        },
+        "114": {
+          "117": 1,
+          "118": 1,
+          "127": 1,
+          "128": 1,
+          "130": 2,
+          "132": 2,
+          "133": 1,
+          "134": 1
+        },
+        "115": {
+          "117": 1,
+          "119": 2,
+          "120": 2,
+          "126": 2,
+          "128": 2,
+          "135": 1,
+          "137": 2
+        },
+        "116": {
+          "118": 1,
+          "119": 1,
+          "121": 2,
+          "124": 1,
+          "127": 1,
+          "128": 1,
+          "134": 1,
+          "137": 3
+        },
+        "117": {
+          "119": 3,
+          "120": 3,
+          "121": 2,
+          "122": 5,
+          "123": 3,
+          "126": 3,
+          "132": 1,
+          "136": 1,
+          "139": 1
+        },
+        "118": {
+          "120": 4,
+          "121": 2,
+          "123": 1,
+          "125": 2,
+          "126": 2,
+          "135": 1,
+          "137": 1
+        },
+        "119": {
+          "120": 2,
+          "121": 1,
+          "123": 4,
+          "124": 2,
+          "126": 1,
+          "132": 1,
+          "133": 1,
+          "137": 1,
+          "138": 1
+        },
+        "120": {
+          "121": 2,
+          "122": 3,
+          "123": 3,
+          "124": 1,
+          "125": 4,
+          "137": 1
+        },
+        "121": {
+          "122": 1,
+          "123": 4,
+          "124": 5,
+          "125": 4,
+          "137": 1,
+          "139": 1
+        },
+        "122": {
+          "122": 3,
+          "123": 5,
+          "124": 2,
+          "125": 1,
+          "136": 2,
+          "137": 1
+        },
+        "123": {
+          "122": 1,
+          "125": 3,
+          "126": 1,
+          "127": 1,
+          "136": 2,
+          "137": 1,
+          "140": 1
+        },
+        "124": {
+          "123": 1,
+          "124": 3,
+          "125": 5,
+          "127": 1,
+          "128": 1,
+          "135": 1,
+          "136": 1,
+          "137": 1
+        },
+        "125": {
+          "124": 3,
+          "125": 2,
+          "126": 5,
+          "127": 2
+        },
+        "126": {
+          "125": 2,
+          "126": 3,
+          "127": 2,
+          "128": 1,
+          "129": 1,
+          "130": 3,
+          "133": 1
+        },
+        "127": {
+          "124": 1,
+          "125": 2,
+          "126": 3,
+          "127": 1,
+          "128": 2,
+          "129": 4,
+          "130": 4,
+          "132": 3
+        },
+        "128": {
+          "125": 1,
+          "126": 3,
+          "127": 4,
+          "128": 1,
+          "129": 3,
+          "130": 3,
+          "131": 4,
+          "132": 1
+        },
+        "129": {
+          "127": 1,
+          "128": 5,
+          "129": 5,
+          "130": 3
+        },
+        "130": {
+          "123": 1,
+          "128": 1,
+          "129": 1,
+          "130": 1
+        },
+        "131": {
+          "128": 5,
+          "130": 1
+        },
+        "132": {
+          "122": 1,
+          "128": 1
+        },
+        "133": {
+          "127": 3
+        },
+        "134": {
+          "122": 1,
+          "127": 1
+        },
+        "135": {
+          "122": 1,
+          "126": 1
+        },
+        "136": {
+          "123": 1,
+          "125": 1
+        }
+      },
+      "obs": {
+        "123": {
+          "124": 1
+        }
+      },
+      "sen": {},
+      "actions": {
+        "1": 1490,
+        "2": 40,
+        "3": 5,
+        "4": 197,
+        "5": 34,
+        "6": 2,
+        "7": 3,
+        "8": 6,
+        "10": 33,
+        "11": 5,
+        "15": 6,
+        "16": 9,
+        "17": 2,
+        "19": 6
+      },
+      "purchase": {
+        "ward_observer": 1,
+        "boots": 1,
+        "tango": 1,
+        "faerie_fire": 1,
+        "blood_grenade": 1,
+        "bottle": 1,
+        "branches": 3,
+        "circlet": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "6": 155,
+        "12": 409,
+        "13": 366,
+        "17": 120
+      },
+      "xp_reasons": {
+        "1": 396,
+        "2": 1471
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 6,
+        "npc_dota_creep_goodguys_melee": 3,
+        "npc_dota_creep_badguys_ranged": 3,
+        "npc_dota_hero_mirana": 2
+      },
+      "item_uses": {
+        "ward_observer": 1,
+        "tango": 3,
+        "blood_grenade": 1,
+        "bottle": 6,
+        "branches": 2
+      },
+      "ability_uses": {
+        "batrider_sticky_napalm": 26,
+        "batrider_flamebreak": 1
+      },
+      "ability_targets": {},
+      "damage_targets": {
+        "batrider_sticky_napalm": {
+          "npc_dota_hero_mirana": 1008
+        },
+        "null": {
+          "npc_dota_hero_mirana": 752
+        },
+        "blood_grenade": {
+          "npc_dota_hero_mirana": 47,
+          "npc_dota_hero_batrider": 75
+        },
+        "batrider_sticky_napalm_application_damage": {
+          "npc_dota_hero_mirana": 186
+        },
+        "batrider_smoldering_resin": {
+          "npc_dota_hero_mirana": 293
+        },
+        "batrider_flamebreak": {
+          "npc_dota_hero_mirana": 87
+        }
+      },
+      "hero_hits": {
+        "null": 19,
+        "batrider_sticky_napalm": 65,
+        "blood_grenade": 3,
+        "batrider_sticky_napalm_application_damage": 21,
+        "batrider_smoldering_resin": 28,
+        "batrider_flamebreak": 3
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 1372,
+        "npc_dota_creep_goodguys_melee": 184,
+        "npc_dota_creep_badguys_flagbearer": 24,
+        "npc_dota_hero_mirana": 2373,
+        "npc_dota_creep_badguys_ranged": 530,
+        "npc_dota_hero_batrider": 75
+      },
+      "damage_taken": {
+        "npc_dota_creep_badguys_melee": 317,
+        "npc_dota_creep_badguys_flagbearer": 13,
+        "npc_dota_creep_badguys_ranged": 285,
+        "npc_dota_hero_mirana": 1759,
+        "npc_dota_hero_dazzle": 48,
+        "npc_dota_hero_batrider": 75
+      },
+      "damage_inflictor": {
+        "null": 752,
+        "batrider_sticky_napalm": 1008,
+        "blood_grenade": 47,
+        "batrider_sticky_napalm_application_damage": 186,
+        "batrider_smoldering_resin": 293,
+        "batrider_flamebreak": 87
+      },
+      "runes": {
+        "5": 1,
+        "7": 1
+      },
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_batrider": 2531
+      },
+      "damage_inflictor_received": {
+        "null": 1097,
+        "mirana_celestial_quiver": 76,
+        "mirana_starfall": 634
+      },
+      "randomed": false,
+      "pred_vict": false,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 184763858,
+      "party_id": 2,
+      "permanent_buffs": [],
+      "party_size": 1,
+      "team_number": 0,
+      "team_slot": 3,
+      "hero_id": 65,
+      "hero_variant": 0,
+      "item_0": 16,
+      "item_1": 0,
+      "item_2": 0,
+      "item_3": 0,
+      "item_4": 41,
+      "item_5": 237,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 2,
+      "deaths": 0,
+      "assists": 0,
+      "leaver_status": 0,
+      "last_hits": 9,
+      "denies": 3,
+      "gold_per_min": 341,
+      "xp_per_min": 580,
+      "level": 5,
+      "net_worth": 1538,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 2373,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 243,
+      "gold_spent": 1855,
+      "ability_upgrades_arr": [
+        5320,
+        5321,
+        5320,
+        5321,
+        5320
+      ],
+      "personaname": "AFGANEC",
+      "name": null,
+      "last_login": null,
+      "rank_tier": 80,
+      "computed_mmr": 4758.398,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": true,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 1193,
+      "total_xp": 2030,
+      "kills_per_min": 0.5714285714285714,
+      "kda": 2,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 12,
+      "hero_kills": 2,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 1,
+      "sentry_uses": 0,
+      "lane": 2,
+      "lane_role": 2,
+      "is_roaming": false,
+      "purchase_time": {
+        "circlet": -89,
+        "branches": -241,
+        "ward_observer": -89,
+        "blood_grenade": -89,
+        "faerie_fire": -80,
+        "tango": -75,
+        "bottle": 72,
+        "boots": 178
+      },
+      "first_purchase_time": {
+        "circlet": -89,
+        "branches": -89,
+        "ward_observer": -89,
+        "blood_grenade": -89,
+        "faerie_fire": -80,
+        "tango": -75,
+        "bottle": 72,
+        "boots": 178
+      },
+      "item_win": {
+        "circlet": 1,
+        "branches": 1,
+        "ward_observer": 1,
+        "blood_grenade": 1,
+        "faerie_fire": 1,
+        "tango": 1,
+        "bottle": 1,
+        "boots": 1
+      },
+      "item_usage": {
+        "circlet": 1,
+        "branches": 1,
+        "ward_observer": 1,
+        "blood_grenade": 1,
+        "faerie_fire": 1,
+        "tango": 1,
+        "bottle": 1,
+        "boots": 1
+      },
+      "purchase_ward_observer": 1,
+      "actions_per_min": 367,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 341,
+          "pct": 0.31222707423580787
+        },
+        "xp_per_min": {
+          "raw": 580,
+          "pct": 0.33624454148471616
+        },
+        "kills_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.9759825327510917
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9912663755458515
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.03275109170305677
+        },
+        "last_hits_per_min": {
+          "raw": 2.5714285714285716,
+          "pct": 0.28602620087336245
+        },
+        "denies_per_min": {
+          "raw": 0.8571428571428571,
+          "pct": 0.9978165938864629
+        },
+        "hero_damage_per_min": {
+          "raw": 678,
+          "pct": 0.7139737991266376
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.8973799126637555
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.17248908296943233
+        }
+      }
+    },
+    {
+      "player_slot": 4,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 1,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0.25,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0.6,
+      "max_hero_hit": {
+        "time": 172,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_dawnbreaker",
+        "key": "npc_dota_hero_techies",
+        "value": 74,
+        "slot": 4,
+        "player_slot": 4,
+        "inflictor": "dawnbreaker_fire_wreath",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        252,
+        451,
+        764
+      ],
+      "lh_t": [
+        0,
+        0,
+        3,
+        9
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "xp_t": [
+        0,
+        145,
+        429,
+        732
+      ],
+      "networth_t": [
+        586,
+        808,
+        977,
+        1260
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        170,
+        170,
+        689
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "gauntlets",
+          "time": -89
+        },
+        {
+          "key": "gauntlets",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "quelling_blade",
+          "time": -89
+        },
+        {
+          "key": "tango",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "magic_stick",
+          "time": 84
+        },
+        {
+          "key": "magic_wand",
+          "time": 142
+        },
+        {
+          "key": "circlet",
+          "time": 189
+        },
+        {
+          "key": "bracer",
+          "time": 191
+        },
+        {
+          "key": "ward_observer",
+          "time": 193
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [
+        {
+          "gold_fed": 290,
+          "time": 183,
+          "gold_lost": 31,
+          "key": "npc_dota_hero_techies",
+          "time_dead": 18
+        }
+      ],
+      "assists_log": [
+        {
+          "key": "npc_dota_hero_dazzle",
+          "time": 57
+        }
+      ],
+      "buyback_log": [],
+      "runes_log": [
+        {
+          "key": "5",
+          "time": 0
+        }
+      ],
+      "connection_log": [],
+      "lane_pos": {
+        "73": {
+          "144": 1
+        },
+        "74": {
+          "144": 1
+        },
+        "75": {
+          "95": 1,
+          "102": 1,
+          "104": 1,
+          "107": 1,
+          "109": 1,
+          "111": 1,
+          "114": 1,
+          "116": 1,
+          "118": 1,
+          "121": 1,
+          "144": 1
+        },
+        "76": {
+          "86": 1,
+          "88": 1,
+          "91": 1,
+          "93": 1,
+          "97": 1,
+          "100": 1,
+          "123": 1,
+          "125": 1,
+          "144": 1,
+          "145": 1,
+          "146": 1,
+          "148": 1,
+          "153": 2,
+          "154": 2,
+          "155": 2,
+          "156": 1
+        },
+        "77": {
+          "77": 9,
+          "79": 2,
+          "81": 1,
+          "84": 1,
+          "127": 1,
+          "147": 1,
+          "149": 1,
+          "151": 1,
+          "152": 3,
+          "153": 1,
+          "154": 2,
+          "155": 2,
+          "157": 2,
+          "158": 3,
+          "160": 4,
+          "161": 2
+        },
+        "78": {
+          "130": 1,
+          "132": 1,
+          "149": 2,
+          "150": 1,
+          "151": 1,
+          "152": 1,
+          "153": 2,
+          "154": 4,
+          "155": 8,
+          "156": 4,
+          "157": 1,
+          "160": 2,
+          "161": 1,
+          "162": 4,
+          "164": 1
+        },
+        "79": {
+          "134": 1,
+          "136": 1,
+          "152": 2,
+          "153": 1,
+          "154": 2,
+          "155": 3,
+          "156": 3,
+          "157": 2,
+          "159": 2,
+          "160": 3,
+          "161": 4,
+          "162": 4,
+          "163": 2,
+          "164": 2,
+          "166": 1
+        },
+        "80": {
+          "139": 1,
+          "153": 5,
+          "154": 2,
+          "155": 4,
+          "156": 1,
+          "157": 2,
+          "159": 3,
+          "160": 1,
+          "161": 3,
+          "162": 1,
+          "163": 1
+        },
+        "81": {
+          "140": 1,
+          "141": 2,
+          "149": 1,
+          "153": 1,
+          "154": 1,
+          "155": 3,
+          "156": 3,
+          "160": 2,
+          "161": 2,
+          "162": 2,
+          "163": 1
+        },
+        "82": {
+          "140": 1,
+          "145": 1,
+          "147": 3,
+          "149": 1,
+          "150": 1,
+          "152": 1,
+          "157": 1,
+          "159": 2,
+          "161": 2,
+          "164": 1
+        },
+        "83": {
+          "142": 1,
+          "145": 4,
+          "151": 1,
+          "152": 1,
+          "154": 1,
+          "159": 1
+        },
+        "84": {
+          "138": 1,
+          "141": 1,
+          "149": 1,
+          "153": 2,
+          "159": 1,
+          "160": 2
+        },
+        "85": {
+          "139": 1,
+          "151": 1,
+          "155": 1,
+          "156": 1,
+          "157": 1
+        },
+        "86": {
+          "153": 1,
+          "154": 1,
+          "155": 2,
+          "159": 1,
+          "161": 1
+        },
+        "87": {
+          "155": 2,
+          "156": 2,
+          "159": 3,
+          "160": 1
+        },
+        "88": {
+          "159": 1,
+          "160": 2,
+          "162": 1
+        },
+        "89": {
+          "156": 1,
+          "160": 18,
+          "161": 1,
+          "162": 1,
+          "169": 2,
+          "170": 1
+        },
+        "90": {
+          "155": 1,
+          "156": 1,
+          "161": 1,
+          "163": 1,
+          "165": 2,
+          "167": 2,
+          "169": 1
+        },
+        "91": {
+          "161": 1,
+          "164": 1
+        },
+        "92": {
+          "156": 1
+        },
+        "93": {
+          "161": 1
+        },
+        "94": {
+          "157": 1
+        },
+        "95": {
+          "158": 1,
+          "161": 1
+        },
+        "98": {
+          "157": 1,
+          "158": 1,
+          "161": 1
+        },
+        "100": {
+          "159": 1,
+          "160": 1
+        },
+        "102": {
+          "161": 1
+        },
+        "103": {
+          "159": 1
+        },
+        "105": {
+          "160": 1,
+          "161": 1
+        },
+        "107": {
+          "160": 1,
+          "161": 1
+        },
+        "109": {
+          "161": 2
+        },
+        "112": {
+          "161": 2
+        },
+        "114": {
+          "161": 1,
+          "162": 1
+        },
+        "116": {
+          "160": 4,
+          "162": 1
+        },
+        "117": {
+          "158": 1
+        },
+        "119": {
+          "158": 1
+        },
+        "120": {
+          "163": 1
+        },
+        "121": {
+          "158": 1,
+          "160": 1
+        },
+        "122": {
+          "162": 1,
+          "163": 1
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 959,
+        "2": 14,
+        "4": 77,
+        "5": 7,
+        "6": 1,
+        "7": 11,
+        "8": 8,
+        "10": 12,
+        "11": 3,
+        "14": 2,
+        "15": 5,
+        "16": 7,
+        "19": 1,
+        "33": 12
+      },
+      "purchase": {
+        "bracer": 1,
+        "ward_observer": 1,
+        "recipe_magic_wand": 1,
+        "recipe_bracer": 1,
+        "magic_stick": 1,
+        "quelling_blade": 1,
+        "gauntlets": 2,
+        "tango": 1,
+        "branches": 2,
+        "circlet": 1,
+        "magic_wand": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "1": -31,
+        "12": 45,
+        "13": 303,
+        "14": 34,
+        "17": 120
+      },
+      "xp_reasons": {
+        "1": 55,
+        "2": 560
+      },
+      "killed": {
+        "npc_dota_neutral_polar_furbolg_champion": 1,
+        "npc_dota_creep_badguys_melee": 7,
+        "npc_dota_creep_goodguys_melee": 1,
+        "npc_dota_creep_badguys_ranged": 1,
+        "npc_dota_creep_goodguys_ranged": 1
+      },
+      "item_uses": {
+        "tpscroll": 1,
+        "madstone_bundle": 1,
+        "quelling_blade": 7,
+        "tango": 3,
+        "magic_wand": 1
+      },
+      "ability_uses": {
+        "dawnbreaker_converge": 4,
+        "dawnbreaker_celestial_hammer": 4,
+        "dawnbreaker_fire_wreath": 1
+      },
+      "ability_targets": {},
+      "damage_targets": {
+        "dawnbreaker_converge": {
+          "npc_dota_hero_dazzle": 16,
+          "npc_dota_hero_void_spirit": 32,
+          "npc_dota_hero_techies": 79
+        },
+        "null": {
+          "npc_dota_hero_dazzle": 58,
+          "npc_dota_hero_techies": 59
+        },
+        "dawnbreaker_celestial_hammer": {
+          "npc_dota_hero_dazzle": 72,
+          "npc_dota_hero_void_spirit": 36,
+          "npc_dota_hero_techies": 116
+        },
+        "dawnbreaker_fire_wreath": {
+          "npc_dota_hero_techies": 221
+        }
+      },
+      "hero_hits": {
+        "null": 2,
+        "dawnbreaker_converge": 14,
+        "dawnbreaker_celestial_hammer": 5,
+        "dawnbreaker_fire_wreath": 3
+      },
+      "damage": {
+        "npc_dota_neutral_polar_furbolg_champion": 105,
+        "npc_dota_creep_badguys_melee": 618,
+        "npc_dota_hero_void_spirit": 68,
+        "npc_dota_creep_goodguys_melee": 98,
+        "npc_dota_creep_badguys_flagbearer": 129,
+        "npc_dota_hero_techies": 475,
+        "npc_dota_creep_badguys_ranged": 23,
+        "npc_dota_hero_dazzle": 146,
+        "npc_dota_neutral_satyr_soulstealer": 73,
+        "npc_dota_creep_goodguys_ranged": 63
+      },
+      "damage_taken": {
+        "npc_dota_creep_badguys_melee": 91,
+        "npc_dota_hero_void_spirit": 360,
+        "npc_dota_hero_techies": 929,
+        "npc_dota_creep_badguys_ranged": 17,
+        "npc_dota_hero_dazzle": 552,
+        "npc_dota_neutral_satyr_hellcaller": 38,
+        "npc_dota_neutral_satyr_soulstealer": 5
+      },
+      "damage_inflictor": {
+        "null": 117,
+        "dawnbreaker_converge": 127,
+        "dawnbreaker_celestial_hammer": 224,
+        "dawnbreaker_fire_wreath": 221
+      },
+      "runes": {
+        "5": 1
+      },
+      "killed_by": {
+        "npc_dota_hero_techies": 1
+      },
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 194,
+        "1": 4,
+        "2": 14
+      },
+      "healing": {
+        "npc_dota_hero_dawnbreaker": 1028
+      },
+      "damage_inflictor_received": {
+        "null": 981,
+        "techies_suicide": 144,
+        "techies_reactive_tazer": 210,
+        "blood_grenade": 164,
+        "void_spirit_aether_remnant": 65,
+        "void_spirit_resonant_pulse": 43,
+        "techies_sticky_bomb": 60,
+        "dazzle_poison_touch": 174
+      },
+      "randomed": false,
+      "pred_vict": true,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 217630157,
+      "party_id": 3,
+      "permanent_buffs": [],
+      "party_size": 1,
+      "team_number": 0,
+      "team_slot": 4,
+      "hero_id": 135,
+      "hero_variant": 0,
+      "item_0": 73,
+      "item_1": 13,
+      "item_2": 36,
+      "item_3": 11,
+      "item_4": 42,
+      "item_5": 0,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 1,
+      "assists": 1,
+      "leaver_status": 0,
+      "last_hits": 9,
+      "denies": 2,
+      "gold_per_min": 230,
+      "xp_per_min": 224,
+      "level": 3,
+      "net_worth": 1274,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 689,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 69,
+      "gold_spent": 1295,
+      "ability_upgrades_arr": [
+        7914,
+        7902,
+        7914
+      ],
+      "personaname": "Дима Ботов",
+      "name": null,
+      "last_login": "2018-11-15T16:10:22.777Z",
+      "rank_tier": 80,
+      "computed_mmr": 4490.025,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": true,
+      "win": 1,
+      "lose": 0,
+      "total_gold": 805,
+      "total_xp": 784,
+      "kills_per_min": 0,
+      "kda": 0.5,
+      "abandons": 0,
+      "neutral_kills": 1,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 10,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 3,
+      "lane_role": 3,
+      "is_roaming": false,
+      "purchase_time": {
+        "gauntlets": -178,
+        "branches": -178,
+        "quelling_blade": -89,
+        "tango": -89,
+        "magic_stick": 84,
+        "magic_wand": 142,
+        "circlet": 189,
+        "bracer": 191,
+        "ward_observer": 193
+      },
+      "first_purchase_time": {
+        "gauntlets": -89,
+        "branches": -89,
+        "quelling_blade": -89,
+        "tango": -89,
+        "magic_stick": 84,
+        "magic_wand": 142,
+        "circlet": 189,
+        "bracer": 191,
+        "ward_observer": 193
+      },
+      "item_win": {
+        "gauntlets": 1,
+        "branches": 1,
+        "quelling_blade": 1,
+        "tango": 1,
+        "magic_stick": 1,
+        "magic_wand": 1,
+        "circlet": 1,
+        "bracer": 1,
+        "ward_observer": 1
+      },
+      "item_usage": {
+        "gauntlets": 1,
+        "branches": 1,
+        "quelling_blade": 1,
+        "tango": 1,
+        "magic_stick": 1,
+        "magic_wand": 1,
+        "circlet": 1,
+        "bracer": 1,
+        "ward_observer": 1
+      },
+      "purchase_ward_observer": 1,
+      "actions_per_min": 223,
+      "life_state_dead": 18,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 230,
+          "pct": 0.03193033381712627
+        },
+        "xp_per_min": {
+          "raw": 224,
+          "pct": 0.013062409288824383
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.023222060957910014
+        },
+        "deaths_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.15384615384615385
+        },
+        "assists_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.262699564586357
+        },
+        "last_hits_per_min": {
+          "raw": 2.5714285714285716,
+          "pct": 0.08127721335268505
+        },
+        "denies_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.9782293178519593
+        },
+        "hero_damage_per_min": {
+          "raw": 196.85714285714286,
+          "pct": 0.03483309143686502
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.002902757619738752
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.1320754716981132
+        }
+      }
+    },
+    {
+      "player_slot": 128,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 0,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 1,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 176,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_void_spirit",
+        "key": "npc_dota_hero_dawnbreaker",
+        "value": 65,
+        "slot": 5,
+        "player_slot": 128,
+        "inflictor": "void_spirit_aether_remnant",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        202,
+        531,
+        831
+      ],
+      "lh_t": [
+        0,
+        2,
+        7,
+        11
+      ],
+      "dn_t": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "xp_t": [
+        0,
+        118,
+        375,
+        648
+      ],
+      "networth_t": [
+        600,
+        802,
+        1071,
+        1341
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        0,
+        0,
+        582
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "circlet",
+          "time": -89
+        },
+        {
+          "key": "circlet",
+          "time": -89
+        },
+        {
+          "key": "tango",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "magic_stick",
+          "time": 76
+        },
+        {
+          "key": "slippers",
+          "time": 117
+        },
+        {
+          "key": "slippers",
+          "time": 173
+        },
+        {
+          "key": "magic_wand",
+          "time": 193
+        },
+        {
+          "key": "wraith_band",
+          "time": 193
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [],
+      "assists_log": [
+        {
+          "key": "npc_dota_hero_dawnbreaker",
+          "time": 183
+        }
+      ],
+      "buyback_log": [],
+      "runes_log": [],
+      "connection_log": [],
+      "lane_pos": {
+        "76": {
+          "159": 2,
+          "160": 2,
+          "161": 1
+        },
+        "77": {
+          "159": 1,
+          "161": 1,
+          "162": 1,
+          "167": 1
+        },
+        "78": {
+          "159": 1,
+          "162": 1,
+          "163": 1,
+          "165": 1,
+          "166": 1,
+          "168": 1
+        },
+        "79": {
+          "159": 2,
+          "162": 1,
+          "164": 1,
+          "165": 2,
+          "166": 6,
+          "167": 3,
+          "168": 1,
+          "169": 2
+        },
+        "80": {
+          "157": 1,
+          "161": 4,
+          "162": 1,
+          "163": 3,
+          "164": 1,
+          "165": 2,
+          "166": 1,
+          "167": 2,
+          "168": 2,
+          "170": 1
+        },
+        "81": {
+          "158": 1,
+          "160": 1,
+          "161": 3,
+          "162": 3,
+          "163": 3,
+          "164": 1,
+          "165": 2,
+          "166": 4,
+          "167": 1,
+          "168": 6,
+          "169": 1,
+          "170": 3,
+          "171": 4
+        },
+        "82": {
+          "159": 2,
+          "161": 3,
+          "165": 1,
+          "166": 1,
+          "167": 2,
+          "168": 1,
+          "169": 2,
+          "170": 6,
+          "171": 2
+        },
+        "83": {
+          "158": 1,
+          "159": 1,
+          "162": 1,
+          "167": 1,
+          "168": 4,
+          "169": 2,
+          "170": 2,
+          "171": 2,
+          "172": 2,
+          "173": 1
+        },
+        "84": {
+          "165": 1,
+          "170": 1,
+          "171": 1,
+          "173": 2,
+          "174": 1
+        },
+        "85": {
+          "162": 1,
+          "170": 1,
+          "171": 1,
+          "173": 4,
+          "175": 1,
+          "176": 1,
+          "178": 1
+        },
+        "86": {
+          "160": 1,
+          "179": 3
+        },
+        "87": {
+          "172": 1,
+          "174": 1,
+          "177": 1,
+          "180": 1
+        },
+        "88": {
+          "161": 1,
+          "174": 3
+        },
+        "89": {
+          "168": 1,
+          "170": 1,
+          "171": 1,
+          "174": 4,
+          "175": 1,
+          "179": 1,
+          "180": 1,
+          "181": 1
+        },
+        "90": {
+          "161": 1,
+          "163": 1,
+          "165": 1,
+          "166": 1,
+          "172": 1,
+          "173": 2,
+          "175": 3,
+          "176": 2
+        },
+        "91": {
+          "173": 1,
+          "174": 1,
+          "176": 1,
+          "181": 1,
+          "182": 1
+        },
+        "92": {
+          "176": 2
+        },
+        "93": {
+          "176": 2,
+          "180": 1,
+          "182": 1
+        },
+        "95": {
+          "179": 1,
+          "184": 1
+        },
+        "97": {
+          "179": 1,
+          "185": 1
+        },
+        "98": {
+          "186": 1
+        },
+        "99": {
+          "178": 1
+        },
+        "101": {
+          "178": 1
+        },
+        "102": {
+          "187": 1
+        },
+        "104": {
+          "178": 1
+        },
+        "105": {
+          "187": 1
+        },
+        "106": {
+          "178": 1
+        },
+        "108": {
+          "187": 1
+        },
+        "112": {
+          "186": 1
+        },
+        "115": {
+          "186": 1
+        },
+        "118": {
+          "186": 1
+        },
+        "120": {
+          "163": 1
+        },
+        "121": {
+          "162": 1,
+          "164": 1
+        },
+        "122": {
+          "186": 1
+        },
+        "123": {
+          "163": 1
+        },
+        "124": {
+          "163": 1
+        },
+        "125": {
+          "164": 1,
+          "186": 1
+        },
+        "127": {
+          "164": 1,
+          "170": 20
+        },
+        "128": {
+          "165": 1,
+          "167": 26,
+          "168": 1,
+          "170": 1,
+          "172": 1,
+          "174": 1,
+          "177": 1,
+          "185": 1
+        },
+        "129": {
+          "166": 2,
+          "170": 2,
+          "172": 1,
+          "173": 1,
+          "178": 1,
+          "180": 1,
+          "183": 1
+        },
+        "130": {
+          "167": 1,
+          "168": 1,
+          "172": 1,
+          "173": 2
+        },
+        "131": {
+          "173": 1
+        },
+        "132": {
+          "171": 1
+        },
+        "134": {
+          "170": 2
+        },
+        "135": {
+          "171": 1
+        },
+        "137": {
+          "171": 1
+        },
+        "140": {
+          "172": 1
+        },
+        "142": {
+          "172": 1
+        },
+        "144": {
+          "172": 1
+        },
+        "146": {
+          "172": 1
+        },
+        "149": {
+          "172": 1
+        },
+        "151": {
+          "172": 1
+        },
+        "153": {
+          "172": 1
+        },
+        "156": {
+          "172": 1
+        },
+        "158": {
+          "172": 1
+        },
+        "160": {
+          "172": 1
+        },
+        "162": {
+          "172": 1
+        },
+        "164": {
+          "172": 1
+        },
+        "167": {
+          "172": 1
+        },
+        "169": {
+          "172": 1
+        },
+        "171": {
+          "172": 1
+        },
+        "173": {
+          "172": 1
+        },
+        "176": {
+          "172": 1
+        },
+        "178": {
+          "172": 1
+        },
+        "180": {
+          "172": 1
+        },
+        "181": {
+          "172": 2
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 1490,
+        "2": 2,
+        "3": 5,
+        "4": 282,
+        "5": 3,
+        "7": 3,
+        "8": 3,
+        "10": 28,
+        "11": 3,
+        "16": 6,
+        "19": 1,
+        "30": 3,
+        "33": 28
+      },
+      "purchase": {
+        "recipe_magic_wand": 1,
+        "recipe_wraith_band": 2,
+        "slippers": 2,
+        "magic_stick": 1,
+        "tango": 1,
+        "branches": 3,
+        "wraith_band": 1,
+        "magic_wand": 1,
+        "circlet": 2
+      },
+      "gold_reasons": {
+        "0": 600,
+        "5": 1913,
+        "12": 80,
+        "13": 527,
+        "17": 40
+      },
+      "xp_reasons": {
+        "1": 99,
+        "2": 586
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 2,
+        "npc_dota_creep_goodguys_melee": 11,
+        "npc_dota_creep_badguys_ranged": 1,
+        "npc_dota_creep_goodguys_flagbearer": 1,
+        "npc_dota_creep_goodguys_ranged": 1
+      },
+      "item_uses": {
+        "tango": 3
+      },
+      "ability_uses": {
+        "void_spirit_aether_remnant": 3,
+        "void_spirit_resonant_pulse": 2
+      },
+      "ability_targets": {},
+      "damage_targets": {
+        "null": {
+          "npc_dota_hero_dawnbreaker": 252,
+          "npc_dota_hero_rubick": 210
+        },
+        "void_spirit_aether_remnant": {
+          "npc_dota_hero_dawnbreaker": 65,
+          "npc_dota_hero_rubick": 64
+        },
+        "void_spirit_resonant_pulse": {
+          "npc_dota_hero_dawnbreaker": 43,
+          "npc_dota_hero_rubick": 43
+        }
+      },
+      "hero_hits": {
+        "null": 9,
+        "void_spirit_aether_remnant": 2,
+        "void_spirit_resonant_pulse": 2
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 305,
+        "npc_dota_hero_rubick": 317,
+        "npc_dota_creep_goodguys_melee": 1757,
+        "npc_dota_hero_dawnbreaker": 360,
+        "npc_dota_creep_badguys_ranged": 54,
+        "npc_dota_creep_goodguys_flagbearer": 158,
+        "npc_dota_creep_goodguys_ranged": 113
+      },
+      "damage_taken": {
+        "npc_dota_creep_goodguys_melee": 188,
+        "npc_dota_hero_rubick": 984,
+        "npc_dota_hero_dawnbreaker": 68,
+        "npc_dota_neutral_satyr_hellcaller": 15,
+        "npc_dota_creep_goodguys_flagbearer": 32,
+        "npc_dota_neutral_satyr_soulstealer": 4,
+        "npc_dota_creep_goodguys_ranged": 65
+      },
+      "damage_inflictor": {
+        "null": 462,
+        "void_spirit_aether_remnant": 129,
+        "void_spirit_resonant_pulse": 86
+      },
+      "runes": {},
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_void_spirit": 1393
+      },
+      "damage_inflictor_received": {
+        "dawnbreaker_converge": 32,
+        "null": 752,
+        "dawnbreaker_celestial_hammer": 36,
+        "rubick_fade_bolt": 232
+      },
+      "randomed": false,
+      "pred_vict": true,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 143194251,
+      "party_id": 4,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 1,
+      "team_slot": 0,
+      "hero_id": 126,
+      "hero_variant": 0,
+      "item_0": 75,
+      "item_1": 36,
+      "item_2": 0,
+      "item_3": 20,
+      "item_4": 0,
+      "item_5": 16,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "leaver_status": 1,
+      "last_hits": 13,
+      "denies": 3,
+      "gold_per_min": 840,
+      "xp_per_min": 244,
+      "level": 3,
+      "net_worth": 3464,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 677,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1939,
+      "gold_spent": 1615,
+      "ability_upgrades_arr": [
+        7710,
+        7701,
+        7710
+      ],
+      "personaname": "@ww",
+      "name": null,
+      "last_login": null,
+      "rank_tier": 80,
+      "computed_mmr": 4168.3594,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": false,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 2940,
+      "total_xp": 854,
+      "kills_per_min": 0,
+      "kda": 1,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 16,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 3,
+      "lane_role": 1,
+      "is_roaming": false,
+      "purchase_time": {
+        "circlet": -178,
+        "tango": -89,
+        "branches": -267,
+        "magic_stick": 76,
+        "slippers": 290,
+        "magic_wand": 193,
+        "wraith_band": 193
+      },
+      "first_purchase_time": {
+        "circlet": -89,
+        "tango": -89,
+        "branches": -89,
+        "magic_stick": 76,
+        "slippers": 117,
+        "magic_wand": 193,
+        "wraith_band": 193
+      },
+      "item_win": {
+        "circlet": 0,
+        "tango": 0,
+        "branches": 0,
+        "magic_stick": 0,
+        "slippers": 0,
+        "magic_wand": 0,
+        "wraith_band": 0
+      },
+      "item_usage": {
+        "circlet": 1,
+        "tango": 1,
+        "branches": 1,
+        "magic_stick": 1,
+        "slippers": 1,
+        "magic_wand": 1,
+        "wraith_band": 1
+      },
+      "actions_per_min": 371,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 840,
+          "pct": 0.9953952417498081
+        },
+        "xp_per_min": {
+          "raw": 244,
+          "pct": 0.00844205679201842
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.01841903300076746
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9823484267075978
+        },
+        "assists_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.4182655410590944
+        },
+        "last_hits_per_min": {
+          "raw": 3.7142857142857144,
+          "pct": 0.14735226400613968
+        },
+        "denies_per_min": {
+          "raw": 0.8571428571428571,
+          "pct": 0.990023023791251
+        },
+        "hero_damage_per_min": {
+          "raw": 193.42857142857144,
+          "pct": 0.029930928626247123
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.8342287029930928
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.11051419800460476
+        }
+      }
+    },
+    {
+      "player_slot": 129,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 0,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 1,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0.8000305,
+      "max_hero_hit": {
+        "time": 168,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_techies",
+        "key": "npc_dota_hero_dawnbreaker",
+        "value": 144,
+        "slot": 6,
+        "player_slot": 129,
+        "inflictor": "techies_suicide",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        127,
+        269,
+        485
+      ],
+      "lh_t": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "xp_t": [
+        0,
+        118,
+        375,
+        666
+      ],
+      "networth_t": [
+        600,
+        697,
+        809,
+        975
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        79,
+        391,
+        1174
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "blood_grenade",
+          "time": -89
+        },
+        {
+          "key": "magic_stick",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "tango",
+          "charges": 6,
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "ward_sentry",
+          "time": 2
+        }
+      ],
+      "kills_log": [
+        {
+          "time": 183,
+          "key": "npc_dota_hero_dawnbreaker"
+        }
+      ],
+      "deaths_log": [],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [],
+      "connection_log": [],
+      "lane_pos": {
+        "78": {
+          "160": 1
+        },
+        "79": {
+          "161": 1,
+          "163": 1,
+          "165": 1
+        },
+        "80": {
+          "160": 2,
+          "161": 1,
+          "164": 1,
+          "165": 1
+        },
+        "81": {
+          "159": 1,
+          "162": 2,
+          "167": 1
+        },
+        "82": {
+          "157": 1,
+          "158": 1,
+          "160": 3,
+          "161": 3,
+          "166": 1,
+          "167": 1,
+          "168": 1,
+          "169": 3
+        },
+        "83": {
+          "159": 1,
+          "161": 1,
+          "163": 1,
+          "164": 2,
+          "165": 1,
+          "166": 1,
+          "167": 2,
+          "169": 3
+        },
+        "84": {
+          "157": 1,
+          "159": 1,
+          "160": 1,
+          "161": 1,
+          "162": 3,
+          "163": 2,
+          "164": 3,
+          "165": 4,
+          "169": 4
+        },
+        "85": {
+          "159": 1,
+          "161": 2,
+          "162": 2,
+          "163": 4,
+          "164": 6,
+          "165": 5,
+          "166": 5,
+          "168": 7,
+          "169": 5
+        },
+        "86": {
+          "160": 1,
+          "162": 5,
+          "163": 3,
+          "166": 4,
+          "167": 4,
+          "168": 7,
+          "170": 1
+        },
+        "87": {
+          "162": 1,
+          "163": 1,
+          "165": 4,
+          "166": 1,
+          "167": 2
+        },
+        "88": {
+          "160": 1,
+          "164": 2,
+          "166": 3,
+          "171": 1
+        },
+        "89": {
+          "166": 3,
+          "167": 8,
+          "171": 1
+        },
+        "90": {
+          "162": 1,
+          "164": 2,
+          "165": 1,
+          "166": 1,
+          "167": 1,
+          "168": 2,
+          "169": 1,
+          "172": 2,
+          "173": 2
+        },
+        "91": {
+          "165": 2,
+          "167": 1,
+          "170": 2,
+          "172": 1
+        },
+        "93": {
+          "168": 1,
+          "173": 1
+        },
+        "95": {
+          "169": 1,
+          "174": 1
+        },
+        "97": {
+          "171": 1,
+          "174": 1
+        },
+        "99": {
+          "172": 1
+        },
+        "100": {
+          "174": 1
+        },
+        "101": {
+          "173": 1
+        },
+        "102": {
+          "174": 1
+        },
+        "104": {
+          "173": 2
+        },
+        "105": {
+          "171": 1
+        },
+        "106": {
+          "168": 1,
+          "174": 1
+        },
+        "107": {
+          "166": 1
+        },
+        "108": {
+          "174": 1
+        },
+        "109": {
+          "164": 1
+        },
+        "111": {
+          "164": 1,
+          "174": 1
+        },
+        "113": {
+          "164": 1,
+          "174": 1
+        },
+        "115": {
+          "160": 1,
+          "162": 1
+        },
+        "116": {
+          "149": 6,
+          "174": 1
+        },
+        "117": {
+          "148": 1,
+          "158": 1
+        },
+        "118": {
+          "147": 1,
+          "158": 1,
+          "174": 1
+        },
+        "119": {
+          "147": 1,
+          "157": 1
+        },
+        "120": {
+          "146": 1,
+          "174": 1
+        },
+        "121": {
+          "147": 1,
+          "148": 1,
+          "151": 1,
+          "153": 1
+        },
+        "122": {
+          "148": 1,
+          "155": 1,
+          "156": 1,
+          "158": 1
+        },
+        "123": {
+          "146": 3,
+          "147": 13,
+          "150": 1,
+          "160": 1,
+          "174": 1
+        },
+        "124": {
+          "152": 1,
+          "153": 1,
+          "154": 2,
+          "155": 1
+        },
+        "125": {
+          "174": 1
+        },
+        "126": {
+          "161": 1
+        },
+        "128": {
+          "174": 1
+        },
+        "129": {
+          "162": 1
+        },
+        "130": {
+          "174": 1
+        },
+        "131": {
+          "163": 1
+        },
+        "132": {
+          "174": 1
+        },
+        "134": {
+          "164": 1
+        },
+        "136": {
+          "164": 1
+        },
+        "138": {
+          "165": 1
+        },
+        "141": {
+          "166": 1
+        },
+        "143": {
+          "167": 1
+        },
+        "145": {
+          "168": 1
+        },
+        "147": {
+          "169": 1
+        },
+        "149": {
+          "170": 1
+        },
+        "152": {
+          "171": 1
+        },
+        "154": {
+          "171": 1
+        },
+        "156": {
+          "172": 1
+        },
+        "159": {
+          "172": 1
+        },
+        "160": {
+          "172": 1
+        },
+        "163": {
+          "172": 1
+        },
+        "165": {
+          "172": 1
+        },
+        "167": {
+          "172": 1
+        },
+        "170": {
+          "172": 1
+        },
+        "172": {
+          "172": 1
+        },
+        "175": {
+          "173": 1
+        },
+        "177": {
+          "173": 1
+        },
+        "179": {
+          "173": 1
+        },
+        "180": {
+          "173": 33
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 882,
+        "2": 15,
+        "3": 1,
+        "4": 104,
+        "5": 6,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 1,
+        "10": 79,
+        "11": 3,
+        "16": 8,
+        "19": 2,
+        "43": 2
+      },
+      "purchase": {
+        "ward_sentry": 1,
+        "magic_stick": 1,
+        "ward_dispenser": 3,
+        "tango": 1,
+        "blood_grenade": 1,
+        "branches": 2
+      },
+      "gold_reasons": {
+        "0": 600,
+        "5": 599,
+        "12": 210,
+        "13": 45,
+        "14": 62,
+        "17": 40
+      },
+      "xp_reasons": {
+        "1": 99,
+        "2": 547
+      },
+      "killed": {
+        "npc_dota_neutral_polar_furbolg_ursa_warrior": 1,
+        "npc_dota_hero_dawnbreaker": 1
+      },
+      "item_uses": {
+        "magic_stick": 1,
+        "ward_dispenser": 1,
+        "tango": 2,
+        "blood_grenade": 1
+      },
+      "ability_uses": {
+        "techies_suicide": 2,
+        "techies_reactive_tazer_stop": 1,
+        "techies_reactive_tazer": 1,
+        "ability_lamp_use": 1,
+        "techies_sticky_bomb": 1
+      },
+      "ability_targets": {
+        "techies_reactive_tazer": {
+          "npc_dota_hero_techies": 1
+        }
+      },
+      "damage_targets": {
+        "techies_suicide": {
+          "npc_dota_hero_dawnbreaker": 144,
+          "npc_dota_hero_techies": 266
+        },
+        "null": {
+          "npc_dota_hero_dawnbreaker": 443,
+          "npc_dota_hero_rubick": 407
+        },
+        "blood_grenade": {
+          "npc_dota_hero_dawnbreaker": 72,
+          "npc_dota_hero_techies": 75
+        },
+        "techies_reactive_tazer": {
+          "npc_dota_hero_dawnbreaker": 210
+        },
+        "techies_sticky_bomb": {
+          "npc_dota_hero_dawnbreaker": 60
+        }
+      },
+      "hero_hits": {
+        "null": 24,
+        "techies_suicide": 3,
+        "blood_grenade": 6,
+        "techies_reactive_tazer": 5,
+        "techies_sticky_bomb": 1
+      },
+      "damage": {
+        "npc_dota_neutral_polar_furbolg_champion": 200,
+        "npc_dota_neutral_polar_furbolg_ursa_warrior": 215,
+        "npc_dota_creep_badguys_melee": 183,
+        "npc_dota_creep_goodguys_melee": 44,
+        "npc_dota_hero_rubick": 407,
+        "npc_dota_hero_techies": 341,
+        "npc_dota_hero_dawnbreaker": 929,
+        "npc_dota_neutral_satyr_soulstealer": 84,
+        "npc_dota_creep_goodguys_ranged": 241
+      },
+      "damage_taken": {
+        "npc_dota_neutral_polar_furbolg_ursa_warrior": 81,
+        "npc_dota_creep_goodguys_melee": 14,
+        "npc_dota_hero_rubick": 354,
+        "npc_dota_hero_techies": 341,
+        "npc_dota_hero_dawnbreaker": 475
+      },
+      "damage_inflictor": {
+        "null": 850,
+        "techies_suicide": 144,
+        "blood_grenade": 72,
+        "techies_reactive_tazer": 210,
+        "techies_sticky_bomb": 60
+      },
+      "runes": {},
+      "killed_by": {},
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 212
+      },
+      "healing": {
+        "npc_dota_hero_techies": 1275
+      },
+      "damage_inflictor_received": {
+        "null": 244,
+        "dawnbreaker_converge": 79,
+        "dawnbreaker_celestial_hammer": 116,
+        "dawnbreaker_fire_wreath": 221,
+        "rubick_fade_bolt": 169
+      },
+      "randomed": false,
+      "pred_vict": false,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 807024024,
+      "party_id": 4,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 1,
+      "team_slot": 1,
+      "hero_id": 105,
+      "hero_variant": 0,
+      "item_0": 0,
+      "item_1": 34,
+      "item_2": 16,
+      "item_3": 218,
+      "item_4": 44,
+      "item_5": 16,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 1,
+      "deaths": 0,
+      "assists": 0,
+      "leaver_status": 1,
+      "last_hits": 1,
+      "denies": 0,
+      "gold_per_min": 374,
+      "xp_per_min": 233,
+      "level": 3,
+      "net_worth": 531,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 1336,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1,
+      "gold_spent": 640,
+      "ability_upgrades_arr": [
+        5601,
+        886,
+        879
+      ],
+      "personaname": "Меня бустят",
+      "name": null,
+      "last_login": null,
+      "rank_tier": 80,
+      "computed_mmr": 5043.969,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": false,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 1309,
+      "total_xp": 815,
+      "kills_per_min": 0.2857142857142857,
+      "kda": 1,
+      "abandons": 0,
+      "neutral_kills": 1,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 0,
+      "hero_kills": 1,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 3,
+      "lane_role": 1,
+      "is_roaming": false,
+      "purchase_time": {
+        "blood_grenade": -89,
+        "magic_stick": -89,
+        "branches": -178,
+        "tango": -89,
+        "ward_sentry": 2
+      },
+      "first_purchase_time": {
+        "blood_grenade": -89,
+        "magic_stick": -89,
+        "branches": -89,
+        "tango": -89,
+        "ward_sentry": 2
+      },
+      "item_win": {
+        "blood_grenade": 0,
+        "magic_stick": 0,
+        "branches": 0,
+        "tango": 0,
+        "ward_sentry": 0
+      },
+      "item_usage": {
+        "blood_grenade": 1,
+        "magic_stick": 1,
+        "branches": 1,
+        "tango": 1,
+        "ward_sentry": 1
+      },
+      "purchase_ward_sentry": 1,
+      "actions_per_min": 222,
+      "life_state_dead": 0,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 374,
+          "pct": 0.44581005586592176
+        },
+        "xp_per_min": {
+          "raw": 233,
+          "pct": 0.017877094972067038
+        },
+        "kills_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.8692737430167597
+        },
+        "deaths_per_min": {
+          "raw": 0,
+          "pct": 0.9966480446927374
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.00558659217877095
+        },
+        "last_hits_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.0033519553072625698
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.31508379888268156
+        },
+        "hero_damage_per_min": {
+          "raw": 381.71428571428567,
+          "pct": 0.08379888268156424
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.7843575418994413
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.15307262569832403
+        }
+      }
+    },
+    {
+      "player_slot": 130,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 0,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 0,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_dazzle",
+        "key": "npc_dota_hero_windrunner",
+        "value": 48,
+        "slot": 7,
+        "player_slot": 130,
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        127,
+        215,
+        302
+      ],
+      "lh_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "xp_t": [
+        0,
+        90,
+        201,
+        250
+      ],
+      "networth_t": [
+        600,
+        661,
+        533,
+        532
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        226,
+        1123,
+        1241,
+        1241
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "blood_grenade",
+          "time": -85
+        },
+        {
+          "key": "mantle",
+          "time": -84
+        },
+        {
+          "key": "mantle",
+          "time": -84
+        },
+        {
+          "key": "branches",
+          "time": -83
+        },
+        {
+          "key": "branches",
+          "time": -83
+        },
+        {
+          "key": "tango",
+          "time": -82
+        },
+        {
+          "key": "ward_sentry",
+          "time": -81
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [
+        {
+          "gold_fed": 200,
+          "time": 57,
+          "gold_lost": 16,
+          "key": "npc_dota_hero_rubick",
+          "time_dead": 12
+        }
+      ],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [],
+      "connection_log": [
+        {
+          "time": 86,
+          "type": "connection_log",
+          "slot": 7,
+          "player_slot": 130,
+          "event": "disconnect"
+        }
+      ],
+      "lane_pos": {
+        "73": {
+          "164": 5
+        },
+        "74": {
+          "165": 2
+        },
+        "75": {
+          "166": 1
+        },
+        "76": {
+          "166": 2
+        },
+        "77": {
+          "167": 1
+        },
+        "78": {
+          "151": 2,
+          "167": 1,
+          "168": 1
+        },
+        "79": {
+          "152": 1,
+          "153": 1,
+          "154": 1,
+          "168": 1
+        },
+        "80": {
+          "155": 1,
+          "156": 2,
+          "157": 5,
+          "169": 1
+        },
+        "81": {
+          "157": 2,
+          "158": 1,
+          "160": 1,
+          "162": 13,
+          "169": 1
+        },
+        "82": {
+          "158": 1,
+          "159": 1,
+          "170": 2
+        },
+        "83": {
+          "160": 1,
+          "170": 1
+        },
+        "84": {
+          "161": 2,
+          "171": 1
+        },
+        "85": {
+          "170": 1
+        },
+        "86": {
+          "160": 1,
+          "172": 1
+        },
+        "88": {
+          "161": 1
+        },
+        "89": {
+          "163": 1,
+          "164": 2,
+          "172": 1
+        },
+        "90": {
+          "164": 1
+        },
+        "91": {
+          "165": 1,
+          "173": 1
+        },
+        "93": {
+          "167": 1,
+          "173": 1
+        },
+        "95": {
+          "169": 1,
+          "173": 1
+        },
+        "96": {
+          "170": 1
+        },
+        "98": {
+          "172": 1,
+          "173": 1
+        },
+        "100": {
+          "173": 1,
+          "174": 1
+        },
+        "103": {
+          "173": 1,
+          "174": 1
+        },
+        "105": {
+          "172": 1,
+          "174": 1
+        },
+        "106": {
+          "170": 1
+        },
+        "107": {
+          "161": 1,
+          "164": 1,
+          "166": 1,
+          "168": 1,
+          "174": 1
+        },
+        "108": {
+          "159": 1
+        },
+        "110": {
+          "158": 1,
+          "174": 1
+        },
+        "112": {
+          "156": 1,
+          "174": 1
+        },
+        "113": {
+          "155": 1
+        },
+        "114": {
+          "143": 1,
+          "145": 1,
+          "148": 1,
+          "150": 1,
+          "152": 1
+        },
+        "115": {
+          "141": 1,
+          "174": 1
+        },
+        "116": {
+          "136": 1,
+          "139": 1
+        },
+        "117": {
+          "136": 1,
+          "174": 1
+        },
+        "119": {
+          "137": 1,
+          "174": 1
+        },
+        "121": {
+          "138": 1
+        },
+        "122": {
+          "136": 1,
+          "174": 1
+        },
+        "124": {
+          "135": 1,
+          "137": 1,
+          "138": 1,
+          "174": 1
+        },
+        "125": {
+          "137": 1,
+          "138": 1
+        },
+        "126": {
+          "133": 1,
+          "174": 1
+        },
+        "127": {
+          "136": 10
+        },
+        "128": {
+          "132": 1,
+          "136": 1
+        },
+        "129": {
+          "131": 1,
+          "132": 4,
+          "135": 2,
+          "136": 1,
+          "174": 1
+        },
+        "130": {
+          "132": 1,
+          "134": 1
+        },
+        "131": {
+          "134": 1,
+          "135": 1,
+          "138": 1,
+          "140": 23,
+          "174": 1
+        },
+        "132": {
+          "140": 1
+        },
+        "134": {
+          "140": 1,
+          "174": 1
+        },
+        "136": {
+          "174": 1
+        },
+        "137": {
+          "140": 1
+        },
+        "138": {
+          "174": 1
+        },
+        "139": {
+          "141": 1
+        },
+        "141": {
+          "142": 1,
+          "174": 1
+        },
+        "143": {
+          "143": 1,
+          "174": 1
+        },
+        "145": {
+          "144": 1,
+          "174": 1
+        },
+        "147": {
+          "146": 1
+        },
+        "148": {
+          "174": 1
+        },
+        "149": {
+          "147": 1
+        },
+        "150": {
+          "174": 1
+        },
+        "151": {
+          "148": 1
+        },
+        "152": {
+          "150": 1,
+          "174": 1
+        },
+        "154": {
+          "152": 1
+        },
+        "155": {
+          "154": 1,
+          "174": 1
+        },
+        "157": {
+          "156": 1,
+          "174": 1
+        },
+        "158": {
+          "158": 1
+        },
+        "159": {
+          "160": 1,
+          "174": 1
+        },
+        "161": {
+          "162": 1,
+          "174": 1
+        },
+        "162": {
+          "164": 1
+        },
+        "164": {
+          "165": 1,
+          "174": 1
+        },
+        "166": {
+          "167": 1,
+          "174": 1
+        },
+        "168": {
+          "168": 1,
+          "174": 1
+        },
+        "170": {
+          "170": 1
+        },
+        "171": {
+          "174": 1
+        },
+        "172": {
+          "171": 1
+        },
+        "173": {
+          "174": 1
+        },
+        "174": {
+          "172": 1
+        },
+        "176": {
+          "173": 1,
+          "174": 1
+        },
+        "178": {
+          "174": 4,
+          "176": 1
+        },
+        "179": {
+          "174": 9,
+          "177": 1
+        },
+        "180": {
+          "177": 77
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 288,
+        "3": 10,
+        "4": 66,
+        "5": 2,
+        "6": 6,
+        "10": 8,
+        "11": 1,
+        "16": 7,
+        "19": 1,
+        "33": 8
+      },
+      "pings": 11,
+      "purchase": {
+        "ward_sentry": 1,
+        "tango": 1,
+        "mantle": 2,
+        "blood_grenade": 1,
+        "branches": 2
+      },
+      "gold_reasons": {
+        "0": 600,
+        "1": -16,
+        "17": 40
+      },
+      "xp_reasons": {
+        "2": 103
+      },
+      "killed": {},
+      "item_uses": {
+        "tpscroll": 1,
+        "blood_grenade": 1
+      },
+      "ability_uses": {
+        "dazzle_poison_touch": 2
+      },
+      "ability_targets": {
+        "dazzle_poison_touch": {
+          "npc_dota_hero_dawnbreaker": 1,
+          "npc_dota_hero_rubick": 1
+        }
+      },
+      "damage_targets": {
+        "null": {
+          "npc_dota_hero_dawnbreaker": 286,
+          "npc_dota_hero_windrunner": 274,
+          "npc_dota_hero_rubick": 290,
+          "npc_dota_hero_batrider": 48
+        },
+        "blood_grenade": {
+          "npc_dota_hero_dawnbreaker": 92,
+          "npc_dota_hero_dazzle": 75
+        },
+        "dazzle_poison_touch": {
+          "npc_dota_hero_dawnbreaker": 174,
+          "npc_dota_hero_rubick": 77
+        }
+      },
+      "hero_hits": {
+        "null": 22,
+        "blood_grenade": 7,
+        "dazzle_poison_touch": 20
+      },
+      "damage": {
+        "npc_dota_hero_rubick": 367,
+        "npc_dota_creep_goodguys_melee": 63,
+        "npc_dota_hero_dazzle": 75,
+        "npc_dota_hero_dawnbreaker": 552,
+        "npc_dota_hero_windrunner": 274,
+        "npc_dota_creep_goodguys_ranged": 50,
+        "npc_dota_hero_batrider": 48
+      },
+      "damage_taken": {
+        "npc_dota_creep_goodguys_melee": 25,
+        "npc_dota_hero_rubick": 542,
+        "npc_dota_hero_dawnbreaker": 146,
+        "npc_dota_hero_dazzle": 75,
+        "npc_dota_hero_windrunner": 50
+      },
+      "damage_inflictor": {
+        "null": 898,
+        "blood_grenade": 92,
+        "dazzle_poison_touch": 251
+      },
+      "runes": {},
+      "killed_by": {
+        "npc_dota_hero_rubick": 1
+      },
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 200,
+        "1": 3,
+        "2": 9
+      },
+      "healing": {
+        "npc_dota_hero_dazzle": 232
+      },
+      "damage_inflictor_received": {
+        "dawnbreaker_converge": 16,
+        "null": 534,
+        "dawnbreaker_celestial_hammer": 72,
+        "rubick_fade_bolt": 116
+      },
+      "randomed": false,
+      "pred_vict": true,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 918641739,
+      "party_id": 5,
+      "permanent_buffs": [],
+      "party_size": 1,
+      "team_number": 1,
+      "team_slot": 2,
+      "hero_id": 50,
+      "hero_variant": 0,
+      "item_0": 0,
+      "item_1": 15,
+      "item_2": 15,
+      "item_3": 16,
+      "item_4": 43,
+      "item_5": 44,
+      "backpack_0": 16,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 1,
+      "assists": 0,
+      "leaver_status": 3,
+      "last_hits": 0,
+      "denies": 0,
+      "gold_per_min": 98,
+      "xp_per_min": 78,
+      "level": 2,
+      "net_worth": 531,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 1241,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1,
+      "gold_spent": 580,
+      "ability_upgrades_arr": [
+        5233
+      ],
+      "personaname": "серик",
+      "name": null,
+      "last_login": "2024-07-02T06:52:34.088Z",
+      "rank_tier": 80,
+      "computed_mmr": 4367.6606,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": false,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 343,
+      "total_xp": 273,
+      "kills_per_min": 0,
+      "kda": 0,
+      "abandons": 1,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 0,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 2,
+      "lane_role": 2,
+      "is_roaming": false,
+      "purchase_time": {
+        "blood_grenade": -85,
+        "mantle": -168,
+        "branches": -166,
+        "tango": -82,
+        "ward_sentry": -81
+      },
+      "first_purchase_time": {
+        "blood_grenade": -85,
+        "mantle": -84,
+        "branches": -83,
+        "tango": -82,
+        "ward_sentry": -81
+      },
+      "item_win": {
+        "blood_grenade": 0,
+        "mantle": 0,
+        "branches": 0,
+        "tango": 0,
+        "ward_sentry": 0
+      },
+      "item_usage": {
+        "blood_grenade": 1,
+        "mantle": 1,
+        "branches": 1,
+        "tango": 1,
+        "ward_sentry": 1
+      },
+      "purchase_ward_sentry": 1,
+      "actions_per_min": 79,
+      "life_state_dead": 12,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 98,
+          "pct": 0
+        },
+        "xp_per_min": {
+          "raw": 78,
+          "pct": 0
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.07369758576874205
+        },
+        "deaths_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.2439644218551461
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.010165184243964422
+        },
+        "last_hits_per_min": {
+          "raw": 0,
+          "pct": 0.0012706480304955528
+        },
+        "denies_per_min": {
+          "raw": 0,
+          "pct": 0.1639135959339263
+        },
+        "hero_damage_per_min": {
+          "raw": 354.5714285714286,
+          "pct": 0.7420584498094028
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.025412960609911054
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.17916137229987295
+        }
+      }
+    },
+    {
+      "player_slot": 131,
+      "obs_placed": 0,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 1,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 0,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 156,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_abaddon",
+        "key": "npc_dota_hero_sven",
+        "value": 109,
+        "slot": 8,
+        "player_slot": 131,
+        "inflictor": "abaddon_aphotic_shield",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        173,
+        365,
+        558
+      ],
+      "lh_t": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "xp_t": [
+        0,
+        202,
+        476,
+        863
+      ],
+      "networth_t": [
+        600,
+        754,
+        916,
+        1049
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        174,
+        384,
+        988
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [],
+      "sen_log": [],
+      "obs_left_log": [],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "magic_stick",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "enchanted_mango",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "circlet",
+          "time": -89
+        },
+        {
+          "key": "branches",
+          "time": -89
+        },
+        {
+          "key": "tango",
+          "time": 24
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [
+        {
+          "gold_fed": 343,
+          "time": 55,
+          "gold_lost": 19,
+          "key": "npc_dota_hero_sven",
+          "time_dead": 13
+        }
+      ],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [
+        {
+          "key": "5",
+          "time": 0
+        }
+      ],
+      "connection_log": [],
+      "lane_pos": {
+        "134": {
+          "128": 2
+        },
+        "135": {
+          "127": 1
+        },
+        "136": {
+          "127": 1
+        },
+        "137": {
+          "119": 8,
+          "120": 1,
+          "122": 1,
+          "124": 1,
+          "126": 1,
+          "127": 1,
+          "130": 1,
+          "131": 1
+        },
+        "138": {
+          "126": 1,
+          "128": 3,
+          "131": 1
+        },
+        "139": {
+          "119": 1,
+          "128": 17,
+          "129": 5,
+          "130": 2,
+          "132": 1
+        },
+        "140": {
+          "127": 1,
+          "129": 1,
+          "134": 1
+        },
+        "141": {
+          "117": 1,
+          "125": 13,
+          "127": 2,
+          "129": 2
+        },
+        "142": {
+          "136": 1
+        },
+        "143": {
+          "116": 1
+        },
+        "144": {
+          "138": 1
+        },
+        "145": {
+          "140": 1
+        },
+        "146": {
+          "115": 1
+        },
+        "147": {
+          "142": 1
+        },
+        "148": {
+          "114": 1
+        },
+        "149": {
+          "144": 1
+        },
+        "150": {
+          "113": 1
+        },
+        "151": {
+          "145": 1
+        },
+        "153": {
+          "112": 1,
+          "147": 1
+        },
+        "154": {
+          "149": 1
+        },
+        "155": {
+          "111": 1
+        },
+        "156": {
+          "151": 1
+        },
+        "157": {
+          "110": 1
+        },
+        "158": {
+          "152": 1
+        },
+        "160": {
+          "109": 1,
+          "154": 1
+        },
+        "162": {
+          "108": 1,
+          "156": 1
+        },
+        "163": {
+          "158": 1
+        },
+        "164": {
+          "108": 1
+        },
+        "165": {
+          "159": 1
+        },
+        "166": {
+          "81": 1
+        },
+        "167": {
+          "107": 1,
+          "160": 1
+        },
+        "168": {
+          "82": 1
+        },
+        "169": {
+          "82": 1,
+          "106": 1,
+          "161": 1
+        },
+        "170": {
+          "80": 1
+        },
+        "171": {
+          "80": 1,
+          "83": 1,
+          "163": 1
+        },
+        "172": {
+          "106": 1
+        },
+        "173": {
+          "79": 1,
+          "80": 1,
+          "84": 1,
+          "86": 1,
+          "87": 1,
+          "113": 1,
+          "164": 1
+        },
+        "174": {
+          "86": 4,
+          "87": 2,
+          "90": 3,
+          "96": 1,
+          "102": 13,
+          "107": 1
+        },
+        "175": {
+          "80": 1,
+          "82": 1,
+          "83": 1,
+          "86": 1,
+          "87": 1,
+          "88": 1,
+          "89": 1,
+          "90": 5,
+          "91": 9,
+          "92": 2,
+          "93": 2,
+          "94": 2,
+          "96": 1,
+          "100": 1,
+          "101": 1,
+          "111": 1,
+          "113": 1,
+          "166": 1
+        },
+        "176": {
+          "89": 1,
+          "90": 2,
+          "91": 4,
+          "92": 1,
+          "93": 2,
+          "94": 1,
+          "95": 2,
+          "96": 2,
+          "97": 1,
+          "98": 2,
+          "100": 2,
+          "101": 2,
+          "104": 1,
+          "105": 1,
+          "108": 2,
+          "109": 1,
+          "110": 1,
+          "116": 1,
+          "118": 1,
+          "121": 1,
+          "123": 1,
+          "126": 1,
+          "128": 1,
+          "169": 1,
+          "171": 1,
+          "173": 1
+        },
+        "177": {
+          "87": 1,
+          "92": 2,
+          "93": 1,
+          "94": 1,
+          "95": 1,
+          "96": 4,
+          "97": 3,
+          "98": 3,
+          "99": 3,
+          "101": 2,
+          "102": 2,
+          "103": 1,
+          "105": 1,
+          "112": 1,
+          "131": 1,
+          "133": 1,
+          "136": 1
+        },
+        "178": {
+          "90": 1,
+          "91": 1,
+          "93": 1,
+          "95": 1,
+          "96": 1,
+          "100": 1,
+          "101": 1,
+          "102": 1,
+          "103": 1,
+          "104": 2,
+          "105": 2,
+          "106": 3,
+          "107": 3,
+          "108": 2,
+          "138": 1,
+          "141": 1,
+          "143": 1,
+          "146": 1,
+          "153": 1,
+          "156": 1,
+          "161": 1,
+          "163": 1,
+          "166": 1,
+          "168": 1,
+          "171": 1,
+          "174": 4
+        },
+        "179": {
+          "89": 1,
+          "105": 3,
+          "106": 1,
+          "107": 3,
+          "108": 3,
+          "109": 1,
+          "111": 1,
+          "148": 1,
+          "151": 1,
+          "158": 1
+        },
+        "180": {
+          "109": 2,
+          "173": 1
+        },
+        "181": {
+          "109": 2,
+          "174": 1
+        },
+        "182": {
+          "109": 1,
+          "175": 5
+        }
+      },
+      "obs": {},
+      "sen": {},
+      "actions": {
+        "1": 1227,
+        "2": 3,
+        "3": 2,
+        "4": 176,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 2,
+        "10": 49,
+        "11": 3,
+        "15": 1,
+        "16": 10,
+        "17": 4,
+        "19": 16,
+        "33": 49
+      },
+      "purchase": {
+        "magic_stick": 1,
+        "enchanted_mango": 1,
+        "tango": 1,
+        "branches": 3,
+        "circlet": 1
+      },
+      "gold_reasons": {
+        "0": 600,
+        "1": -19,
+        "5": 255,
+        "13": 180,
+        "17": 40
+      },
+      "xp_reasons": {
+        "2": 716
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 1,
+        "npc_dota_creep_goodguys_melee": 1,
+        "npc_dota_creep_goodguys_ranged": 3
+      },
+      "item_uses": {
+        "tpscroll": 1,
+        "magic_stick": 2,
+        "tango": 3
+      },
+      "ability_uses": {
+        "abaddon_aphotic_shield": 4
+      },
+      "ability_targets": {
+        "abaddon_aphotic_shield": {
+          "npc_dota_hero_abaddon": 4
+        }
+      },
+      "damage_targets": {
+        "null": {
+          "npc_dota_hero_sven": 325
+        },
+        "abaddon_aphotic_shield": {
+          "npc_dota_hero_windrunner": 282,
+          "npc_dota_hero_sven": 196
+        },
+        "abaddon_frostmourne": {
+          "npc_dota_hero_sven": 185
+        }
+      },
+      "hero_hits": {
+        "null": 8,
+        "abaddon_aphotic_shield": 5,
+        "abaddon_frostmourne": 37
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 123,
+        "npc_dota_creep_goodguys_melee": 913,
+        "npc_dota_hero_windrunner": 282,
+        "npc_dota_hero_sven": 706,
+        "npc_dota_creep_goodguys_ranged": 218
+      },
+      "damage_taken": {
+        "npc_dota_creep_goodguys_melee": 121,
+        "npc_dota_hero_windrunner": 1131,
+        "npc_dota_hero_sven": 968
+      },
+      "damage_inflictor": {
+        "null": 325,
+        "abaddon_aphotic_shield": 478,
+        "abaddon_frostmourne": 185
+      },
+      "runes": {
+        "5": 1
+      },
+      "killed_by": {
+        "npc_dota_hero_sven": 1
+      },
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 199,
+        "1": 3,
+        "2": 10
+      },
+      "healing": {
+        "npc_dota_hero_abaddon": 1497
+      },
+      "damage_inflictor_received": {
+        "null": 1760,
+        "windrunner_powershot": 123,
+        "sven_great_cleave": 42,
+        "blood_grenade": 58,
+        "sven_storm_bolt": 116
+      },
+      "randomed": false,
+      "pred_vict": true,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 488639751,
+      "party_id": 6,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 1,
+      "team_slot": 3,
+      "hero_id": 102,
+      "hero_variant": 0,
+      "item_0": 34,
+      "item_1": 216,
+      "item_2": 16,
+      "item_3": 16,
+      "item_4": 16,
+      "item_5": 20,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 1,
+      "assists": 0,
+      "leaver_status": 1,
+      "last_hits": 4,
+      "denies": 1,
+      "gold_per_min": 232,
+      "xp_per_min": 252,
+      "level": 3,
+      "net_worth": 586,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 988,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1,
+      "gold_spent": 1020,
+      "ability_upgrades_arr": [
+        5586,
+        5587,
+        5586
+      ],
+      "personaname": "déprimé",
+      "name": null,
+      "last_login": "2023-01-03T14:49:29.789Z",
+      "rank_tier": 80,
+      "computed_mmr": 4164.6294,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": false,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 812,
+      "total_xp": 882,
+      "kills_per_min": 0,
+      "kda": 0,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 5,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 0,
+      "sentry_uses": 0,
+      "lane": 1,
+      "lane_role": 3,
+      "is_roaming": false,
+      "purchase_time": {
+        "magic_stick": -89,
+        "branches": -267,
+        "enchanted_mango": -89,
+        "circlet": -89,
+        "tango": 24
+      },
+      "first_purchase_time": {
+        "magic_stick": -89,
+        "branches": -89,
+        "enchanted_mango": -89,
+        "circlet": -89,
+        "tango": 24
+      },
+      "item_win": {
+        "magic_stick": 0,
+        "branches": 0,
+        "enchanted_mango": 0,
+        "circlet": 0,
+        "tango": 0
+      },
+      "item_usage": {
+        "magic_stick": 1,
+        "branches": 1,
+        "enchanted_mango": 1,
+        "circlet": 1,
+        "tango": 1
+      },
+      "actions_per_min": 312,
+      "life_state_dead": 13,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 232,
+          "pct": 0.0397456279809221
+        },
+        "xp_per_min": {
+          "raw": 252,
+          "pct": 0.009538950715421303
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.04054054054054054
+        },
+        "deaths_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.11685214626391094
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.006359300476947536
+        },
+        "last_hits_per_min": {
+          "raw": 1.142857142857143,
+          "pct": 0.09777424483306836
+        },
+        "denies_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.8028616852146264
+        },
+        "hero_damage_per_min": {
+          "raw": 282.2857142857143,
+          "pct": 0.15818759936406995
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.05961844197138315
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.10969793322734499
+        }
+      }
+    },
+    {
+      "player_slot": 132,
+      "obs_placed": 1,
+      "sen_placed": 0,
+      "creeps_stacked": 0,
+      "camps_stacked": 0,
+      "rune_pickups": 1,
+      "firstblood_claimed": 0,
+      "teamfight_participation": 0,
+      "towers_killed": 0,
+      "roshans_killed": 0,
+      "observers_placed": 1,
+      "stuns": 0,
+      "max_hero_hit": {
+        "time": 146,
+        "type": "max_hero_hit",
+        "unit": "npc_dota_hero_mirana",
+        "key": "npc_dota_hero_batrider",
+        "value": 107,
+        "slot": 9,
+        "player_slot": 132,
+        "inflictor": "mirana_starfall",
+        "max": true
+      },
+      "times": [
+        0,
+        60,
+        120,
+        180
+      ],
+      "gold_t": [
+        0,
+        282,
+        500,
+        646
+      ],
+      "lh_t": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "dn_t": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "xp_t": [
+        0,
+        344,
+        634,
+        1109
+      ],
+      "networth_t": [
+        600,
+        797,
+        995,
+        967
+      ],
+      "camps_stacked_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tower_damage_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hero_damage_t": [
+        0,
+        398,
+        895,
+        1759
+      ],
+      "hero_healing_t": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_log": [
+        {
+          "time": -47,
+          "type": "obs_log",
+          "key": "[130,128]",
+          "slot": 9,
+          "player_slot": 132,
+          "x": 130.4,
+          "y": 128.1,
+          "z": 129,
+          "entityleft": false,
+          "ehandle": 4326021
+        }
+      ],
+      "sen_log": [],
+      "obs_left_log": [
+        {
+          "time": 4,
+          "type": "obs_left_log",
+          "key": "[130,128]",
+          "slot": 9,
+          "player_slot": 132,
+          "attackername": "npc_dota_hero_sven",
+          "x": 130.4,
+          "y": 128.1,
+          "z": 129,
+          "entityleft": true,
+          "ehandle": 4326021
+        }
+      ],
+      "sen_left_log": [],
+      "purchase_log": [
+        {
+          "key": "tango",
+          "time": -83
+        },
+        {
+          "key": "branches",
+          "time": -82
+        },
+        {
+          "key": "branches",
+          "time": -82
+        },
+        {
+          "key": "branches",
+          "time": -82
+        },
+        {
+          "key": "branches",
+          "time": -81
+        },
+        {
+          "key": "faerie_fire",
+          "time": -80
+        },
+        {
+          "key": "ward_observer",
+          "time": -80
+        },
+        {
+          "key": "magic_stick",
+          "time": 22
+        }
+      ],
+      "kills_log": [],
+      "deaths_log": [
+        {
+          "gold_fed": 200,
+          "time": 70,
+          "gold_lost": 20,
+          "key": "npc_dota_hero_batrider",
+          "time_dead": 15
+        },
+        {
+          "gold_fed": 209,
+          "time": 174,
+          "gold_lost": 24,
+          "key": "npc_dota_hero_batrider",
+          "time_dead": 18
+        }
+      ],
+      "assists_log": [],
+      "buyback_log": [],
+      "runes_log": [
+        {
+          "key": "7",
+          "time": 141
+        }
+      ],
+      "connection_log": [],
+      "lane_pos": {
+        "118": {
+          "126": 2
+        },
+        "119": {
+          "126": 1
+        },
+        "120": {
+          "125": 3,
+          "126": 2
+        },
+        "121": {
+          "125": 1
+        },
+        "122": {
+          "125": 4,
+          "126": 1
+        },
+        "123": {
+          "125": 1,
+          "126": 2,
+          "127": 1
+        },
+        "124": {
+          "125": 1,
+          "126": 1,
+          "128": 2
+        },
+        "125": {
+          "125": 1,
+          "128": 1
+        },
+        "126": {
+          "127": 1
+        },
+        "127": {
+          "126": 1,
+          "128": 1,
+          "129": 2,
+          "130": 2,
+          "131": 1
+        },
+        "128": {
+          "127": 1,
+          "128": 2,
+          "129": 21,
+          "130": 2,
+          "132": 1
+        },
+        "129": {
+          "128": 1,
+          "129": 6,
+          "130": 17,
+          "131": 2,
+          "132": 2,
+          "136": 3,
+          "137": 1
+        },
+        "130": {
+          "128": 2,
+          "129": 1,
+          "130": 7,
+          "131": 2,
+          "132": 2
+        },
+        "131": {
+          "128": 2,
+          "129": 2,
+          "130": 3,
+          "131": 3,
+          "132": 3,
+          "133": 1,
+          "135": 2
+        },
+        "132": {
+          "129": 2,
+          "130": 3,
+          "131": 1,
+          "133": 2
+        },
+        "133": {
+          "128": 1,
+          "130": 2,
+          "131": 5,
+          "132": 2,
+          "133": 4
+        },
+        "134": {
+          "127": 1,
+          "129": 1,
+          "130": 4,
+          "131": 4,
+          "132": 2
+        },
+        "135": {
+          "127": 1,
+          "131": 1,
+          "132": 1
+        },
+        "136": {
+          "127": 1,
+          "131": 1,
+          "133": 2
+        },
+        "137": {
+          "120": 1,
+          "122": 2,
+          "124": 3,
+          "126": 1,
+          "128": 1,
+          "129": 1,
+          "130": 2,
+          "134": 1
+        },
+        "138": {
+          "119": 1,
+          "121": 1,
+          "127": 2,
+          "128": 1,
+          "129": 1,
+          "130": 39,
+          "131": 1,
+          "135": 1
+        },
+        "139": {
+          "131": 1,
+          "132": 1,
+          "133": 1
+        },
+        "140": {
+          "134": 1,
+          "135": 1,
+          "136": 1
+        },
+        "141": {
+          "136": 1,
+          "137": 1
+        },
+        "142": {
+          "137": 1
+        },
+        "143": {
+          "137": 1,
+          "138": 1,
+          "139": 1
+        },
+        "144": {
+          "139": 1,
+          "140": 1
+        },
+        "145": {
+          "140": 1
+        },
+        "146": {
+          "140": 1,
+          "141": 1
+        },
+        "147": {
+          "141": 1,
+          "142": 2
+        },
+        "148": {
+          "143": 1
+        },
+        "149": {
+          "143": 1,
+          "144": 1
+        },
+        "150": {
+          "144": 1,
+          "145": 3
+        },
+        "152": {
+          "147": 1
+        },
+        "153": {
+          "149": 1
+        },
+        "154": {
+          "151": 1
+        },
+        "155": {
+          "152": 1
+        },
+        "157": {
+          "154": 1
+        },
+        "158": {
+          "156": 1
+        },
+        "160": {
+          "158": 1
+        },
+        "161": {
+          "159": 1
+        },
+        "163": {
+          "160": 1
+        },
+        "164": {
+          "162": 1
+        },
+        "165": {
+          "164": 1
+        },
+        "166": {
+          "166": 1
+        },
+        "167": {
+          "168": 1
+        },
+        "169": {
+          "169": 1
+        },
+        "170": {
+          "170": 1
+        },
+        "172": {
+          "172": 1
+        },
+        "174": {
+          "173": 1
+        },
+        "176": {
+          "174": 1
+        },
+        "177": {
+          "176": 35
+        }
+      },
+      "obs": {
+        "130": {
+          "128": 1
+        }
+      },
+      "sen": {},
+      "actions": {
+        "1": 819,
+        "4": 181,
+        "5": 5,
+        "6": 1,
+        "7": 2,
+        "8": 13,
+        "10": 20,
+        "11": 3,
+        "15": 11,
+        "16": 7,
+        "19": 4,
+        "33": 20
+      },
+      "purchase": {
+        "ward_observer": 1,
+        "magic_stick": 1,
+        "tango": 1,
+        "faerie_fire": 1,
+        "branches": 4
+      },
+      "gold_reasons": {
+        "0": 600,
+        "1": -44,
+        "5": 45,
+        "13": 268,
+        "17": 40
+      },
+      "xp_reasons": {
+        "2": 962
+      },
+      "killed": {
+        "npc_dota_creep_badguys_melee": 1,
+        "npc_dota_creep_goodguys_melee": 6,
+        "npc_dota_creep_goodguys_ranged": 1
+      },
+      "item_uses": {
+        "tpscroll": 1,
+        "ward_observer": 1,
+        "magic_stick": 2,
+        "tango": 2,
+        "faerie_fire": 1,
+        "branches": 2
+      },
+      "ability_uses": {
+        "mirana_leap": 4,
+        "mirana_starfall": 5
+      },
+      "ability_targets": {},
+      "damage_targets": {
+        "null": {
+          "npc_dota_hero_batrider": 1049
+        },
+        "mirana_celestial_quiver": {
+          "npc_dota_hero_batrider": 76
+        },
+        "mirana_starfall": {
+          "npc_dota_hero_batrider": 634
+        }
+      },
+      "hero_hits": {
+        "null": 22,
+        "mirana_celestial_quiver": 9,
+        "mirana_starfall": 9
+      },
+      "damage": {
+        "npc_dota_creep_badguys_melee": 66,
+        "npc_dota_creep_goodguys_melee": 925,
+        "npc_dota_creep_badguys_ranged": 59,
+        "npc_dota_creep_goodguys_ranged": 134,
+        "npc_dota_hero_batrider": 1759
+      },
+      "damage_taken": {
+        "npc_dota_creep_goodguys_melee": 101,
+        "npc_dota_creep_goodguys_ranged": 86,
+        "npc_dota_hero_batrider": 2373
+      },
+      "damage_inflictor": {
+        "null": 1049,
+        "mirana_celestial_quiver": 76,
+        "mirana_starfall": 634
+      },
+      "runes": {
+        "7": 1
+      },
+      "killed_by": {
+        "npc_dota_hero_batrider": 2
+      },
+      "kill_streaks": {},
+      "multi_kills": {},
+      "life_state": {
+        "0": 179,
+        "1": 4,
+        "2": 29
+      },
+      "healing": {
+        "npc_dota_hero_mirana": 1116
+      },
+      "damage_inflictor_received": {
+        "null": 752,
+        "batrider_sticky_napalm": 1008,
+        "blood_grenade": 47,
+        "batrider_sticky_napalm_application_damage": 186,
+        "batrider_smoldering_resin": 293,
+        "batrider_flamebreak": 87
+      },
+      "randomed": false,
+      "pred_vict": true,
+      "neutral_tokens_log": [],
+      "neutral_item_history": [],
+      "account_id": 360087833,
+      "party_id": 6,
+      "permanent_buffs": [],
+      "party_size": 2,
+      "team_number": 1,
+      "team_slot": 4,
+      "hero_id": 9,
+      "hero_variant": 0,
+      "item_0": 16,
+      "item_1": 34,
+      "item_2": 0,
+      "item_3": 0,
+      "item_4": 16,
+      "item_5": 44,
+      "backpack_0": 0,
+      "backpack_1": 0,
+      "backpack_2": 0,
+      "item_neutral": 0,
+      "item_neutral2": 0,
+      "kills": 0,
+      "deaths": 2,
+      "assists": 0,
+      "leaver_status": 1,
+      "last_hits": 7,
+      "denies": 1,
+      "gold_per_min": 196,
+      "xp_per_min": 322,
+      "level": 3,
+      "net_worth": 341,
+      "aghanims_scepter": 0,
+      "aghanims_shard": 0,
+      "moonshard": 0,
+      "hero_damage": 1759,
+      "tower_damage": 0,
+      "hero_healing": 0,
+      "gold": 1,
+      "gold_spent": 575,
+      "ability_upgrades_arr": [
+        5051,
+        5050,
+        5051
+      ],
+      "personaname": "Shōnen",
+      "name": null,
+      "last_login": "2026-06-29T00:00:34.146Z",
+      "rank_tier": 80,
+      "computed_mmr": 4358.3813,
+      "is_subscriber": false,
+      "radiant_win": true,
+      "start_time": 1797738477,
+      "duration": 210,
+      "cluster": 187,
+      "lobby_type": 7,
+      "game_mode": 22,
+      "is_contributor": false,
+      "patch": 61,
+      "region": 8,
+      "isRadiant": false,
+      "win": 0,
+      "lose": 1,
+      "total_gold": 686,
+      "total_xp": 1127,
+      "kills_per_min": 0,
+      "kda": 0,
+      "abandons": 0,
+      "neutral_kills": 0,
+      "tower_kills": 0,
+      "courier_kills": 0,
+      "lane_kills": 8,
+      "hero_kills": 0,
+      "observer_kills": 0,
+      "sentry_kills": 0,
+      "roshan_kills": 0,
+      "necronomicon_kills": 0,
+      "ancient_kills": 0,
+      "buyback_count": 0,
+      "observer_uses": 1,
+      "sentry_uses": 0,
+      "lane": 2,
+      "lane_role": 2,
+      "is_roaming": false,
+      "purchase_time": {
+        "tango": -83,
+        "branches": -327,
+        "faerie_fire": -80,
+        "ward_observer": -80,
+        "magic_stick": 22
+      },
+      "first_purchase_time": {
+        "tango": -83,
+        "branches": -82,
+        "faerie_fire": -80,
+        "ward_observer": -80,
+        "magic_stick": 22
+      },
+      "item_win": {
+        "tango": 0,
+        "branches": 0,
+        "faerie_fire": 0,
+        "ward_observer": 0,
+        "magic_stick": 0
+      },
+      "item_usage": {
+        "tango": 1,
+        "branches": 1,
+        "faerie_fire": 1,
+        "ward_observer": 1,
+        "magic_stick": 1
+      },
+      "purchase_ward_observer": 1,
+      "actions_per_min": 217,
+      "life_state_dead": 33,
+      "cosmetics": [],
+      "benchmarks": {
+        "gold_per_min": {
+          "raw": 196,
+          "pct": 0.026239067055393587
+        },
+        "xp_per_min": {
+          "raw": 322,
+          "pct": 0.057337220602526724
+        },
+        "kills_per_min": {
+          "raw": 0,
+          "pct": 0.03012633624878523
+        },
+        "deaths_per_min": {
+          "raw": 0.5714285714285715,
+          "pct": 0.0009718172983479434
+        },
+        "assists_per_min": {
+          "raw": 0,
+          "pct": 0.012633624878522837
+        },
+        "last_hits_per_min": {
+          "raw": 2,
+          "pct": 0.3109815354713314
+        },
+        "denies_per_min": {
+          "raw": 0.28571428571428575,
+          "pct": 0.9407191448007775
+        },
+        "hero_damage_per_min": {
+          "raw": 502.5714285714286,
+          "pct": 0.6501457725947521
+        },
+        "hero_healing_per_min": {
+          "raw": 0,
+          "pct": 0.6229348882410107
+        },
+        "tower_damage": {
+          "raw": 0,
+          "pct": 0.1554907677356657
+        }
+      }
+    }
+  ],
+  "leagueid": 0,
+  "start_time": 1797738477,
+  "duration": 210,
+  "pre_game_duration": 90,
+  "series_id": 0,
+  "series_type": 0,
+  "cluster": 187,
+  "replay_salt": 386112016,
+  "radiant_win": true,
+  "match_seq_num": 7688727633,
+  "tower_status_radiant": 2047,
+  "tower_status_dire": 2047,
+  "barracks_status_radiant": 63,
+  "barracks_status_dire": 63,
+  "first_blood_time": 54,
+  "lobby_type": 7,
+  "human_players": 10,
+  "game_mode": 22,
+  "flags": 1,
+  "engine": 1,
+  "radiant_score": 4,
+  "dire_score": 1,
+  "picks_bans": [
+    {
+      "is_pick": true,
+      "hero_id": 105,
+      "team": 1,
+      "order": 0
+    },
+    {
+      "is_pick": true,
+      "hero_id": 50,
+      "team": 1,
+      "order": 1
+    },
+    {
+      "is_pick": true,
+      "hero_id": 86,
+      "team": 0,
+      "order": 2
+    },
+    {
+      "is_pick": true,
+      "hero_id": 135,
+      "team": 0,
+      "order": 3
+    },
+    {
+      "is_pick": true,
+      "hero_id": 126,
+      "team": 1,
+      "order": 4
+    },
+    {
+      "is_pick": true,
+      "hero_id": 9,
+      "team": 1,
+      "order": 5
+    },
+    {
+      "is_pick": true,
+      "hero_id": 65,
+      "team": 0,
+      "order": 6
+    },
+    {
+      "is_pick": true,
+      "hero_id": 18,
+      "team": 0,
+      "order": 7
+    },
+    {
+      "is_pick": true,
+      "hero_id": 102,
+      "team": 1,
+      "order": 8
+    },
+    {
+      "is_pick": true,
+      "hero_id": 21,
+      "team": 0,
+      "order": 9
+    },
+    {
+      "is_pick": false,
+      "hero_id": 34,
+      "team": 0,
+      "order": 10
+    },
+    {
+      "is_pick": false,
+      "hero_id": 150,
+      "team": 0,
+      "order": 11
+    },
+    {
+      "is_pick": false,
+      "hero_id": 17,
+      "team": 0,
+      "order": 12
+    },
+    {
+      "is_pick": false,
+      "hero_id": 82,
+      "team": 0,
+      "order": 13
+    },
+    {
+      "is_pick": false,
+      "hero_id": 12,
+      "team": 0,
+      "order": 14
+    },
+    {
+      "is_pick": false,
+      "hero_id": 32,
+      "team": 1,
+      "order": 15
+    },
+    {
+      "is_pick": false,
+      "hero_id": 14,
+      "team": 1,
+      "order": 16
+    }
+  ],
+  "od_data": {
+    "has_api": true,
+    "has_gcdata": true,
+    "has_parsed": true,
+    "has_archive": false
+  },
+  "metadata": null,
+  "replay_url": "http://replay187.valve.net/570/9156129925_386112016.dem.bz2",
+  "patch": 61,
+  "region": 8,
+  "all_word_counts": {
+    "gg": 1
+  },
+  "my_word_counts": {},
+  "throw": 0,
+  "loss": 1344
+}

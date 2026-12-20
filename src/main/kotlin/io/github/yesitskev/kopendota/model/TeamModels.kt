@@ -26,6 +26,12 @@ data class TeamObjectResponse(
     @SerialName("name") val name: String? = null,
     /** The team tag/abbreviation. */
     @SerialName("tag") val tag: String? = null,
+    /** Change the team's last match made to its rating. */
+    @SerialName("delta") val delta: Double? = null,
+    /** ID of the match the team's rating last changed in. */
+    @SerialName("match_id") val matchId: Long? = null,
+    /** URL of the team's logo. */
+    @SerialName("logo_url") val logoUrl: String? = null,
 )
 
 /**
@@ -91,10 +97,12 @@ data class TeamPlayersResponse(
 data class TeamHeroesResponse(
     /** The ID value of the hero played. */
     @SerialName("hero_id") val heroId: Long? = null,
-    /** Hero name. */
+    /** Hero name. Documented by OpenDota, which sends [localizedName] in its place. */
     @SerialName("name") val name: String? = null,
     /** Number of games played. */
     @SerialName("games_played") val gamesPlayed: Long? = null,
     /** Number of wins. */
     @SerialName("wins") val wins: Long? = null,
+    /** Display name of the hero, for example `Rubick`. */
+    @SerialName("localized_name") val localizedName: String? = null,
 )
