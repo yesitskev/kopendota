@@ -661,8 +661,11 @@ interface OpenDota {
      *
      * `POST /players/{account_id}/refresh`
      *
+     * This only queues the refresh, which OpenDota then runs in the background. There is no job to poll, so read the
+     * player again after a while to see what changed.
+     *
      * @param accountId Steam32 account ID.
-     * @return The raw JSON acknowledgement returned by the API.
+     * @return An empty JSON object, whatever the refresh goes on to change.
      */
     @POST("players/{account_id}/refresh")
     suspend fun refreshPlayer(@Path("account_id") accountId: Long): JsonElement

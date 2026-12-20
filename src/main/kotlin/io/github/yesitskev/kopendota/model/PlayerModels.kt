@@ -18,7 +18,7 @@ data class PlayersResponse(
     /** Rating estimate based on ranked matches. */
     @SerialName("computed_mmr") val computedMmr: Double? = null,
     /** Rating estimate based on turbo matches. */
-    @SerialName("computed_mmr_turbo") val computedMmrTurbo: Long? = null,
+    @SerialName("computed_mmr_turbo") val computedMmrTurbo: Double? = null,
     /** List of names the player has used on Steam. */
     @SerialName("aliases") val aliases: List<PlayersResponseAliases>? = null,
     /** The player's Steam profile and OpenDota account details. */

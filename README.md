@@ -335,7 +335,7 @@ Some types had to change, because 1.0.0 could not read what the API sends. None 
 | `HeroItemPopularityResponse` fields | a class each, now removed | `Map<String, Long>`, keyed by item ID |
 | `HeroDurationsResponse.durationBin` | `String` | `Long` |
 | `HeroStatsResponse.baseManaRegen` | `Long` | `Double` |
-| `PlayerObjectResponse.computedMmr` | `Long` | `Double` |
+| `PlayerObjectResponse.computedMmr`, `PlayersResponse.computedMmrTurbo` | `Long` | `Double` |
 
 ## API documentation
 

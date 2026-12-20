@@ -5,6 +5,7 @@ import io.github.yesitskev.kopendota.model.PlayerCountsResponseCount
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonNull
+import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
@@ -14,6 +15,7 @@ import mockwebserver3.MockResponse
 import mockwebserver3.MockWebServer
 import org.junit.jupiter.api.AfterEach
 import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertNotEquals
 import org.junit.jupiter.api.Assertions.assertNull
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Nested
@@ -264,11 +266,40 @@ class OpenDotaResponsesTest {
         }
 
         @Test
-        fun `refreshPlayer returns the acknowledgement`() = runTest {
+        fun `refreshPlayer returns an empty acknowledgement`() = runTest {
             val acknowledgement =
-                respond("refresh-player", "/players/70388657/refresh", method = "POST") { refreshPlayer(accountId) }
+                respond("refresh-player", "/players/1016/refresh", method = "POST") { refreshPlayer(1016L) }
 
-            assertEquals(1, acknowledgement.jsonObject.getValue("length").jsonPrimitive.int)
+            assertEquals(JsonObject(emptyMap()), acknowledgement)
+        }
+
+        @Test
+        fun `getPlayer maps the profile a refresh changed`() = runTest {
+            val path = "/players/1016"
+
+            val before = respond("player-1016-before-refresh", path) { getPlayer(1016L) }
+            respond("refresh-player", "$path/refresh", method = "POST") { refreshPlayer(1016L) }
+            val after = respond("player-1016", path) { getPlayer(1016L) }
+
+            assertEquals("player-16", before.profile?.personaname)
+            assertEquals("player-16-renamed", after.profile?.personaname)
+            assertNotEquals(before.profile?.avatar, after.profile?.avatar)
+            assertEquals(before.profile?.accountId, after.profile?.accountId)
+            assertEquals(before.rankTier, after.rankTier)
+            assertEquals(before.aliases, after.aliases)
+        }
+
+        @Test
+        fun `getPlayer maps a player without a pro name or a leaderboard rank`() = runTest {
+            val player = respond("player-1016", "/players/1016") { getPlayer(1016L) }
+
+            assertNull(player.profile?.name)
+            assertNull(player.leaderboardRank)
+            assertEquals(42.0, player.rankTier)
+            assertEquals(3000.125, player.computedMmr)
+            assertEquals(2500.375, player.computedMmrTurbo)
+            assertEquals("2026-05-01T00:00:00.000Z", player.profile?.lastLogin)
+            assertEquals(4, player.aliases?.size)
         }
 
         @Test
