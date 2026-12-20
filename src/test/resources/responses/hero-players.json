@@ -1,0 +1,20 @@
+[
+  {
+    "account_id": 1003,
+    "name": null,
+    "team_id": null,
+    "team_name": null,
+    "team_tag": null,
+    "games_played": 375,
+    "wins": 192
+  },
+  {
+    "account_id": 1004,
+    "name": null,
+    "team_id": null,
+    "team_name": null,
+    "team_tag": null,
+    "games_played": 335,
+    "wins": 173
+  }
+]

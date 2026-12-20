@@ -1,0 +1,40 @@
+[
+  {
+    "account_id": 1008,
+    "last_played": 1631378900,
+    "win": 886,
+    "games": 1432,
+    "with_win": 852,
+    "with_games": 1350,
+    "against_win": 34,
+    "against_games": 82,
+    "with_gpm_sum": 629301,
+    "with_xpm_sum": 703924,
+    "personaname": "player-8",
+    "name": null,
+    "is_contributor": false,
+    "is_subscriber": false,
+    "last_login": null,
+    "avatar": "https://avatars.steamstatic.com/example.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/example_full.jpg"
+  },
+  {
+    "account_id": 1009,
+    "last_played": 1686031733,
+    "win": 578,
+    "games": 1006,
+    "with_win": 533,
+    "with_games": 916,
+    "against_win": 45,
+    "against_games": 90,
+    "with_gpm_sum": 419290,
+    "with_xpm_sum": 466612,
+    "personaname": "player-9",
+    "name": null,
+    "is_contributor": false,
+    "is_subscriber": false,
+    "last_login": null,
+    "avatar": "https://avatars.steamstatic.com/example.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/example_full.jpg"
+  }
+]

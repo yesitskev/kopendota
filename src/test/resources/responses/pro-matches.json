@@ -1,0 +1,36 @@
+[
+  {
+    "match_id": 9155562261,
+    "duration": 2781,
+    "start_time": 1797711896,
+    "radiant_team_id": 9928636,
+    "radiant_name": "Team Lynx",
+    "dire_team_id": 10282069,
+    "dire_name": "CyberHero",
+    "leagueid": 19944,
+    "league_name": "EPL Masters 2026 ",
+    "series_id": 1180556,
+    "series_type": 1,
+    "radiant_score": 41,
+    "dire_score": 31,
+    "radiant_win": true,
+    "version": 22
+  },
+  {
+    "match_id": 9155469185,
+    "duration": 2722,
+    "start_time": 1797709307,
+    "radiant_team_id": 10088088,
+    "radiant_name": "stariy_bog Team",
+    "dire_team_id": 10185617,
+    "dire_name": "Gorgc Team",
+    "leagueid": 20667,
+    "league_name": "1win Streamers League #4",
+    "series_id": 1180545,
+    "series_type": 1,
+    "radiant_score": 38,
+    "dire_score": 32,
+    "radiant_win": true,
+    "version": 22
+  }
+]

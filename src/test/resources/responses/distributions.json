@@ -1,0 +1,21 @@
+{
+  "ranks": {
+    "rows": [
+      {
+        "bin": 11,
+        "bin_name": 11,
+        "count": 8733,
+        "cumulative_sum": 8733
+      },
+      {
+        "bin": 12,
+        "bin_name": 12,
+        "count": 137338,
+        "cumulative_sum": 146071
+      }
+    ],
+    "sum": {
+      "count": 8953184
+    }
+  }
+}

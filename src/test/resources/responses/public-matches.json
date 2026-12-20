@@ -1,0 +1,47 @@
+[
+  {
+    "match_id": 9156145083,
+    "match_seq_num": 7688735918,
+    "radiant_win": false,
+    "start_time": 1797739331,
+    "duration": 0,
+    "lobby_type": 14,
+    "game_mode": 13,
+    "avg_rank_tier": 31,
+    "num_rank_tier": 1,
+    "cluster": 186,
+    "radiant_team": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dire_team": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "match_id": 9156144937,
+    "match_seq_num": 7688735547,
+    "radiant_win": false,
+    "start_time": 1797739320,
+    "duration": 71,
+    "lobby_type": 12,
+    "game_mode": 19,
+    "avg_rank_tier": 62,
+    "num_rank_tier": 3,
+    "cluster": 415,
+    "radiant_team": [
+      55,
+      70,
+      23,
+      150
+    ],
+    "dire_team": []
+  }
+]

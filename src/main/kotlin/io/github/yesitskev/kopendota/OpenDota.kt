@@ -455,8 +455,61 @@ interface OpenDota {
      *   0 to return data for non-standard modes/matches.
      * @param having The minimum number of games played, for filtering hero stats.
      * @param sort The field to return matches sorted by in descending order.
+     * @return The histogram buckets for the requested field.
+     */
+    @GET("players/{account_id}/histograms/{field}")
+    suspend fun getPlayerHistogramBuckets(
+        @Path("account_id") accountId: Long,
+        @Path("field") field: String,
+        @Query("limit") limit: Long? = null,
+        @Query("offset") offset: Long? = null,
+        @Query("win") win: Long? = null,
+        @Query("patch") patch: Long? = null,
+        @Query("game_mode") gameMode: Long? = null,
+        @Query("lobby_type") lobbyType: Long? = null,
+        @Query("region") region: Long? = null,
+        @Query("date") date: Long? = null,
+        @Query("lane_role") laneRole: Long? = null,
+        @Query("hero_id") heroId: Long? = null,
+        @Query("is_radiant") isRadiant: Long? = null,
+        @Query("included_account_id") includedAccountId: Long? = null,
+        @Query("excluded_account_id") excludedAccountId: Long? = null,
+        @Query("with_hero_id") withHeroId: Long? = null,
+        @Query("against_hero_id") againstHeroId: Long? = null,
+        @Query("significant") significant: Long? = null,
+        @Query("having") having: Long? = null,
+        @Query("sort") sort: String? = null,
+    ): List<PlayerHistogramsResponse>
+
+    /**
+     * Distribution of matches in a single stat.
+     *
+     * `GET /players/{account_id}/histograms/{field}`
+     *
+     * @param accountId Steam32 account ID.
+     * @param field Field to aggregate on.
+     * @param limit Number of matches to limit to.
+     * @param offset Number of matches to offset start by.
+     * @param win Whether the player won.
+     * @param patch Patch ID, from dotaconstants.
+     * @param gameMode Game Mode ID.
+     * @param lobbyType Lobby type ID.
+     * @param region Region ID.
+     * @param date Days previous.
+     * @param laneRole Lane Role ID.
+     * @param heroId Hero ID.
+     * @param isRadiant Whether the player was radiant.
+     * @param includedAccountId Account IDs in the match (array).
+     * @param excludedAccountId Account IDs not in the match (array).
+     * @param withHeroId Hero IDs on the player's team (array).
+     * @param againstHeroId Hero IDs against the player's team (array).
+     * @param significant Whether the match was significant for aggregation purposes. Defaults to 1 (true), set this to
+     *   0 to return data for non-standard modes/matches.
+     * @param having The minimum number of games played, for filtering hero stats.
+     * @param sort The field to return matches sorted by in descending order.
      * @return The raw JSON histogram buckets for the requested field.
      */
+    @Deprecated("Returns raw JSON. Use getPlayerHistogramBuckets instead.")
     @GET("players/{account_id}/histograms/{field}")
     suspend fun getPlayerHistograms(
         @Path("account_id") accountId: Long,
@@ -608,8 +661,11 @@ interface OpenDota {
      *
      * `POST /players/{account_id}/refresh`
      *
+     * This only queues the refresh, which OpenDota then runs in the background. There is no job to poll, so read the
+     * player again after a while to see what changed.
+     *
      * @param accountId Steam32 account ID.
-     * @return The raw JSON acknowledgement returned by the API.
+     * @return An empty JSON object, whatever the refresh goes on to change.
      */
     @POST("players/{account_id}/refresh")
     suspend fun refreshPlayer(@Path("account_id") accountId: Long): JsonElement
@@ -684,8 +740,20 @@ interface OpenDota {
      * `GET /explorer`
      *
      * @param sql The PostgreSQL query as percent-encoded string.
+     * @return The result of the query.
+     */
+    @GET("explorer")
+    suspend fun queryExplorer(@Query("sql") sql: String? = null): ExplorerResponse
+
+    /**
+     * Submit arbitrary SQL queries to the database.
+     *
+     * `GET /explorer`
+     *
+     * @param sql The PostgreSQL query as percent-encoded string.
      * @return The raw JSON result of the query.
      */
+    @Deprecated("Returns raw JSON. Use queryExplorer instead.", ReplaceWith("queryExplorer(sql)"))
     @GET("explorer")
     suspend fun getExplorer(@Query("sql") sql: String? = null): JsonElement
 
@@ -747,8 +815,19 @@ interface OpenDota {
      *
      * `GET /health`
      *
+     * @return The health of each service, keyed by its name.
+     */
+    @GET("health")
+    suspend fun getServiceHealth(): Map<String, HealthResponse>
+
+    /**
+     * Get service health data.
+     *
+     * `GET /health`
+     *
      * @return The raw JSON service health report.
      */
+    @Deprecated("Returns raw JSON. Use getServiceHealth instead.", ReplaceWith("getServiceHealth()"))
     @GET("health")
     suspend fun getHealth(): JsonElement
 
@@ -760,6 +839,7 @@ interface OpenDota {
      * @param jobId The job ID to query.
      * @return The raw JSON state of the parse job.
      */
+    @Deprecated("Returns raw JSON. Use the getParseJob extension instead.")
     @GET("request/{jobId}")
     suspend fun getRequestStatus(@Path("jobId") jobId: String): JsonElement
 
@@ -769,8 +849,20 @@ interface OpenDota {
      * `POST /request/{match_id}`
      *
      * @param matchId Match ID of the replay to parse.
+     * @return The parse request, holding the queued job to poll with [getParseJob].
+     */
+    @POST("request/{match_id}")
+    suspend fun requestParse(@Path("match_id") matchId: Long): ParseRequestResponse
+
+    /**
+     * Submit a new parse request. This call counts as 10 calls for rate limit (but not billing) purposes.
+     *
+     * `POST /request/{match_id}`
+     *
+     * @param matchId Match ID of the replay to parse.
      * @return The raw JSON description of the queued parse job.
      */
+    @Deprecated("Returns raw JSON. Use requestParse instead.", ReplaceWith("requestParse(matchId)"))
     @POST("request/{match_id}")
     suspend fun submitRequest(@Path("match_id") matchId: Long): JsonElement
 
@@ -781,8 +873,24 @@ interface OpenDota {
      *
      * @param teamA Hero IDs on first team (array).
      * @param teamB Hero IDs on second team (array).
+     * @return The matching matches.
+     */
+    @GET("findMatches")
+    suspend fun findMatchesByHeroes(
+        @Query("teamA") teamA: List<Long>? = null,
+        @Query("teamB") teamB: List<Long>? = null,
+    ): List<FindMatchesResponse>
+
+    /**
+     * Finds recent matches by heroes played.
+     *
+     * `GET /findMatches`
+     *
+     * @param teamA Hero IDs on first team (array).
+     * @param teamB Hero IDs on second team (array).
      * @return The raw JSON list of matching matches.
      */
+    @Deprecated("Returns raw JSON. Use findMatchesByHeroes instead.", ReplaceWith("findMatchesByHeroes(teamA, teamB)"))
     @GET("findMatches")
     suspend fun findMatches(
         @Query("teamA") teamA: List<Long>? = null,
@@ -851,7 +959,7 @@ interface OpenDota {
      * @return Players who have played this hero.
      */
     @GET("heroes/{hero_id}/players")
-    suspend fun getHeroPlayers(@Path("hero_id") heroId: Long): List<List<PlayerObjectResponse>>
+    suspend fun getHeroPlayers(@Path("hero_id") heroId: Long): List<HeroPlayersResponse>
 
     /**
      * Get item popularity of hero categoried by start, early, mid and late game, analyzed from professional games.
@@ -883,7 +991,7 @@ interface OpenDota {
      * @return Data for a league.
      */
     @GET("leagues/{league_id}")
-    suspend fun getLeague(@Path("league_id") leagueId: Long): List<LeagueObjectResponse>
+    suspend fun getLeague(@Path("league_id") leagueId: Long): LeagueObjectResponse
 
     /**
      * Get matches for a league (excluding amateur leagues).
@@ -894,7 +1002,7 @@ interface OpenDota {
      * @return Matches for a league (excluding amateur leagues).
      */
     @GET("leagues/{league_id}/matches")
-    suspend fun getLeagueMatches(@Path("league_id") leagueId: Long): MatchObjectResponse
+    suspend fun getLeagueMatches(@Path("league_id") leagueId: Long): List<MatchObjectResponse>
 
     /**
      * Get match IDs for a league (including amateur leagues).
@@ -905,7 +1013,7 @@ interface OpenDota {
      * @return Match IDs for a league (including amateur leagues).
      */
     @GET("leagues/{league_id}/matchIds")
-    suspend fun getLeagueMatchIds(@Path("league_id") leagueId: Long): List<String>
+    suspend fun getLeagueMatchIds(@Path("league_id") leagueId: Long): List<Long>
 
     /**
      * Get teams for a league.
@@ -916,7 +1024,7 @@ interface OpenDota {
      * @return Teams for a league.
      */
     @GET("leagues/{league_id}/teams")
-    suspend fun getLeagueTeams(@Path("league_id") leagueId: Long): TeamObjectResponse
+    suspend fun getLeagueTeams(@Path("league_id") leagueId: Long): List<TeamObjectResponse>
 
     /**
      * Get team data.
@@ -949,7 +1057,7 @@ interface OpenDota {
      * @return Matches for a team.
      */
     @GET("teams/{team_id}/matches")
-    suspend fun getTeamMatches(@Path("team_id") teamId: Long): TeamMatchObjectResponse
+    suspend fun getTeamMatches(@Path("team_id") teamId: Long): List<TeamMatchObjectResponse>
 
     /**
      * Get players who have played for a team.
@@ -960,7 +1068,7 @@ interface OpenDota {
      * @return Players who have played for a team.
      */
     @GET("teams/{team_id}/players")
-    suspend fun getTeamPlayers(@Path("team_id") teamId: Long): TeamPlayersResponse
+    suspend fun getTeamPlayers(@Path("team_id") teamId: Long): List<TeamPlayersResponse>
 
     /**
      * Get heroes for a team.
@@ -971,7 +1079,7 @@ interface OpenDota {
      * @return Heroes for a team.
      */
     @GET("teams/{team_id}/heroes")
-    suspend fun getTeamHeroes(@Path("team_id") teamId: Long): TeamHeroesResponse
+    suspend fun getTeamHeroes(@Path("team_id") teamId: Long): List<TeamHeroesResponse>
 
     /**
      * Get top performances in a stat.
@@ -989,8 +1097,19 @@ interface OpenDota {
      *
      * `GET /live`
      *
+     * @return The list of ongoing games.
+     */
+    @GET("live")
+    suspend fun getLiveGames(): List<LiveResponse>
+
+    /**
+     * Get top currently ongoing live games.
+     *
+     * `GET /live`
+     *
      * @return The raw JSON list of ongoing games.
      */
+    @Deprecated("Returns raw JSON. Use getLiveGames instead.", ReplaceWith("getLiveGames()"))
     @GET("live")
     suspend fun getLive(): List<JsonElement>
 

@@ -1,0 +1,12 @@
+{
+  "postgresUsage": {
+    "metric": 166023649823,
+    "limit": 350000000000,
+    "timestamp": 1797739464
+  },
+  "redisUsage": {
+    "metric": 2627495544,
+    "limit": 10000000000,
+    "timestamp": 1797739464
+  }
+}

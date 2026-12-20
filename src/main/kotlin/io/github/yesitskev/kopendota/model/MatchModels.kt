@@ -575,6 +575,8 @@ data class MatchResponsePlayers(
     @SerialName("neutral_tokens_log") val neutralTokensLog: List<MatchResponsePlayersNeutralTokensLog>? = null,
     /** Object containing information on neutral item history. */
     @SerialName("neutral_item_history") val neutralItemHistory: List<MatchResponsePlayersNeutralItemHistory>? = null,
+    /** Array containing information on which enemy hero's death the player assisted in at what time. */
+    @SerialName("assists_log") val assistsLog: List<MatchResponsePlayersAssistsLog>? = null,
 )
 
 /**
@@ -626,6 +628,19 @@ data class MatchResponsePlayersKillsLog(
     @SerialName("key") val key: String? = null,
     /** Whether the kill was made from smoke. */
     @SerialName("smoke") val smoke: Boolean? = null,
+)
+
+/**
+ * An enemy hero death the player assisted in.
+ *
+ * Nested payload of [MatchResponsePlayers].
+ */
+@Serializable
+data class MatchResponsePlayersAssistsLog(
+    /** Time in seconds the player assisted in killing the hero. */
+    @SerialName("time") val time: Long? = null,
+    /** Hero killed. */
+    @SerialName("key") val key: String? = null,
 )
 
 /**
@@ -1067,4 +1082,41 @@ data class MatchObjectResponse(
     @SerialName("radiant_win") val radiantWin: Boolean? = null,
     /** Whether the team/player/hero was on Radiant. */
     @SerialName("radiant") val radiant: Boolean? = null,
+    /** Parse version of the match. Only returned for pro matches. */
+    @SerialName("version") val version: Long? = null,
+    /** The Radiant's team name, as league matches name it. */
+    @SerialName("radiant_team_name") val radiantTeamName: String? = null,
+    /** The Dire's team name, as league matches name it. */
+    @SerialName("dire_team_name") val direTeamName: String? = null,
+    /** Slot of the player who played the hero. Only returned for hero matches. */
+    @SerialName("player_slot") val playerSlot: Long? = null,
+    /** Account ID of the player who played the hero. Only returned for hero matches. */
+    @SerialName("account_id") val accountId: Long? = null,
+    /** Kills of the player who played the hero. Only returned for hero matches. */
+    @SerialName("kills") val kills: Long? = null,
+    /** Deaths of the player who played the hero. Only returned for hero matches. */
+    @SerialName("deaths") val deaths: Long? = null,
+    /** Assists of the player who played the hero. Only returned for hero matches. */
+    @SerialName("assists") val assists: Long? = null,
+)
+
+/**
+ * A recent match found by the heroes played in it.
+ *
+ * Returned by the `GET /findMatches` endpoint.
+ *
+ * @see io.github.yesitskev.kopendota.OpenDota.findMatchesByHeroes
+ */
+@Serializable
+data class FindMatchesResponse(
+    /** The ID number of the match assigned by Valve. */
+    @SerialName("match_id") val matchId: Long? = null,
+    /** Hero IDs of the first team. */
+    @SerialName("teama") val teamA: List<Long>? = null,
+    /** Hero IDs of the second team. */
+    @SerialName("teamb") val teamB: List<Long>? = null,
+    /** Whether the first team won the match. */
+    @SerialName("teamawin") val teamAWin: Boolean? = null,
+    /** The Unix timestamp at which the game started. */
+    @SerialName("start_time") val startTime: Long? = null,
 )

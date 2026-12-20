@@ -1,0 +1,42 @@
+[
+  {
+    "match_id": 9155017689,
+    "player_slot": 3,
+    "radiant_win": false,
+    "duration": 1726,
+    "game_mode": 22,
+    "lobby_type": 7,
+    "xp_per_min": 394,
+    "gold_per_min": 244,
+    "hero_damage": 10477,
+    "hero_healing": 0,
+    "last_hits": 59,
+    "lane": 2,
+    "lane_role": 2,
+    "is_roaming": true,
+    "cluster": 443,
+    "kills": 2,
+    "deaths": 7,
+    "assists": 6
+  },
+  {
+    "match_id": 9154868622,
+    "player_slot": 3,
+    "radiant_win": true,
+    "duration": 1845,
+    "game_mode": 22,
+    "lobby_type": 7,
+    "xp_per_min": 490,
+    "gold_per_min": 301,
+    "hero_damage": 9207,
+    "hero_healing": 0,
+    "last_hits": 34,
+    "lane": 1,
+    "lane_role": 1,
+    "is_roaming": false,
+    "cluster": 271,
+    "kills": 3,
+    "deaths": 4,
+    "assists": 15
+  }
+]

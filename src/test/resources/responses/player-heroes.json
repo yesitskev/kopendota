@@ -1,0 +1,22 @@
+[
+  {
+    "hero_id": 39,
+    "last_played": 1797432422,
+    "games": 1563,
+    "win": 845,
+    "with_games": 536,
+    "with_win": 251,
+    "against_games": 1450,
+    "against_win": 760
+  },
+  {
+    "hero_id": 13,
+    "last_played": 1794229706,
+    "games": 1205,
+    "win": 630,
+    "with_games": 567,
+    "with_win": 292,
+    "against_games": 1268,
+    "against_win": 696
+  }
+]
